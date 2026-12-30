@@ -19,7 +19,7 @@
     <!-- Roboto -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
     <!-- Animar en scroll -->
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <!-- Css adicional -->
@@ -27,6 +27,9 @@
 </head>
 
 <body>
+
+    <a class="saltar" href="#queHago">Saltar al contenido</a>
+    <div class="avance" id="avance" aria-hidden="true"></div>
 
     <!-- Íconos (se usan con <use>) -->
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -47,6 +50,11 @@
         <symbol id="i-celular" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
         <symbol id="i-ruta" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></symbol>
         <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+        <symbol id="i-tilde" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+        <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z"/></symbol>
+        <symbol id="i-fotos" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3"/></symbol>
+        <symbol id="i-afuera" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
         <symbol id="i-birrete" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
     </svg>
 
@@ -92,13 +100,13 @@
                         Convierto necesidades de la operación de todos los días en plataformas web, automatizaciones y asistentes con inteligencia artificial que la gente usa de verdad.
                     </p>
                     <div class="d-flex flex-wrap gap-2 mt-4 acciones" data-aos="fade-down" data-aos-delay="350">
-                        <a class="boton boton-lleno" href="#portfolio">Ver proyectos <svg class="icono"><use href="#i-flecha"/></svg></a>
-                        <a class="boton boton-borde" href="cv/CV_Victor_Agustin_Gomez.pdf" target="_blank" rel="noopener"><svg class="icono"><use href="#i-bajar"/></svg> Descargar CV</a>
+                        <a class="boton boton-lleno" href="#portfolio">Ver proyectos <svg class="icono mueve-x"><use href="#i-flecha"/></svg></a>
+                        <a class="boton boton-borde" href="cv/CV_Victor_Agustin_Gomez.pdf" target="_blank" rel="noopener"><svg class="icono mueve-y"><use href="#i-bajar"/></svg> Descargar CV</a>
                     </div>
                     <div class="datos" data-aos="fade-up" data-aos-delay="400">
-                        <div class="dato"><b>2016</b><span>Trabajo en tecnología desde ese año</span></div>
-                        <div class="dato"><b>2022</b><span>En LX Argentina / Evolvere hasta hoy</span></div>
-                        <div class="dato"><b>60+</b><span>Módulos en la plataforma que desarrollo</span></div>
+                        <div class="dato luz"><b>2016</b><span>Trabajo en tecnología desde ese año</span></div>
+                        <div class="dato luz"><b>2022</b><span>En LX Argentina / Evolvere hasta hoy</span></div>
+                        <div class="dato luz"><b data-cuenta="60" data-sufijo="+">60+</b><span>Módulos en la plataforma que desarrollo</span></div>
                     </div>
                 </div>
             </div>
@@ -106,7 +114,7 @@
 
         <!-- Quién soy -->
         <div class="container text-center mb-4 mb-lg-5">
-            <div id="queHago" class="gradiante" data-aos="fade-down" aria-hidden="true">Que Hago</div>
+            <div id="queHago" class="gradiante" aria-hidden="true">Que Hago</div>
         </div>
 
         <section class="container col-xxl-9 px-4" aria-label="Quién soy">
@@ -123,25 +131,70 @@
                         Combino desarrollo full stack, gestión de datos, integración de plataformas y soporte de infraestructura: puedo relevar una necesidad, diseñar la solución, construirla y dejarla funcionando en el servidor. En paralelo curso la Licenciatura en Sistemas de Información en la Facultad de Ciencias Exactas de la UNNE.
                     </p>
                     <p class="rotulo" data-aos="fade-down" data-aos-delay="50">Apps, herramientas y tecnologías que uso:</p>
-                    <div class="herramientas" data-aos="flip-left" data-aos-delay="250">
-                        <img class="agrandar" src="imgs/php.png" alt="PHP" data-bs-toggle="tooltip" data-bs-title="PHP" loading="lazy">
-                        <img class="agrandar" src="imgs/laravel.png" alt="Laravel" data-bs-toggle="tooltip" data-bs-title="LARAVEL" loading="lazy">
-                        <img class="agrandar" src="imgs/codeigniter.png" alt="CodeIgniter" data-bs-toggle="tooltip" data-bs-title="CODEIGNITER" loading="lazy">
-                        <img class="agrandar" src="imgs/js.png" alt="JavaScript" data-bs-toggle="tooltip" data-bs-title="JAVASCRIPT" loading="lazy">
-                        <img class="agrandar" src="imgs/html-5.png" alt="HTML5" data-bs-toggle="tooltip" data-bs-title="HTML5" loading="lazy">
-                        <img class="agrandar" src="imgs/css-3.png" alt="CSS3" data-bs-toggle="tooltip" data-bs-title="CSS3" loading="lazy">
-                        <img class="agrandar" src="imgs/bootstrap.png" alt="Bootstrap" data-bs-toggle="tooltip" data-bs-title="BOOTSTRAP" loading="lazy">
-                        <img class="agrandar" src="imgs/servidor-sql.png" alt="SQL Server" data-bs-toggle="tooltip" data-bs-title="SQL SERVER" loading="lazy">
-                        <img class="agrandar" src="imgs/mysql.png" alt="MySQL" data-bs-toggle="tooltip" data-bs-title="MYSQL" loading="lazy">
-                        <img class="agrandar" src="imgs/git.png" alt="Git" data-bs-toggle="tooltip" data-bs-title="GIT" loading="lazy">
-                        <img class="agrandar" src="imgs/java.png" alt="Java" data-bs-toggle="tooltip" data-bs-title="JAVA" loading="lazy">
-                        <img class="agrandar" src="imgs/c.png" alt="C" data-bs-toggle="tooltip" data-bs-title="C" loading="lazy">
-                        <img class="agrandar" src="imgs/file_type_godot_icon_130566.png" alt="Godot Engine" data-bs-toggle="tooltip" data-bs-title="GODOT ENGINE" loading="lazy">
-                        <img class="agrandar" src="imgs/after-effects.png" alt="Adobe After Effects" data-bs-toggle="tooltip" data-bs-title="ADOBE AFTER EFFECTS" loading="lazy">
-                        <img class="agrandar" src="imgs/adobe-photoshop.png" alt="Adobe Photoshop" data-bs-toggle="tooltip" data-bs-title="ADOBE PHOTOSHOP" loading="lazy">
-                        <img class="agrandar" src="imgs/premiere.png" alt="Adobe Premiere" data-bs-toggle="tooltip" data-bs-title="ADOBE PREMIERE" loading="lazy">
-                        <img class="agrandar" src="imgs/adobe-animate.png" alt="Adobe Animate" data-bs-toggle="tooltip" data-bs-title="ADOBE ANIMATE" loading="lazy">
-                        <img class="agrandar" src="imgs/icons8-obs-studio-500.png" alt="OBS Studio" data-bs-toggle="tooltip" data-bs-title="OBS STUDIO" loading="lazy">
+                    <div class="cajas" data-aos="fade-up" data-aos-delay="150">
+                        <div class="caja">
+                            <span class="caja-titulo">IA y mensajería</span>
+                            <div class="herramientas">
+                                <img class="agrandar logo" src="imgs/logos/openai.svg" alt="OpenAI" data-bs-toggle="tooltip" data-bs-title="OPENAI" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/claude.svg" alt="Claude" data-bs-toggle="tooltip" data-bs-title="CLAUDE" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/googlegemini.svg" alt="Gemini" data-bs-toggle="tooltip" data-bs-title="GEMINI" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/meta.svg" alt="Meta" data-bs-toggle="tooltip" data-bs-title="META" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/whatsapp.svg" alt="WhatsApp" data-bs-toggle="tooltip" data-bs-title="WHATSAPP" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/twilio.svg" alt="Twilio" data-bs-toggle="tooltip" data-bs-title="TWILIO" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="caja">
+                            <span class="caja-titulo">Desarrollo</span>
+                            <div class="herramientas">
+                                <img class="agrandar" src="imgs/php.png" alt="PHP" data-bs-toggle="tooltip" data-bs-title="PHP" loading="lazy">
+                                <img class="agrandar" src="imgs/laravel.png" alt="Laravel" data-bs-toggle="tooltip" data-bs-title="LARAVEL" loading="lazy">
+                                <img class="agrandar" src="imgs/codeigniter.png" alt="CodeIgniter" data-bs-toggle="tooltip" data-bs-title="CODEIGNITER" loading="lazy">
+                                <img class="agrandar" src="imgs/js.png" alt="JavaScript" data-bs-toggle="tooltip" data-bs-title="JAVASCRIPT" loading="lazy">
+                                <img class="agrandar" src="imgs/html-5.png" alt="HTML5" data-bs-toggle="tooltip" data-bs-title="HTML5" loading="lazy">
+                                <img class="agrandar" src="imgs/css-3.png" alt="CSS3" data-bs-toggle="tooltip" data-bs-title="CSS3" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/tailwindcss.svg" alt="Tailwind CSS" data-bs-toggle="tooltip" data-bs-title="TAILWIND CSS" loading="lazy">
+                                <img class="agrandar" src="imgs/bootstrap.png" alt="Bootstrap" data-bs-toggle="tooltip" data-bs-title="BOOTSTRAP" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/htmx.svg" alt="HTMX" data-bs-toggle="tooltip" data-bs-title="HTMX" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/alpinedotjs.svg" alt="Alpine.js" data-bs-toggle="tooltip" data-bs-title="ALPINE.JS" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/androidstudio.svg" alt="Android Studio" data-bs-toggle="tooltip" data-bs-title="ANDROID STUDIO" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/googlemaps.svg" alt="Google Maps" data-bs-toggle="tooltip" data-bs-title="GOOGLE MAPS" loading="lazy">
+                                <img class="agrandar" src="imgs/git.png" alt="Git" data-bs-toggle="tooltip" data-bs-title="GIT" loading="lazy">
+                                <img class="agrandar" src="imgs/java.png" alt="Java" data-bs-toggle="tooltip" data-bs-title="JAVA" loading="lazy">
+                                <img class="agrandar" src="imgs/c.png" alt="C" data-bs-toggle="tooltip" data-bs-title="C" loading="lazy">
+                                <img class="agrandar" src="imgs/file_type_godot_icon_130566.png" alt="Godot Engine" data-bs-toggle="tooltip" data-bs-title="GODOT ENGINE" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="caja">
+                            <span class="caja-titulo">Datos y automatización</span>
+                            <div class="herramientas">
+                                <img class="agrandar" src="imgs/servidor-sql.png" alt="SQL Server" data-bs-toggle="tooltip" data-bs-title="SQL SERVER" loading="lazy">
+                                <img class="agrandar" src="imgs/mysql.png" alt="MySQL" data-bs-toggle="tooltip" data-bs-title="MYSQL" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/tableau.svg" alt="Tableau" data-bs-toggle="tooltip" data-bs-title="TABLEAU" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/looker.svg" alt="Looker Studio" data-bs-toggle="tooltip" data-bs-title="LOOKER STUDIO" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/googlesheets.svg" alt="Google Sheets" data-bs-toggle="tooltip" data-bs-title="GOOGLE SHEETS" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/n8n.svg" alt="n8n" data-bs-toggle="tooltip" data-bs-title="N8N" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/jira.svg" alt="Jira" data-bs-toggle="tooltip" data-bs-title="JIRA" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="caja">
+                            <span class="caja-titulo">Infraestructura y dispositivos</span>
+                            <div class="herramientas">
+                                <img class="agrandar logo" src="imgs/logos/ubuntu.svg" alt="Ubuntu Server" data-bs-toggle="tooltip" data-bs-title="UBUNTU SERVER" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/nginx.svg" alt="Nginx" data-bs-toggle="tooltip" data-bs-title="NGINX" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/mikrotik.svg" alt="MikroTik" data-bs-toggle="tooltip" data-bs-title="MIKROTIK" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/arduino.svg" alt="Arduino" data-bs-toggle="tooltip" data-bs-title="ARDUINO" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="caja">
+                            <span class="caja-titulo">Multimedia</span>
+                            <div class="herramientas">
+                                <img class="agrandar" src="imgs/after-effects.png" alt="Adobe After Effects" data-bs-toggle="tooltip" data-bs-title="ADOBE AFTER EFFECTS" loading="lazy">
+                                <img class="agrandar" src="imgs/adobe-photoshop.png" alt="Adobe Photoshop" data-bs-toggle="tooltip" data-bs-title="ADOBE PHOTOSHOP" loading="lazy">
+                                <img class="agrandar" src="imgs/premiere.png" alt="Adobe Premiere" data-bs-toggle="tooltip" data-bs-title="ADOBE PREMIERE" loading="lazy">
+                                <img class="agrandar" src="imgs/adobe-animate.png" alt="Adobe Animate" data-bs-toggle="tooltip" data-bs-title="ADOBE ANIMATE" loading="lazy">
+                                <img class="agrandar" src="imgs/icons8-obs-studio-500.png" alt="OBS Studio" data-bs-toggle="tooltip" data-bs-title="OBS STUDIO" loading="lazy">
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -149,7 +202,7 @@
 
         <!-- Trayectoria -->
         <div class="container text-center mt-5 mb-4 mb-lg-5">
-            <div id="trayectoria" class="gradiante" data-aos="fade-down" aria-hidden="true">Trayectoria</div>
+            <div id="trayectoria" class="gradiante" aria-hidden="true">Trayectoria</div>
         </div>
 
         <section class="container col-xxl-9 px-4" aria-label="Trayectoria">
@@ -251,7 +304,7 @@
 
         <!-- Servicios -->
         <div class="container text-center mt-5 mb-4 mb-lg-5">
-            <div class="gradiante" data-aos="fade-down" aria-hidden="true">Mi Pasión</div>
+            <div class="gradiante" aria-hidden="true">Mi Pasión</div>
         </div>
 
         <section id="servicios" class="container" aria-label="Servicios">
@@ -261,42 +314,42 @@
 
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <div class="col" data-aos="flip-down" data-aos-delay="100">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
                         <h3>IA aplicada y agentes</h3>
                         <p>Asistentes que responden con los datos de tu empresa y bots para web y WhatsApp, con gestión de contexto, herramientas propias y derivación a una persona cuando hace falta.</p>
                     </div>
                 </div>
                 <div class="col" data-aos="flip-down" data-aos-delay="175">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-codigo"/></svg></span>
                         <h3>Desarrollo web a medida</h3>
                         <p>Portales y sistemas de gestión con roles y permisos, pensados para usarse igual de bien en el celular y en la computadora. Desde el relevamiento hasta la puesta en producción.</p>
                     </div>
                 </div>
                 <div class="col" data-aos="flip-down" data-aos-delay="250">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-flujo"/></svg></span>
                         <h3>Automatización y low-code</h3>
                         <p>Circuitos que hoy viven en planillas y mensajes, llevados a aplicaciones con AppSheet, flujos con n8n e integraciones con Google Workspace.</p>
                     </div>
                 </div>
                 <div class="col" data-aos="flip-down" data-aos-delay="325">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
                         <h3>Datos y tableros</h3>
                         <p>Modelos y consultas en SQL Server, reportes en PDF y Excel, y tableros de gestión con Tableau o hechos a medida dentro de tu propia plataforma.</p>
                     </div>
                 </div>
                 <div class="col" data-aos="flip-down" data-aos-delay="400">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-servidor"/></svg></span>
                         <h3>Infraestructura y redes</h3>
                         <p>Servidores Linux y Windows, despliegues web, virtualización, redes, firewall y cámaras IP. También armado, diagnóstico y actualización de equipos.</p>
                     </div>
                 </div>
                 <div class="col" data-aos="flip-down" data-aos-delay="475">
-                    <div class="carta">
+                    <div class="carta luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-chip"/></svg></span>
                         <h3>Integraciones e IoT</h3>
                         <p>Conexión entre sistemas por APIs REST y webhooks, autenticación con OAuth 2.0 y JWT, y prototipos con ESP32 y Arduino para telemetría y monitoreo de activos.</p>
@@ -309,7 +362,7 @@
 
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-chispa"/></svg> Inteligencia artificial y agentes</h3>
                         <ul class="fichas">
                             <li>OpenAI</li><li>ChatGPT</li><li>Gemini</li><li>Claude Code</li><li>APIs de IA</li><li>Agentes</li><li>Prompt engineering</li><li>Integración de herramientas</li><li>Gestión de contexto</li>
@@ -317,7 +370,7 @@
                     </div>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="150">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-codigo"/></svg> Desarrollo full stack</h3>
                         <ul class="fichas">
                             <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTMX</li><li>Bootstrap</li><li>Git</li><li>GitHub</li><li>C</li><li>Java</li><li>Godot</li>
@@ -325,7 +378,7 @@
                     </div>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="200">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-flujo"/></svg> Automatización y low-code</h3>
                         <ul class="fichas">
                             <li>AppSheet</li><li>n8n</li><li>Google Workspace</li><li>Google Sheets</li><li>Webhooks</li><li>WhatsApp Cloud API</li><li>Twilio</li>
@@ -333,7 +386,7 @@
                     </div>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-grafico"/></svg> Bases de datos y BI</h3>
                         <ul class="fichas">
                             <li>SQL Server</li><li>T-SQL</li><li>Vistas y triggers</li><li>Índices</li><li>Optimización de consultas</li><li>MySQL</li><li>Tableau Cloud</li><li>Tableau Bridge</li><li>Looker Studio</li>
@@ -341,7 +394,7 @@
                     </div>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="150">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-servidor"/></svg> Infraestructura, redes y seguridad</h3>
                         <ul class="fichas">
                             <li>Ubuntu Server</li><li>Windows Server</li><li>Active Directory</li><li>Hyper-V</li><li>Nginx</li><li>PHP-FPM</li><li>SSL/TLS</li><li>DNS</li><li>MikroTik</li><li>Fortinet</li><li>UniFi</li><li>NVR y cámaras</li><li>MeshCentral</li>
@@ -349,7 +402,7 @@
                     </div>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="200">
-                    <div class="grupo">
+                    <div class="grupo luz">
                         <h3><svg class="icono"><use href="#i-chip"/></svg> Integraciones e IoT</h3>
                         <ul class="fichas">
                             <li>APIs REST</li><li>OAuth 2.0</li><li>JWT</li><li>ESP32</li><li>Arduino</li><li>Sensores</li><li>Telemetría</li><li>VPS</li>
@@ -361,7 +414,7 @@
 
         <!-- Portfolio -->
         <div class="container text-center mt-5 mb-4 mb-lg-5">
-            <div id="portfolio" class="gradiante" data-aos="fade-down" aria-hidden="true">Portfolio</div>
+            <div id="portfolio" class="gradiante" aria-hidden="true">Portfolio</div>
         </div>
 
         <section class="container" aria-label="Portfolio">
@@ -371,51 +424,57 @@
 
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-grilla"/></svg></span>
                         <h3>Plataforma de gestión multiempresa</h3>
                         <p>Un solo portal para operaciones, RR. HH., compras, logística, soporte, posventa y gestión documental. Cada persona ve y hace solo lo que le corresponde según su puesto y sector, con avisos y circuitos de autorización propios.</p>
                         <ul class="etiquetas"><li>Laravel</li><li>HTMX</li><li>Alpine.js</li><li>Tailwind</li><li>SQL Server</li></ul>
+                        <button type="button" class="mas" data-proyecto="0">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="175">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
                         <h3>Asistente corporativo de datos</h3>
                         <p>Se le pregunta en lenguaje natural y responde con los datos reales de la empresa, respetando los permisos de quien pregunta. Explica circuitos, arma reportes en PDF y Excel y, si no encuentra algo, dice por qué en lugar de inventar.</p>
                         <ul class="etiquetas"><li>OpenAI API</li><li>Agentes</li><li>Herramientas</li><li>Solo lectura</li></ul>
+                        <button type="button" class="mas" data-proyecto="1">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="250">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-chat"/></svg></span>
                         <h3>Atención y pedidos por WhatsApp</h3>
                         <p>Bots con IA para chat web y WhatsApp: entienden el pedido en una conversación, arman el borrador y la persona lo confirma con un toque. Con gestión de contexto y derivación a operadores humanos.</p>
                         <ul class="etiquetas"><li>WhatsApp Cloud API</li><li>Twilio</li><li>n8n</li><li>APIs REST</li></ul>
+                        <button type="button" class="mas" data-proyecto="2">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-celular"/></svg></span>
                         <h3>Operación en la calle, desde el celular</h3>
                         <p>Módulos para quienes trabajan fuera de la oficina: visitas con checklist, solicitudes, reclamos con firma y ubicación. Siguen funcionando sin señal y se sincronizan solos al volver la conexión.</p>
                         <ul class="etiquetas"><li>App Android</li><li>Sin conexión</li><li>GPS</li><li>Google Maps</li></ul>
+                        <button type="button" class="mas" data-proyecto="3">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="175">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-ruta"/></svg></span>
                         <h3>Recorridos guiados y manual de uso</h3>
                         <p>Cada pantalla explica cómo se usa con un recorrido paso a paso y una práctica con datos de mentira. El manual se arma por circuitos de punta a punta y le muestra a cada uno solo lo que puede usar.</p>
                         <ul class="etiquetas"><li>UX</li><li>Onboarding</li><li>JavaScript</li><li>Permisos</li></ul>
+                        <button type="button" class="mas" data-proyecto="4">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
                 <div class="col" data-aos="fade-up" data-aos-delay="250">
-                    <article class="carta proyecto">
+                    <article class="carta proyecto luz">
                         <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
                         <h3>BI, integraciones y automatización</h3>
                         <p>Tableros corporativos y Tableau integrado a la web, aplicaciones AppSheet para digitalizar procesos e integraciones con el sistema de gestión contable, facturación electrónica y firma de documentos.</p>
                         <ul class="etiquetas"><li>Tableau</li><li>AppSheet</li><li>T-SQL</li><li>Webhooks</li></ul>
+                        <button type="button" class="mas" data-proyecto="5">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
             </div>
@@ -435,6 +494,7 @@
                                 <img src="imgs/adobe-animate.png" alt="Animate">
                             </span>
                             <img class="foto" src="imgs/chedlee.PNG" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-fotos"/></svg> Ver capturas</span>
                             <span class="imagebox-desc">Chedle - Personal</span>
                         </button>
                     </div>
@@ -452,6 +512,7 @@
                                 <img src="imgs/mysql.png" alt="MySQL">
                             </span>
                             <img class="foto" src="imgs/tallerSport.PNG" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Ecommerce deporte - Taller 1</span>
                         </button>
                     </div>
@@ -469,6 +530,7 @@
                                 <img src="imgs/after-effects.png" alt="After Effects">
                             </span>
                             <img class="foto" src="imgs/tickets.PNG" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Sistema Tickets - SyK</span>
                         </button>
                     </div>
@@ -485,6 +547,7 @@
                                 <img src="imgs/mysql.png" alt="MySQL">
                             </span>
                             <img class="foto" src="imgs/trabajos.PNG" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Sistema control de trabajo - SyK</span>
                         </button>
                     </div>
@@ -498,6 +561,7 @@
                                 <img src="imgs/after-effects.png" alt="After Effects">
                             </span>
                             <img class="foto" src="imgs/streamm.PNG" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-afuera"/></svg> Abrir Twitch</span>
                             <span class="imagebox-desc">RusoGG - Personal - Canal Twitch</span>
                         </a>
                     </div>
@@ -506,6 +570,7 @@
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalSoporte" aria-label="Ver fotos de soporte técnico">
                             <img class="foto" src="imgs/a.jpg" alt="" loading="lazy">
+                            <span class="ver"><svg class="icono"><use href="#i-fotos"/></svg> Ver fotos</span>
                             <span class="imagebox-desc">Soporte técnico - SyK</span>
                         </button>
                     </div>
@@ -541,12 +606,17 @@
 
         <!-- Contacto -->
         <div class="container text-center mt-5 mb-4 mb-lg-5">
-            <div class="gradiante" data-aos="fade-down" aria-hidden="true">Contactame</div>
+            <div class="gradiante" aria-hidden="true">Contactame</div>
         </div>
 
         <section id="contacto" class="container text-center" aria-label="Contacto">
             <img src="imgs/rusogg.png" class="logo-contacto" alt="RusoGG" loading="lazy">
             <p class="cita">"Si tenés una oferta de trabajo, una propuesta de proyecto, te interesa que trabajemos juntos o simplemente querés saludarme, contactame acá."</p>
+            <div class="correo">
+                <a href="mailto:victorg9610@gmail.com">victorg9610@gmail.com</a>
+                <button type="button" class="copiar" id="copiar" data-copiar="victorg9610@gmail.com"><svg class="icono"><use href="#i-copiar"/></svg> <span>Copiar</span></button>
+            </div>
+            <span class="visually-hidden" role="status" id="avisoCopiado"></span>
             <div class="redes">
                 <a class="social" href="mailto:victorg9610@gmail.com" aria-label="Escribirme por correo" data-bs-toggle="tooltip" data-bs-title="Correo"><img src="imgs/4202011emailgmaillogomailsocialsocialmedia-115677_115624.png" alt=""></a>
                 <a class="social" href="https://www.instagram.com/rusogg9/" target="_blank" rel="noopener" aria-label="Instagram" data-bs-toggle="tooltip" data-bs-title="Instagram"><img src="imgs/instagram.png" alt=""></a>
@@ -571,6 +641,7 @@
             <div class="modal-content oscuro">
                 <div class="modal-header">
                     <h2 class="modal-title" id="tituloChedle">Chedle</h2>
+                    <span class="contador" data-de="carruselChedle"></span>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
@@ -617,6 +688,7 @@
             <div class="modal-content oscuro">
                 <div class="modal-header">
                     <h2 class="modal-title" id="tituloSoporte">Soporte técnico - SyK</h2>
+                    <span class="contador" data-de="carruselSoporte"></span>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
@@ -640,6 +712,30 @@
                             <span class="carousel-control-next-icon" aria-hidden="true"></span>
                             <span class="visually-hidden">Siguiente</span>
                         </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalProyecto" tabindex="-1" aria-labelledby="tituloProyecto" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content oscuro ficha">
+                <div class="modal-header">
+                    <span class="cartaIcono"><svg class="icono"><use id="iconoProyecto" href="#i-grilla"/></svg></span>
+                    <h2 class="modal-title" id="tituloProyecto">Proyecto</h2>
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="entrada" id="entradaProyecto"></p>
+                    <h3>Cómo funciona</h3>
+                    <ul class="puntos" id="puntosProyecto"></ul>
+                    <h3>Mi parte</h3>
+                    <p class="parte" id="parteProyecto"></p>
+                    <ul class="etiquetas" id="etiquetasProyecto"></ul>
+                    <div class="pasar">
+                        <button type="button" class="boton boton-borde atras" id="proyectoAnterior"><svg class="icono"><use href="#i-flecha"/></svg> Anterior</button>
+                        <button type="button" class="boton boton-borde" id="proyectoSiguiente">Siguiente <svg class="icono mueve-x"><use href="#i-flecha"/></svg></button>
                     </div>
                 </div>
             </div>
@@ -726,6 +822,276 @@
                 reproductor.src = 'https://www.youtube.com/embed/' + boton.dataset.video;
             });
             modalVideo.addEventListener('hidden.bs.modal', function () { reproductor.src = 'about:blank'; });
+        })();
+    </script>
+    <script>
+        (function () {
+            var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var conMouse = window.matchMedia('(hover: hover)').matches;
+            var limitar = function (n, a, b) { return Math.max(a, Math.min(b, n)); };
+
+            // ---- Detalle de cada proyecto ----
+            var proyectos = [
+                {
+                    icono: 'i-grilla',
+                    entrada: 'El lugar donde la empresa trabaja todos los días: cada área tiene sus pantallas y todo queda conectado.',
+                    puntos: [
+                        'Más de 60 módulos bajo un mismo ingreso, con el menú y las acciones filtrados por puesto, sector y empresa.',
+                        'Circuitos de punta a punta: quien pide, quien autoriza y quien ejecuta, con avisos a la persona que tiene que actuar.',
+                        'Navegación sin recargar la página entera y pantallas pensadas primero para el celular.',
+                        'Conectada con el sistema contable y con las aplicaciones anteriores, que se van reemplazando de a una sin cortar la operación.'
+                    ],
+                    parte: 'Relevamiento con cada área, diseño de los datos y de las pantallas, desarrollo, pruebas y despliegue en el servidor.',
+                    etiquetas: ['Laravel', 'Blade', 'HTMX', 'Alpine.js', 'Tailwind CSS', 'SQL Server', 'Nginx']
+                },
+                {
+                    icono: 'i-chispa',
+                    entrada: 'Un asistente dentro de la plataforma al que se le pregunta como a un compañero y contesta con datos reales.',
+                    puntos: [
+                        'El modelo interpreta lo que se pide; el servidor decide qué puede ver esa persona y ejecuta la consulta.',
+                        'Solo lee: nunca crea, edita ni borra información.',
+                        'Si una consulta vuelve vacía, detecta qué filtro no coincidió y se corrige solo antes de responder.',
+                        'Los circuitos que explica salen de un catálogo verificado, no de la memoria del modelo.',
+                        'Arma reportes en PDF y Excel dentro de la misma conversación.'
+                    ],
+                    parte: 'Diseño del agente y sus herramientas, las reglas de alcance de datos, el catálogo de fuentes y las pruebas de regresión con preguntas reales.',
+                    etiquetas: ['OpenAI API', 'Agentes', 'Herramientas', 'Prompt engineering', 'SQL Server']
+                },
+                {
+                    icono: 'i-chat',
+                    entrada: 'Pedir algo por WhatsApp escribiendo como se le escribe a una persona, sin formularios.',
+                    puntos: [
+                        'La IA entiende el pedido y arma un borrador: agrega, corrige, quita o pregunta lo que falta.',
+                        'Nunca confirma por su cuenta: el pedido se crea recién cuando la persona toca «Confirmar».',
+                        'Reconoce a quien escribe por su teléfono y le aplica los mismos permisos que en la plataforma.',
+                        'Confirmar dos veces no duplica el pedido.',
+                        'En atención al público, deriva la conversación a un operador cuando hace falta.'
+                    ],
+                    parte: 'Diseño de la conversación, integración con WhatsApp, conexión con los servicios de la plataforma y control de identidad.',
+                    etiquetas: ['WhatsApp Cloud API', 'Meta', 'Twilio', 'n8n', 'OpenAI API', 'APIs REST']
+                },
+                {
+                    icono: 'i-celular',
+                    entrada: 'Lo que hacen supervisores y encargados fuera de la oficina, resuelto desde el teléfono.',
+                    puntos: [
+                        'Visitas con checklist por pasos y ubicación, reclamos con firma del cliente, pedidos de mercadería y de uniformes.',
+                        'Se puede cargar sin señal: queda guardado en el teléfono y se envía solo cuando vuelve la conexión.',
+                        '«Cómo llegar» a cada servicio con mapas.',
+                        'Distribuida también como aplicación Android.'
+                    ],
+                    parte: 'Diseño de las pantallas para una mano, el guardado sin conexión y su sincronización, y el empaquetado de la aplicación.',
+                    etiquetas: ['Android Studio', 'Sin conexión', 'GPS', 'Google Maps', 'JavaScript']
+                },
+                {
+                    icono: 'i-ruta',
+                    entrada: 'Que nadie necesite una capacitación para usar una pantalla nueva.',
+                    puntos: [
+                        'Un motor propio de recorridos: señala cada parte de la pantalla, abre las ventanas y explica lo de adentro.',
+                        'Prácticas con datos de mentira: se puede probar cargar o autorizar sin que nada se guarde.',
+                        'Cada persona ve solo los pasos de lo que puede hacer, y a quien ya lo vio se le muestra únicamente lo nuevo.',
+                        'Un manual de uso por circuitos completos, de principio a fin, que el asistente también lee.',
+                        'Una revisión automática avisa cuando una pantalla cambió y su ayuda quedó vieja.'
+                    ],
+                    parte: 'Diseño y desarrollo del motor, el catálogo de recorridos, los textos y las pruebas en cuatro tamaños de pantalla.',
+                    etiquetas: ['UX', 'Onboarding', 'JavaScript', 'Permisos', 'Pruebas automáticas']
+                },
+                {
+                    icono: 'i-grafico',
+                    entrada: 'Los números de la empresa a la vista y los sistemas hablando entre sí.',
+                    puntos: [
+                        'Tableros de Tableau integrados a la web con control de acceso, y tableros propios dentro de la plataforma.',
+                        'Aplicaciones AppSheet para digitalizar procesos que estaban en planillas.',
+                        'Integración con el sistema de gestión contable: comprobantes, pagos y retenciones.',
+                        'Validación de comprobantes de facturación electrónica, recibos de sueldo y firma electrónica de documentos.'
+                    ],
+                    parte: 'Modelado de datos y consultas, armado de tableros, e integración entre los sistemas con sus controles y reintentos.',
+                    etiquetas: ['Tableau', 'AppSheet', 'T-SQL', 'Looker Studio', 'Webhooks', 'APIs REST']
+                }
+            ];
+
+            var modalProyecto = document.getElementById('modalProyecto');
+            var botonesMas = Array.prototype.slice.call(document.querySelectorAll('.mas'));
+            var actual = 0;
+
+            function llenar(i) {
+                actual = (i + proyectos.length) % proyectos.length;
+                var p = proyectos[actual];
+                var tarjeta = botonesMas[actual].closest('.carta');
+                document.getElementById('tituloProyecto').textContent = tarjeta.querySelector('h3').textContent;
+                document.getElementById('iconoProyecto').setAttribute('href', '#' + p.icono);
+                document.getElementById('entradaProyecto').textContent = p.entrada;
+                document.getElementById('parteProyecto').textContent = p.parte;
+                var puntos = document.getElementById('puntosProyecto');
+                puntos.textContent = '';
+                p.puntos.forEach(function (t) {
+                    var li = document.createElement('li');
+                    li.innerHTML = '<svg class="icono"><use href="#i-tilde"/></svg>';
+                    var span = document.createElement('span');
+                    span.textContent = t;
+                    li.appendChild(span);
+                    puntos.appendChild(li);
+                });
+                var et = document.getElementById('etiquetasProyecto');
+                et.textContent = '';
+                p.etiquetas.forEach(function (t) {
+                    var li = document.createElement('li');
+                    li.textContent = t;
+                    et.appendChild(li);
+                });
+                modalProyecto.querySelector('.modal-body').scrollTop = 0;
+            }
+
+            botonesMas.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    llenar(Number(b.dataset.proyecto));
+                    bootstrap.Modal.getOrCreateInstance(modalProyecto).show();
+                });
+            });
+            document.getElementById('proyectoAnterior').addEventListener('click', function () { llenar(actual - 1); });
+            document.getElementById('proyectoSiguiente').addEventListener('click', function () { llenar(actual + 1); });
+
+            // ---- Flechas del teclado en las ventanas ----
+            document.addEventListener('keydown', function (e) {
+                if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+                var abierta = document.querySelector('.modal.show');
+                if (!abierta) return;
+                var adelante = e.key === 'ArrowRight';
+                if (abierta === modalProyecto) { llenar(actual + (adelante ? 1 : -1)); return; }
+                var carrusel = abierta.querySelector('.carousel');
+                if (carrusel) {
+                    var c = bootstrap.Carousel.getOrCreateInstance(carrusel);
+                    adelante ? c.next() : c.prev();
+                }
+            });
+
+            // ---- Contador de fotos ----
+            document.querySelectorAll('.contador').forEach(function (cont) {
+                var carrusel = document.getElementById(cont.dataset.de);
+                var total = carrusel.querySelectorAll('.carousel-item').length;
+                cont.textContent = '1 / ' + total;
+                carrusel.addEventListener('slide.bs.carousel', function (e) { cont.textContent = (e.to + 1) + ' / ' + total; });
+            });
+
+            // ---- Copiar el correo ----
+            var copiar = document.getElementById('copiar');
+            var vuelve;
+            copiar.addEventListener('click', function () {
+                var texto = copiar.dataset.copiar;
+                var hecho = function () {
+                    copiar.classList.add('listo');
+                    copiar.querySelector('use').setAttribute('href', '#i-tilde');
+                    copiar.querySelector('span').textContent = '¡Copiado!';
+                    document.getElementById('avisoCopiado').textContent = 'Correo copiado';
+                    clearTimeout(vuelve);
+                    vuelve = setTimeout(function () {
+                        copiar.classList.remove('listo');
+                        copiar.querySelector('use').setAttribute('href', '#i-copiar');
+                        copiar.querySelector('span').textContent = 'Copiar';
+                        document.getElementById('avisoCopiado').textContent = '';
+                    }, 2000);
+                };
+                var aMano = function () {
+                    var t = document.createElement('textarea');
+                    t.value = texto; t.style.position = 'fixed'; t.style.opacity = '0';
+                    document.body.appendChild(t); t.select();
+                    try { document.execCommand('copy'); hecho(); } catch (err) {}
+                    t.remove();
+                };
+                if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texto).then(hecho, aMano);
+                else aMano();
+            });
+
+            // ---- Luz que sigue al mouse ----
+            if (conMouse) {
+                document.querySelectorAll('.luz').forEach(function (el) {
+                    el.addEventListener('pointermove', function (e) {
+                        var r = el.getBoundingClientRect();
+                        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+                    });
+                });
+            }
+
+            // ---- La foto de portada se inclina hacia el mouse ----
+            var foto = document.querySelector('.foto-portada');
+            if (foto && conMouse && !quieto) {
+                foto.addEventListener('pointermove', function (e) {
+                    var r = foto.getBoundingClientRect();
+                    var x = (e.clientX - r.left) / r.width - 0.5;
+                    var y = (e.clientY - r.top) / r.height - 0.5;
+                    foto.style.transform = 'perspective(700px) rotateY(' + (x * 12).toFixed(2) + 'deg) rotateX(' + (-y * 12).toFixed(2) + 'deg) scale(1.03)';
+                });
+                foto.addEventListener('pointerleave', function () { foto.style.transform = ''; });
+            }
+
+            // ---- Número que cuenta al aparecer ----
+            var cuentas = document.querySelectorAll('[data-cuenta]');
+            if (cuentas.length && !quieto && 'IntersectionObserver' in window) {
+                var mirar = new IntersectionObserver(function (entradas) {
+                    entradas.forEach(function (en) {
+                        if (!en.isIntersecting) return;
+                        mirar.unobserve(en.target);
+                        var fin = Number(en.target.dataset.cuenta), suf = en.target.dataset.sufijo || '', t0 = null;
+                        requestAnimationFrame(function paso(t) {
+                            if (t0 === null) t0 = t;
+                            var k = limitar((t - t0) / 1100, 0, 1);
+                            en.target.textContent = Math.round(fin * (1 - Math.pow(1 - k, 3))) + suf;
+                            if (k < 1) requestAnimationFrame(paso);
+                        });
+                    });
+                }, { threshold: 0.6 });
+                cuentas.forEach(function (c) { mirar.observe(c); });
+            }
+
+            // ---- Lo que depende del scroll: avance, palabras gigantes y línea de tiempo ----
+            var avance = document.getElementById('avance');
+            var barra = document.getElementById('barra');
+            var gigantes = Array.prototype.slice.call(document.querySelectorAll('.gradiante'));
+            var trayecto = document.querySelector('.trayecto');
+            var etapas = Array.prototype.slice.call(document.querySelectorAll('.etapa'));
+
+            function alMover() {
+                var alto = window.innerHeight;
+                var total = document.documentElement.scrollHeight - alto;
+                avance.style.transform = 'scaleX(' + (total > 0 ? limitar(window.scrollY / total, 0, 1) : 0) + ')';
+                barra.classList.toggle('bajo', window.scrollY > 30);
+
+                if (!quieto) {
+                    gigantes.forEach(function (g) {
+                        var r = g.getBoundingClientRect();
+                        if (r.bottom < -100 || r.top > alto + 100) return;
+                        var d = (r.top + r.height / 2 - alto / 2) / alto;
+                        g.style.transform = 'translateY(' + (d * 46).toFixed(1) + 'px)';
+                    });
+                }
+
+                if (trayecto) {
+                    var rt = trayecto.getBoundingClientRect();
+                    var marca = alto * 0.6;
+                    trayecto.style.setProperty('--lleno', limitar((marca - rt.top - 10) / (rt.height - 20), 0, 1).toFixed(3));
+                    etapas.forEach(function (et) {
+                        et.classList.toggle('vista', et.getBoundingClientRect().top + 34 < marca);
+                    });
+                }
+            }
+            var esperando = false;
+            function pedir() {
+                if (esperando) return;
+                esperando = true;
+                requestAnimationFrame(function () { esperando = false; alMover(); });
+            }
+            window.addEventListener('scroll', pedir, { passive: true });
+            window.addEventListener('resize', pedir);
+            alMover();
+
+            // ---- El video de fondo solo corre cuando se ve ----
+            var video = document.querySelector('.vid video');
+            if (video && 'IntersectionObserver' in window) {
+                new IntersectionObserver(function (en) {
+                    if (en[0].isIntersecting) { var j = video.play(); if (j && j.catch) j.catch(function () {}); }
+                    else video.pause();
+                }, { threshold: 0.05 }).observe(video);
+            }
         })();
     </script>
 </body>

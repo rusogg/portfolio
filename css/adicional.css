@@ -127,7 +127,7 @@ img { max-width: 100%; }
 }
 
 .saludo {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1.35rem, 3.4vw, 2.4rem);
     color: var(--texto);
     margin-bottom: 0.2rem;
@@ -145,7 +145,8 @@ img { max-width: 100%; }
 .maquina {
     font-size: clamp(0.98rem, 1.6vw, 1.15rem);
     color: darkgrey;
-    font-family: "Courier New", Courier, monospace;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
     margin-bottom: 0.25rem;
     min-height: 1.6em;
 }
@@ -164,7 +165,7 @@ img { max-width: 100%; }
 
 .bajada {
     color: var(--texto-suave);
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1rem, 1.5vw, 1.15rem);
     line-height: 1.65;
     max-width: 46rem;
@@ -248,7 +249,7 @@ img { max-width: 100%; }
     display: block;
     margin-top: 4px;
     font-size: 0.82rem;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--texto-suave);
     line-height: 1.35;
 }
@@ -290,7 +291,7 @@ img { max-width: 100%; }
 }
 
 .subtitulo {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1rem, 1.8vw, 1.3rem);
     color: var(--azul);
     margin-bottom: clamp(20px, 3vh, 34px);
@@ -309,7 +310,7 @@ img { max-width: 100%; }
 }
 
 .frase {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1.5rem, 3.4vw, 2.4rem);
     color: var(--azul);
     line-height: 1.2;
@@ -319,7 +320,7 @@ img { max-width: 100%; }
 
 .parrafo {
     color: var(--texto-suave);
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1rem, 1.5vw, 1.12rem);
     line-height: 1.75;
 }
@@ -327,7 +328,7 @@ img { max-width: 100%; }
 .parrafo strong { color: var(--texto); font-weight: 500; }
 
 .rotulo {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1.05rem, 1.7vw, 1.3rem);
     color: #fff;
     margin: 1.4rem 0 0.9rem;
@@ -412,7 +413,8 @@ img { max-width: 100%; }
 }
 
 .etapa .anios {
-    font-family: "Courier New", Courier, monospace;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
     color: var(--azul);
     font-size: 0.95rem;
     white-space: nowrap;
@@ -420,7 +422,7 @@ img { max-width: 100%; }
 
 .etapa .puesto {
     color: var(--texto-suave);
-    font-weight: 300;
+    font-weight: 400;
     margin: 4px 0 0;
 }
 
@@ -450,7 +452,7 @@ img { max-width: 100%; }
 .frente p {
     margin: 0;
     font-size: 0.92rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.55;
     color: var(--texto-suave);
 }
@@ -469,7 +471,8 @@ img { max-width: 100%; }
 }
 
 .curso .anios {
-    font-family: "Courier New", Courier, monospace;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
     color: var(--azul);
     font-size: 0.85rem;
 }
@@ -484,7 +487,7 @@ img { max-width: 100%; }
 .curso p {
     margin: 0;
     font-size: 0.9rem;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--texto-suave);
     line-height: 1.5;
 }
@@ -539,7 +542,7 @@ img { max-width: 100%; }
 }
 
 .description-shot {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1rem, 2vw, 1.4rem);
     color: #fff;
     margin: 0;
@@ -608,7 +611,7 @@ img { max-width: 100%; }
 
 .carta p {
     color: #fff;
-    font-weight: 300;
+    font-weight: 400;
     font-size: 0.95rem;
     line-height: 1.6;
     margin: 0;
@@ -638,7 +641,8 @@ img { max-width: 100%; }
 
 .etiquetas li {
     font-size: 0.74rem;
-    font-family: "Courier New", Courier, monospace;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
     padding: 3px 9px;
     border-radius: 999px;
     background-color: rgba(25, 29, 40, 0.7);
@@ -704,14 +708,14 @@ img { max-width: 100%; }
 }
 
 .emprendimiento h3 {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1.7rem, 3.6vw, 2.4rem);
     color: rgb(81, 128, 200);
     text-align: center;
 }
 
 .emprendimiento p {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1rem, 1.6vw, 1.2rem);
     color: #fff;
     line-height: 1.7;
@@ -808,7 +812,7 @@ img { max-width: 100%; }
 }
 
 .cita {
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(1.05rem, 2vw, 1.4rem);
     color: #fff;
     max-width: 46rem;
@@ -918,4 +922,370 @@ img { max-width: 100%; }
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+/* ==========================================================================
+   Interacciones
+   ========================================================================== */
+
+.saltar {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 2000;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: var(--azul);
+    color: #0d1220;
+    font-weight: 700;
+    text-decoration: none;
+    transform: translateY(-160%);
+    transition: transform 0.2s;
+}
+
+.saltar:focus { transform: none; color: #0d1220; }
+
+/* Avance de lectura, arriba de todo */
+.avance {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--degradado);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    z-index: 1040;
+    pointer-events: none;
+}
+
+/* ---------- Botones: el degradado entra suave y el ícono acompaña ---------- */
+
+.boton {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.boton::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: var(--degradado);
+    opacity: 0;
+    transition: opacity 0.35s;
+    z-index: -1;
+}
+
+.boton-lleno:hover { background: var(--azul); color: #fff; }
+.boton:hover::before, .boton:focus-visible::before { opacity: 1; }
+.boton-borde:hover::before, .boton-borde:focus-visible::before { opacity: 0.22; }
+.boton:active { transform: translateY(0) scale(0.97); transition-duration: 0.08s; }
+
+.boton .icono { transition: transform 0.3s; }
+.boton:hover .mueve-x { transform: translateX(5px); }
+.boton:hover .mueve-y { transform: translateY(3px); }
+
+/* ---------- Menú ---------- */
+
+.barra { transition: background-color 0.3s, box-shadow 0.3s; }
+.barra.bajo { background-color: rgba(8, 10, 16, 0.92); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+
+.barra .nav-link { position: relative; }
+
+.barra .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0.85rem;
+    right: 0.85rem;
+    bottom: 4px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--degradado);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.3s;
+}
+
+.barra .nav-link:hover::after,
+.barra .nav-link.activo::after { transform: scaleX(1); }
+
+.barra .navbar-brand img { transition: transform 0.4s; }
+.barra .navbar-brand:hover img { transform: rotate(-8deg) scale(1.12); }
+
+/* ---------- Foto de portada: se inclina hacia el mouse ---------- */
+
+.foto-portada {
+    transition: transform 0.25s ease-out, border-color 0.4s, box-shadow 0.4s;
+    will-change: transform;
+}
+
+.foto-portada:hover {
+    border-color: var(--azul);
+    box-shadow: 0 18px 50px rgba(33, 212, 253, 0.18);
+}
+
+.foto-quien { transition: transform 0.6s, box-shadow 0.4s; }
+.foto-quien:hover { transform: scale(1.02) rotate(-1deg); box-shadow: 0 18px 50px rgba(13, 110, 253, 0.25); }
+
+/* ---------- Luz que sigue al mouse en las tarjetas ---------- */
+
+.luz { position: relative; }
+
+.luz::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s;
+    background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(120, 170, 255, 0.16), transparent 70%);
+}
+
+.carta.luz::after {
+    background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.22), transparent 70%);
+}
+
+@media (hover: hover) {
+    .luz:hover::after { opacity: 1; }
+    .luz:hover { border-color: rgba(100, 149, 237, 0.5); }
+}
+
+.carta, .grupo { transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s; }
+.dato, .curso, .etapa, .frente { transition: border-color 0.35s, background-color 0.35s; }
+
+@media (hover: hover) {
+    .carta:hover, .grupo:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .frente:hover { background-color: rgba(100, 149, 237, 0.1); }
+}
+
+.carta:active { transform: translateY(-2px) scale(0.99); }
+
+.fichas li { cursor: default; }
+@media (hover: hover) { .fichas li:hover { transform: translateY(-2px); } }
+.fichas li { transition: border-color 0.25s, color 0.25s, background-color 0.25s, transform 0.25s; }
+
+/* ---------- Tarjeta de proyecto: toda la tarjeta abre el detalle ---------- */
+
+.carta.proyecto { cursor: pointer; }
+
+.mas {
+    align-self: flex-start;
+    margin-top: 16px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--azul);
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s;
+}
+
+/* el botón cubre la tarjeta entera, así se puede tocar en cualquier parte */
+.mas::before { content: ""; position: absolute; inset: 0; z-index: 1; }
+.mas .icono { transition: transform 0.3s; }
+.carta:hover .mas, .carta:focus-within .mas { color: #fff; }
+.carta:hover .mas .icono { transform: translateX(5px); }
+.mas:focus-visible { outline: none; }
+.carta:has(.mas:focus-visible) { outline: 2px solid #21d4fd; outline-offset: 3px; }
+
+.modal-content.oscuro.ficha { background-color: var(--tarjeta); }
+.ficha .modal-header { align-items: flex-start; gap: 14px; padding: 22px 22px 0; }
+.ficha .modal-body { padding: 16px 22px 24px; }
+.ficha .cartaIcono { width: 54px; height: 54px; border-radius: 14px; margin: 0; flex: none; }
+.ficha .cartaIcono .icono { width: 26px; height: 26px; }
+.ficha .modal-title { font-size: 1.3rem; font-weight: 900; line-height: 1.2; }
+.ficha .entrada { color: var(--texto-suave); font-weight: 400; line-height: 1.65; margin: 0 0 18px; }
+.ficha h3 { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--azul); font-weight: 700; margin: 0 0 10px; }
+.ficha ul.puntos { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 10px; }
+.ficha ul.puntos li { display: flex; gap: 10px; color: #e7edf9; font-weight: 400; line-height: 1.55; font-size: 0.97rem; }
+.ficha ul.puntos .icono { color: #21d4fd; margin-top: 0.22em; }
+.ficha .parte { background-color: rgba(25, 29, 40, 0.65); border-radius: 12px; padding: 14px 16px; color: #e7edf9; font-weight: 400; line-height: 1.6; font-size: 0.95rem; margin-bottom: 4px; }
+.ficha .etiquetas li { background-color: rgba(25, 29, 40, 0.8); }
+.ficha .pasar { display: flex; justify-content: space-between; gap: 10px; margin-top: 20px; }
+.ficha .pasar .boton { padding: 0.5rem 0.9rem; font-size: 0.85rem; width: auto; }
+.ficha .pasar .atras .icono { transform: rotate(180deg); }
+.ficha .pasar .atras:hover .icono { transform: rotate(180deg) translateX(5px); }
+
+/* ---------- Línea de tiempo que se va llenando ---------- */
+
+.trayecto::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    width: 2px;
+    height: calc((100% - 20px) * var(--lleno, 0));
+    background: var(--degradado);
+    box-shadow: 0 0 12px rgba(33, 212, 253, 0.6);
+}
+
+.etapa::before { transition: background-color 0.4s, box-shadow 0.4s, transform 0.4s; z-index: 1; }
+.etapa.actual::before { background: var(--fondo); }
+.etapa.vista::before {
+    background: #21d4fd;
+    border-color: #21d4fd;
+    box-shadow: 0 0 0 5px rgba(33, 212, 253, 0.18);
+    transform: scale(1.1);
+}
+
+/* ---------- Galería ---------- */
+
+.imagebox { transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s; }
+
+.imagebox .ver {
+    position: absolute;
+    left: 50%;
+    top: 46%;
+    transform: translate(-50%, -30%);
+    opacity: 0;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: var(--degradado);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+}
+
+@media (hover: hover) {
+    .imagebox:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4); border-color: rgba(100, 149, 237, 0.55); }
+    .imagebox:hover .ver { opacity: 1; transform: translate(-50%, -50%); }
+    .imagebox:hover .foto { opacity: 0.45; }
+}
+
+.imagebox:has(:focus-visible) .ver { opacity: 1; transform: translate(-50%, -50%); }
+.imagebox .imagebox-desc2 img { transition: transform 0.3s; }
+.imagebox:hover .imagebox-desc2 img { transform: scale(1.08); }
+
+.contador {
+    margin-left: auto;
+    margin-right: 12px;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+}
+
+.carousel-control-prev, .carousel-control-next { width: 12%; transition: opacity 0.2s, background-color 0.2s; }
+.carousel-control-prev:hover, .carousel-control-next:hover { background-color: rgba(255, 255, 255, 0.05); }
+
+/* ---------- Emprendimientos ---------- */
+
+.emprendimiento-img { transition: transform 0.5s; }
+.emprendimiento:hover .emprendimiento-img { transform: scale(1.06) rotate(-2deg); }
+
+/* ---------- Contacto ---------- */
+
+.logo-contacto { transition: transform 0.5s; }
+.logo-contacto:hover { transform: rotate(6deg) scale(1.08); }
+
+.correo {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    max-width: 100%;
+    margin: 0 auto 26px;
+    padding: 6px 6px 6px 18px;
+    border-radius: 999px;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--tarjeta-borde);
+}
+
+.correo a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
+    font-size: clamp(0.85rem, 3.6vw, 1.05rem);
+    overflow-wrap: anywhere;
+}
+
+.correo a:hover { color: #21d4fd; }
+
+.copiar {
+    border: 0;
+    border-radius: 999px;
+    padding: 8px 14px;
+    background-color: rgba(100, 149, 237, 0.18);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    transition: background-color 0.3s, transform 0.15s;
+}
+
+.copiar:hover { background-color: rgba(100, 149, 237, 0.35); }
+.copiar:active { transform: scale(0.95); }
+.copiar.listo { background-color: #1f9d6b; }
+
+.social:active { transform: translateY(0) scale(0.94); }
+
+.subir { transition: opacity 0.3s, transform 0.3s, background 0.3s, box-shadow 0.3s; }
+.subir:hover { box-shadow: 0 10px 26px rgba(33, 212, 253, 0.35); }
+.subir:hover .icono { animation: saltito 0.7s ease-in-out infinite; }
+@keyframes saltito { 50% { transform: rotate(-90deg) translateX(4px); } }
+
+/* Las palabras gigantes se mueven apenas al hacer scroll */
+.gradiante { will-change: transform; }
+
+/* ---------- Letras con más cuerpo ---------- */
+
+body { font-weight: 400; }
+.saludo { font-weight: 500; }
+.frase { font-weight: 500; }
+.subtitulo, .rotulo { font-weight: 500; }
+.bajada, .parrafo, .cita, .emprendimiento p, .description-shot { color: #c5cddd; }
+.cita, .emprendimiento p, .description-shot { color: #eef2fa; }
+.parrafo strong { font-weight: 700; }
+.carta p { font-weight: 400; color: #eef2fa; }
+.frente p, .curso p, .etapa .puesto, .dato span { color: #bcc5d6; }
+.emprendimiento h3 { font-weight: 700; }
+.maquina { font-weight: 500; color: #b9c0cc; }
+.etiquetas li { font-size: 0.72rem; }
+.fichas li { font-weight: 500; }
+.ficha .entrada, .ficha ul.puntos li, .ficha .parte { font-weight: 400; }
+
+/* ---------- Herramientas por grupo ---------- */
+
+.cajas { display: grid; gap: 14px; }
+
+.caja-titulo {
+    display: block;
+    font-family: 'Roboto Mono', "Courier New", Courier, monospace;
+    font-weight: 500;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+.herramientas { gap: 10px; }
+.agrandar { width: 46px; height: 46px; }
+.agrandar.logo { object-fit: contain; padding: 9px; }
+.agrandar:hover { transform: translateY(-4px) scale(1.12); box-shadow: 0 8px 18px rgba(33, 212, 253, 0.25); }
+
+@media (max-width: 767.98px) {
+    .caja-titulo { text-align: center; }
+    .agrandar { width: 42px; height: 42px; }
+    .agrandar.logo { padding: 8px; }
 }

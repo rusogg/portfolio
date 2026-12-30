@@ -1,805 +1,733 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
-  <head>
-  
-    
+<head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+    <title>Agustín Gomez · Sistemas, desarrollo de software e IA</title>
+    <meta name="description" content="Víctor Agustín Gomez. Profesional de Sistemas en Corrientes, Argentina: desarrollo full stack, automatización de procesos, datos e inteligencia artificial aplicada.">
+    <meta name="theme-color" content="#191D28">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Agustín Gomez · Sistemas, desarrollo de software e IA">
+    <meta property="og:description" content="Desarrollo full stack, automatización de procesos, datos e inteligencia artificial aplicada.">
+    <meta property="og:image" content="imgs/rusogg.png">
+
     <link rel="icon" href="imgs/rusogg.png">
-   
-    
-    <title>Gomez Victor</title>
+
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
     <!-- Roboto -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Animar en scroll -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <!-- Css adicional -->
+    <link rel="stylesheet" href="css/adicional.css">
+</head>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
-     <!-- Css adicional -->
-  <link rel="stylesheet" href="css/adicional.css">
-  <!-- Animate css -->
-  <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-/>
-  
- <!-- Animar en scroll -->
-<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-  </head>
+<body>
 
-  <header class="">
-    <!-- Proyecto-->
-    <div class="mb-lg-5 ">
-    <nav class="navbar navbar-expand-xxl fixed-top navbar-dark " style="background-color: rgba(0, 0, 0, 0.799);">
-        <div class="container-fluid" > 
-          <button class="navbar-toggler " style="background-color: rgba(0, 0, 0, 0.799);" type="button" \  data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon " ></span>
-          </button>
-          <div class="collapse navbar-collapse "  id="navbarSupportedContent">
-            <ul class="navbar-nav mx-auto">
-              <li class="nav-item" style="padding-left: 13px; font-weight:900;">
-                <a class="nav-link nav-hover nav-click " href="#queHago"><i class="fa-solid fa-user-graduate"></i> QUIEN SOY</a>
-              </li>
-              <li class="nav-item" style="padding-left: 13px; font-weight: 900; ">
-                <a class="nav-link nav-hover nav-click" href="#servicios"> <i class="fa-solid fa-server"></i>  SERVICIOS</a>
-              </li>
-              <li class="nav-item" style="padding-left: 13px; font-weight: 900;">
-                <a class="nav-link nav-hover nav-click" href="#emprendimientos"> <i class="fa-solid fa-clipboard-question"> </i> EMPRENDIMIENTOS</a>
-              </li>
-              <li class="nav-item" style="padding-left: 13px; font-weight: 900;">
-                <a class="nav-link nav-hover nav-click" href="#portfolio"> <i class="fa-solid fa-toilet-portable"></i> </i> PORTFOLIO</a>
-              </li>
-              <li class="nav-item" style="padding-left: 13px; font-weight: 900;">
-                <a class="nav-link nav-hover nav-click" href="#contacto"> <i class="fa-solid fa-address-book"></i> </i> CONTACTO</a>
-              </li>
-            </ul>
-  
-        
+    <!-- Íconos (se usan con <use>) -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-persona" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+        <symbol id="i-maletin" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+        <symbol id="i-capas" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></symbol>
+        <symbol id="i-grilla" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+        <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+        <symbol id="i-sobre" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+        <symbol id="i-chispa" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3zM18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></symbol>
+        <symbol id="i-codigo" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+        <symbol id="i-flujo" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h5a4 4 0 0 1 4 4v5"/></symbol>
+        <symbol id="i-grafico" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/></symbol>
+        <symbol id="i-servidor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+        <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></symbol>
+        <symbol id="i-celular" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+        <symbol id="i-ruta" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></symbol>
+        <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-birrete" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
+    </svg>
 
-            
-          </div>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <body>
-    
-    
-    <div class="container col-xxl-8 px-4 py-5 principal  " style=" font-family: 'Roboto', sans-serif;">
-        <div class="row flex-lg-row-reverse align-items-center g-5 border-top border-4" >
-            
-            <div class=" col-md-12 col-sm-12 col-lg-3 align-content-center" data-aos="flip-up" data-aos-delay="300" data-aos-once="true"> 
-                
-                 <img src="imgs/foto.jpg" class="img-fluid rounded rounded-5 border border-5 border-secondary" alt="..."></a>
-                            
-            </div>
-            <div class="col-lg-9 col-md-12 col-sm-12">
-                <p style="font-weight:200; font-size: 5vh; color: azure;" data-aos="fade-down" data-aos-delay="50" data-aos-once="true">¡Hola! mi nombre es</p>
-                <h1 style="font-weight:900; font-size: 10vh; color: cornflowerblue;"
-                data-aos="fade-down" data-aos-delay="150" data-aos-once="true"
-                
-                >Gomez Agustin</h1>
-                <div class="mt-4">
-                    <p class="maquina">Estudiante.</p>
-                    <p class="maquina">Full-Stack developer.</p>
-                  </div>
-            </div>
-          </div>
-        </div>
-
-   
-
-    <div class="container text-center mb-5">
-    <div id="queHago" class="gradiante"
-    data-aos="fade-down"
-    data-aos-once="true"
-    >Que Hago</div>
-    </div>
-
-
-    <div class="container col-xxl-8 px-4 " style=" font-family: 'Roboto', sans-serif;">
-        <div class="row   g-5" >
-            
-            
-
-
-            <div class="col-md-12 col-sm-12 col-lg-4 " data-aos="fade-down" data-aos-delay="250" data-aos-once="true"> 
-                
-                 <img src="imgs/yo2.jpg" class="img-fluid rounded rounded-5 border border-5 border-primary" alt="..."></a>
-                            
-            </div>
-
-            <div class=" col-md-12 col-sm-12 col-lg-8">
-                <p  style="font-weight:200; font-size: 5vh; color: cornflowerblue;" data-aos="fade-down" data-aos-delay="50" data-aos-once="true"><ins>Soy un apa</ins>sionado de la tecnología</p>
-                <h1 class="lh-lg" style="font-weight:900; font-size: 3vh; color: rgb(96, 96, 96);"
-                data-aos="fade-down" data-aos-delay="150" data-aos-once="true"
-                
-                >Tengo 25 años, actualmente me encuentro estudiando Licenciatura en Sistemas de Información, en la facultad de Ciencias Exactas en la UNNE, estoy arrancando con mis primeros proyectos personales y a la espera de mi primer trabajo formal como programador.</h1>
-                <p style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255);" data-aos="fade-down" data-aos-delay="50" data-aos-once="true">Apps, herramientas y tecnologías que uso:</p>
-                <div class="row row-cols-6 row-cols-md-6 g-4"
-                data-aos="flip-left" data-aos-delay="250" data-aos-once="true"
-                >
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/java.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="JAVA"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/c.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="C"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/php.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="PHP"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/html-5.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="HTML5"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/css-3.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="CSS3"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/js.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="JAVASCRIPT"
-                ></div>
-            </div>
-            <div class="row row-cols-6 row-cols-md-6 g-4"
-            data-aos="flip-left" data-aos-delay="350" data-aos-once="true"
-            >
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/codeigniter.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="CODEIGNITER"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/laravel.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="LARAVEL"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/servidor-sql.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="SQL"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/mysql.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="MYSQL"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/bootstrap.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="BOOTSTRAP"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/git.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="GIT"
-                ></div>
-            </div>
-            <div class="row row-cols-6 row-cols-md-6 g-4"
-            data-aos="flip-left" data-aos-delay="450" data-aos-once="true"
-            >
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/adobe-animate.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="ADOBE ANIMATE"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/adobe-photoshop.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="ADOBE PHOTOSHOP."
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/after-effects.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="ADOBE AFTER EFFECTS"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/premiere.png" alt=""
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="ADOBE PREMIERE"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/icons8-obs-studio-500.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="OBS STUDIO"
-                ></div>
-                <div class="col mb-3 " ><img class="border border-3 rounded-circle agrandar" width="50" height="50" src="imgs/file_type_godot_icon_130566.png" alt="" 
-                    type="button" class="btn btn-secondary"
-                data-bs-toggle="tooltip" data-bs-placement="top"
-                data-bs-custom-class="custom-tooltip"
-                data-bs-title="GODOT ENGINE"
-                ></div>
-            </div>
-            </div>
-
-
-            
-          </div>
-        </div>
-
-    <div class="containerv-fluid align-content-center align-items-center justify-content-center">
-        <header class="vid align-content-center align-items-center justify-content-center ">
-        <div class="overlay align-content-center align-items-center justify-content-center "></div>
-        <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
-            <source src="https://res.cloudinary.com/dka70cdx4/video/upload/v1605766156/dev/shot_kauie3.mp4" type="video/mp4">
-        </video>
-
-        <div class="container h-100 arriba">
-        <div class="row h-100 align-items-center">
-            <div class="col-12 col-md-12 ">
-            <h1 class="title-shot " style="font-weight:900; font-size: 4vh; color: rgb(0, 89, 255); font-family: 'Roboto', sans-serif;" data-aos="fade-down" data-aos-delay="150" data-aos-once="true">Estoy disponible para crear proyectos</h1>
-            <p class="description-shot" style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255); font-family: 'Roboto', sans-serif;" data-aos="fade-down" data-aos-delay="150" data-aos-once="true">Actualmente estoy aceptando nuevos proyectos y me encantaría saber de los suyos.</p>
-            <p class="description-shot" style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255); font-family: 'Roboto', sans-serif;" data-aos="fade-down" data-aos-delay="150" data-aos-once="true">Tomate un minuto y cuéntame que tienes en mente.</p>
-            <div class="d-grid gap-2 col-4 mx-auto ">
-               <button onclick="location.href='https://mail.google.com/mail/?view=cm&fs=1&to=victorg9610@gmail.com'" style="font-family: 'Roboto', sans-serif;" type="button" class="btn btn-outline-secondary description-shot" data-aos="fade-down" data-aos-delay="350" data-aos-once="true"><i class="fa-solid fa-envelope-open-text" data-aos="fade-down" data-aos-delay="350" data-aos-once="true"></i> Comunicate</button>
-              </div>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-xl fixed-top navbar-dark barra" id="barra">
+        <div class="container-fluid px-3 px-lg-4">
+            <a class="navbar-brand" href="#inicio">
+                <img src="imgs/rusogg.png" alt="">
+                <span>AGUSTÍN GOMEZ</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-xl-1 py-2 py-xl-0">
+                    <li class="nav-item"><a class="nav-link" href="#queHago"><svg class="icono"><use href="#i-persona"/></svg> Quién soy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trayectoria"><svg class="icono"><use href="#i-maletin"/></svg> Trayectoria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios"><svg class="icono"><use href="#i-capas"/></svg> Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio"><svg class="icono"><use href="#i-grilla"/></svg> Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#emprendimientos"><svg class="icono"><use href="#i-idea"/></svg> Emprendimientos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto"><svg class="icono"><use href="#i-sobre"/></svg> Contacto</a></li>
+                </ul>
             </div>
         </div>
-        </div>
-        </header>
-    </div>
+    </nav>
 
-    <div class="container text-center mb-5">
-        <div class="gradiante"
-        data-aos="fade-down"
-        data-aos-once="true"
-        >Mi Pasión</div>
+    <main>
+
+        <!-- Portada -->
+        <section id="inicio" class="container col-xxl-9 px-4 principal">
+            <div class="row flex-md-row-reverse align-items-center g-4 g-lg-5 marco">
+                <div class="col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="300">
+                    <img src="imgs/foto.jpg" class="foto-portada" alt="Foto de Agustín Gomez" width="720" height="1344">
+                </div>
+                <div class="col-md-8 col-lg-9 textos">
+                    <p class="saludo" data-aos="fade-down" data-aos-delay="50">¡Hola! mi nombre es</p>
+                    <h1 class="nombre" data-aos="fade-down" data-aos-delay="150">Agustín Gomez</h1>
+                    <div class="mt-3 mb-3" data-aos="fade-down" data-aos-delay="250">
+                        <p class="maquina">Sistemas.</p>
+                        <p class="maquina"><span id="maquina" data-frases='["Full-Stack developer.","IA aplicada y agentes.","Automatización de procesos.","Datos y BI.","Infraestructura IT."]'>Full-Stack developer.</span><span class="cursor" aria-hidden="true"></span></p>
+                    </div>
+                    <p class="bajada" data-aos="fade-down" data-aos-delay="300">
+                        Convierto necesidades de la operación de todos los días en plataformas web, automatizaciones y asistentes con inteligencia artificial que la gente usa de verdad.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2 mt-4 acciones" data-aos="fade-down" data-aos-delay="350">
+                        <a class="boton boton-lleno" href="#portfolio">Ver proyectos <svg class="icono"><use href="#i-flecha"/></svg></a>
+                        <a class="boton boton-borde" href="cv/CV_Victor_Agustin_Gomez.pdf" target="_blank" rel="noopener"><svg class="icono"><use href="#i-bajar"/></svg> Descargar CV</a>
+                    </div>
+                    <div class="datos" data-aos="fade-up" data-aos-delay="400">
+                        <div class="dato"><b>2016</b><span>Trabajo en tecnología desde ese año</span></div>
+                        <div class="dato"><b>2022</b><span>En LX Argentina / Evolvere hasta hoy</span></div>
+                        <div class="dato"><b>60+</b><span>Módulos en la plataforma que desarrollo</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quién soy -->
+        <div class="container text-center mb-4 mb-lg-5">
+            <div id="queHago" class="gradiante" data-aos="fade-down" aria-hidden="true">Que Hago</div>
         </div>
 
-        <div class="container">
-            <p data-aos="fade-up" data-aos-delay="150" data-aos-once="true" style="font-weight:900; font-size: 5vh; color: cornflowerblue; font-family: 'Roboto', sans-serif; " >Servicios</p>
-            <div data-aos="fade-up" data-aos-delay="450" data-aos-once="true" class="linea"></div>
-            <p id="servicios"   style="font-weight: 100; font-size: 3vh; color: cornflowerblue; font-family: 'Roboto', sans-serif; " >Servicios ofrecidos a mis clientes</p>
+        <section class="container col-xxl-9 px-4" aria-label="Quién soy">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-4" data-aos="fade-down" data-aos-delay="250">
+                    <img src="imgs/yo2.jpg" class="foto-quien" alt="Agustín Gomez" width="960" height="960" loading="lazy">
+                </div>
+                <div class="col-lg-8">
+                    <p class="frase" data-aos="fade-down" data-aos-delay="50"><ins>Soy un apa</ins>sionado de la tecnología</p>
+                    <p class="parrafo" data-aos="fade-down" data-aos-delay="150">
+                        Soy de Corrientes, Argentina, y trabajo en tecnología desde 2016. Empecé en soporte técnico e infraestructura de redes y hoy me dedico al <strong>desarrollo de soluciones empresariales</strong>, la <strong>automatización de procesos</strong> y la <strong>inteligencia artificial aplicada</strong>.
+                    </p>
+                    <p class="parrafo" data-aos="fade-down" data-aos-delay="200">
+                        Combino desarrollo full stack, gestión de datos, integración de plataformas y soporte de infraestructura: puedo relevar una necesidad, diseñar la solución, construirla y dejarla funcionando en el servidor. En paralelo curso la Licenciatura en Sistemas de Información en la Facultad de Ciencias Exactas de la UNNE.
+                    </p>
+                    <p class="rotulo" data-aos="fade-down" data-aos-delay="50">Apps, herramientas y tecnologías que uso:</p>
+                    <div class="herramientas" data-aos="flip-left" data-aos-delay="250">
+                        <img class="agrandar" src="imgs/php.png" alt="PHP" data-bs-toggle="tooltip" data-bs-title="PHP" loading="lazy">
+                        <img class="agrandar" src="imgs/laravel.png" alt="Laravel" data-bs-toggle="tooltip" data-bs-title="LARAVEL" loading="lazy">
+                        <img class="agrandar" src="imgs/codeigniter.png" alt="CodeIgniter" data-bs-toggle="tooltip" data-bs-title="CODEIGNITER" loading="lazy">
+                        <img class="agrandar" src="imgs/js.png" alt="JavaScript" data-bs-toggle="tooltip" data-bs-title="JAVASCRIPT" loading="lazy">
+                        <img class="agrandar" src="imgs/html-5.png" alt="HTML5" data-bs-toggle="tooltip" data-bs-title="HTML5" loading="lazy">
+                        <img class="agrandar" src="imgs/css-3.png" alt="CSS3" data-bs-toggle="tooltip" data-bs-title="CSS3" loading="lazy">
+                        <img class="agrandar" src="imgs/bootstrap.png" alt="Bootstrap" data-bs-toggle="tooltip" data-bs-title="BOOTSTRAP" loading="lazy">
+                        <img class="agrandar" src="imgs/servidor-sql.png" alt="SQL Server" data-bs-toggle="tooltip" data-bs-title="SQL SERVER" loading="lazy">
+                        <img class="agrandar" src="imgs/mysql.png" alt="MySQL" data-bs-toggle="tooltip" data-bs-title="MYSQL" loading="lazy">
+                        <img class="agrandar" src="imgs/git.png" alt="Git" data-bs-toggle="tooltip" data-bs-title="GIT" loading="lazy">
+                        <img class="agrandar" src="imgs/java.png" alt="Java" data-bs-toggle="tooltip" data-bs-title="JAVA" loading="lazy">
+                        <img class="agrandar" src="imgs/c.png" alt="C" data-bs-toggle="tooltip" data-bs-title="C" loading="lazy">
+                        <img class="agrandar" src="imgs/file_type_godot_icon_130566.png" alt="Godot Engine" data-bs-toggle="tooltip" data-bs-title="GODOT ENGINE" loading="lazy">
+                        <img class="agrandar" src="imgs/after-effects.png" alt="Adobe After Effects" data-bs-toggle="tooltip" data-bs-title="ADOBE AFTER EFFECTS" loading="lazy">
+                        <img class="agrandar" src="imgs/adobe-photoshop.png" alt="Adobe Photoshop" data-bs-toggle="tooltip" data-bs-title="ADOBE PHOTOSHOP" loading="lazy">
+                        <img class="agrandar" src="imgs/premiere.png" alt="Adobe Premiere" data-bs-toggle="tooltip" data-bs-title="ADOBE PREMIERE" loading="lazy">
+                        <img class="agrandar" src="imgs/adobe-animate.png" alt="Adobe Animate" data-bs-toggle="tooltip" data-bs-title="ADOBE ANIMATE" loading="lazy">
+                        <img class="agrandar" src="imgs/icons8-obs-studio-500.png" alt="OBS Studio" data-bs-toggle="tooltip" data-bs-title="OBS STUDIO" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trayectoria -->
+        <div class="container text-center mt-5 mb-4 mb-lg-5">
+            <div id="trayectoria" class="gradiante" data-aos="fade-down" aria-hidden="true">Trayectoria</div>
         </div>
 
-        <div class="container justify-content-center" style="font-family: 'Roboto', sans-serif;">
+        <section class="container col-xxl-9 px-4" aria-label="Trayectoria">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Experiencia</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+
+            <div class="trayecto">
+                <article class="etapa actual" data-aos="fade-up" data-aos-delay="100">
+                    <div class="etapa-cabeza">
+                        <h3>LX Argentina S.A. / Evolvere</h3>
+                        <span class="anios">2022 — Actualidad</span>
+                    </div>
+                    <p class="puesto">Sistemas, desarrollo de software, automatización e infraestructura IT</p>
+                    <div class="frentes">
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-chispa"/></svg> IA aplicada y agentes</h4>
+                            <p>Asistentes corporativos y bots conversacionales: flujos de decisión, gestión de contexto, consultas en lenguaje natural, reportes e integración con WhatsApp y APIs.</p>
+                        </div>
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-codigo"/></svg> Transformación digital</h4>
+                            <p>Plataformas web para operaciones, RR. HH., compras, logística, soporte y gestión documental, con circuitos, permisos, notificaciones y tareas recurrentes automatizadas.</p>
+                        </div>
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-flujo"/></svg> Low-code y automatización</h4>
+                            <p>Aplicaciones con Google AppSheet, flujos con n8n e integración de Google Workspace; gobierno de aplicaciones y fuentes de datos.</p>
+                        </div>
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-grafico"/></svg> Analítica y datos</h4>
+                            <p>Consultas y modelos de datos en SQL Server, tableros de gestión, reportes y BI con Tableau, con visualizaciones integradas y control de accesos.</p>
+                        </div>
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-servidor"/></svg> Infraestructura y seguridad</h4>
+                            <p>Entornos Windows y Linux, redes, servidores, despliegues web, virtualización, accesos, firewall, cámaras IP y mantenimiento de servicios.</p>
+                        </div>
+                        <div class="frente">
+                            <h4><svg class="icono"><use href="#i-ruta"/></svg> Gestión y mejora continua</h4>
+                            <p>Relevamiento de necesidades, definición de soluciones, seguimiento de incidencias y mejoras, pruebas funcionales y coordinación de implementaciones.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="etapa" data-aos="fade-up" data-aos-delay="150">
+                    <div class="etapa-cabeza">
+                        <h3>SyK S.A.</h3>
+                        <span class="anios">2016 — 2022</span>
+                    </div>
+                    <p class="puesto">Mantenimiento / Soporte técnico. Soporte IT, diagnóstico, reparación y actualización de equipos e infraestructura de redes. Ahí hice también mis primeros sistemas: uno de tickets y otro de control de trabajos.</p>
+                </article>
+
+                <article class="etapa" data-aos="fade-up" data-aos-delay="200">
+                    <div class="etapa-cabeza">
+                        <h3>Contal S.A.</h3>
+                        <span class="anios">2015 — 2016</span>
+                    </div>
+                    <p class="puesto">Oficial electricista.</p>
+                </article>
+            </div>
+
+            <h2 class="titulo mt-5" data-aos="fade-up" data-aos-delay="150">Formación</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+
+            <div class="formacion">
+                <div class="curso" data-aos="fade-up" data-aos-delay="100">
+                    <span class="anios">2020 — en curso</span>
+                    <h4>Licenciatura en Sistemas de Información</h4>
+                    <p>Universidad Nacional del Nordeste, Facultad de Ciencias Exactas.</p>
+                </div>
+                <div class="curso" data-aos="fade-up" data-aos-delay="150">
+                    <span class="anios">2021</span>
+                    <h4>Desarrollo Web orientado a comercio electrónico I y II</h4>
+                    <p>UNNE. Front-end, back-end, PHP, MVC, bases de datos, alojamiento y despliegue de tiendas online.</p>
+                </div>
+                <div class="curso" data-aos="fade-up" data-aos-delay="200">
+                    <span class="anios">2021</span>
+                    <h4>Diplomatura en Testeo de Videojuegos</h4>
+                    <p>Universidad Nacional de Avellaneda / CUICA.</p>
+                </div>
+                <div class="curso" data-aos="fade-up" data-aos-delay="250">
+                    <span class="anios">Idiomas</span>
+                    <h4>Inglés intermedio</h4>
+                    <p>Lectura de documentación técnica y comunicación escrita.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Franja con video -->
+        <section class="vid" aria-label="Disponible para proyectos">
+            <video playsinline autoplay muted loop preload="metadata">
+                <source src="https://res.cloudinary.com/dka70cdx4/video/upload/v1605766156/dev/shot_kauie3.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+            <div class="arriba">
+                <h2 class="title-shot" data-aos="fade-down" data-aos-delay="150">Estoy disponible para crear proyectos</h2>
+                <p class="description-shot" data-aos="fade-down" data-aos-delay="200">Actualmente estoy aceptando nuevos proyectos y me encantaría saber de los tuyos.</p>
+                <p class="description-shot" data-aos="fade-down" data-aos-delay="250">Tomate un minuto y contame qué tenés en mente.</p>
+                <a class="boton boton-borde mt-3" href="mailto:victorg9610@gmail.com" data-aos="fade-down" data-aos-delay="350"><svg class="icono"><use href="#i-sobre"/></svg> Comunicate</a>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <div class="container text-center mt-5 mb-4 mb-lg-5">
+            <div class="gradiante" data-aos="fade-down" aria-hidden="true">Mi Pasión</div>
+        </div>
+
+        <section id="servicios" class="container" aria-label="Servicios">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Servicios</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">En qué te puedo ayudar</p>
+
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col">
-                  <div data-aos="flip-down" data-aos-delay="150" data-aos-once="true"  class=" card text-center align-items-center carta " style="height: 19rem; background-color: #1E2940;">
-                    <img src="imgs/1.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                    <div class="card-body">
-                      <h5 class="card-title" style="color: #1E2940;">Facturación Electrónica</h5>
-                      <p class="card-text text-white">Gestiono y desarrollo el esquema de facturación de acuerdo a sus necesidades. Apto para personas físicas y personas morales, genere fácilmente su presupuesto personalizado en muy pocos minutos sin complicaciones.</p>
+                <div class="col" data-aos="flip-down" data-aos-delay="100">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
+                        <h3>IA aplicada y agentes</h3>
+                        <p>Asistentes que responden con los datos de tu empresa y bots para web y WhatsApp, con gestión de contexto, herramientas propias y derivación a una persona cuando hace falta.</p>
                     </div>
-                  </div>
                 </div>
-                <div class="col">
-                    <div data-aos="flip-down" data-aos-delay="250" data-aos-once="true"  class=" card text-center align-items-center carta" style="height: 19rem; background-color: #1E2940;">
-                      <img  src="imgs/2.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                      <div class="card-body">
-                        <h5 class="card-title" style="color: #1E2940;">Diseño Web</h5>
-                        <p  class="card-text text-white">Creo y Diseño paginas web responsive originales adaptables a cualquier dispositivo, contamos con paquetes que se ajusta a sus necesidades que van desde emprendedor hasta tienda en linea.</p>
-                      </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="175">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-codigo"/></svg></span>
+                        <h3>Desarrollo web a medida</h3>
+                        <p>Portales y sistemas de gestión con roles y permisos, pensados para usarse igual de bien en el celular y en la computadora. Desde el relevamiento hasta la puesta en producción.</p>
                     </div>
-                  </div>
-                  <div class="col">
-                    <div  data-aos="flip-down" data-aos-delay="350" data-aos-once="true" class=" card text-center align-items-center carta" style="height: 19rem; background-color: #1E2940;">
-                      <img src="imgs/3.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                      <div class="card-body">
-                        <h5 class="card-title" style="color: #1E2940;">Branding</h5>
-                        <p class="card-text text-white">Elaboro tu entidad corporativa enfocado en el giro de tu negocio, establecemos los colores, logo, tarjeta de presentación, cartas membretadas con el objetivo de que tu negocio se posicione como una marca registrada.</p>
-                      </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="250">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-flujo"/></svg></span>
+                        <h3>Automatización y low-code</h3>
+                        <p>Circuitos que hoy viven en planillas y mensajes, llevados a aplicaciones con AppSheet, flujos con n8n e integraciones con Google Workspace.</p>
                     </div>
-                  </div>
-                  <div class="col">
-                    <div data-aos="flip-down" data-aos-delay="450" data-aos-once="true"  class=" card text-center align-items-center carta" style="height: 19rem; background-color: #1E2940;">
-                      <img src="imgs/4.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                      <div class="card-body">
-                        <h5 class="card-title" style="color: #1E2940;">Consultoría TI</h5>
-                        <p class="card-text text-white">Soporte técnico mantenimiento o asesoría por evento o por contrato mensual, implementamos sistemas de seguridad, cableado de voz y datos, instalación de software, capacitación profesional Microsoft.</p>
-                      </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="325">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
+                        <h3>Datos y tableros</h3>
+                        <p>Modelos y consultas en SQL Server, reportes en PDF y Excel, y tableros de gestión con Tableau o hechos a medida dentro de tu propia plataforma.</p>
                     </div>
-                  </div>
-                  <div class="col">
-                    <div data-aos="flip-down" data-aos-delay="550" data-aos-once="true"  class=" card text-center align-items-center carta" style="height: 19rem; background-color: #1E2940;">
-                      <img src="imgs/5.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                      <div class="card-body">
-                        <h5 class="card-title" style="color: #1E2940;">Diseño Personalizado</h5>
-                        <p class="card-text text-white">Me gusta que la calidad del diseño para el cliente o empresa sea muy buena, diferente e innovadora. Trato de hilar hasta el mas minimo detalle, no dudes en dejarlo en mis manos, no voy a defraudar.</p>
-                      </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="400">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-servidor"/></svg></span>
+                        <h3>Infraestructura y redes</h3>
+                        <p>Servidores Linux y Windows, despliegues web, virtualización, redes, firewall y cámaras IP. También armado, diagnóstico y actualización de equipos.</p>
                     </div>
-                  </div>
-                  <div class="col">
-                    <div data-aos="flip-down" data-aos-delay="650" data-aos-once="true"  class=" card text-center align-items-center carta" style="height: 19rem; background-color: #1E2940;">
-                      <img src="imgs/6.svg" alt="" width="100" height="80" class="mt-3 cartaIcono" >            
-                      <div class="card-body">
-                        <h5 class="card-title" style="color: #1E2940;">Computo</h5>
-                        <p class="card-text text-white">Soy un gran conocedor del hardware en todos sus aspectos, siempre intento buscar el mejor precio-calidad, por lo que puedo cotizar todo de acuerdo a tus necesidades y sin ningún compromiso.</p>
-                      </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="475">
+                    <div class="carta">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chip"/></svg></span>
+                        <h3>Integraciones e IoT</h3>
+                        <p>Conexión entre sistemas por APIs REST y webhooks, autenticación con OAuth 2.0 y JWT, y prototipos con ESP32 y Arduino para telemetría y monitoreo de activos.</p>
                     </div>
-                  </div>
-                  
-              </div>
+                </div>
             </div>
 
+            <h2 class="titulo mt-5" data-aos="fade-up" data-aos-delay="150">Competencias técnicas</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
 
-            <div data-aos="fade-up" data-aos-delay="150" data-aos-once="true" id="emprendimientos" class="container mt-5" style="font-family: 'Roboto', sans-serif;">
-                <p data-aos="fade-up" data-aos-delay="450" data-aos-once="true" style="font-weight:900; font-size: 5vh; color: cornflowerblue; font-family: 'Roboto', sans-serif; " >Emprendimientos</p>
-                <div  class="linea"></div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-chispa"/></svg> Inteligencia artificial y agentes</h3>
+                        <ul class="fichas">
+                            <li>OpenAI</li><li>ChatGPT</li><li>Gemini</li><li>Claude Code</li><li>APIs de IA</li><li>Agentes</li><li>Prompt engineering</li><li>Integración de herramientas</li><li>Gestión de contexto</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="150">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-codigo"/></svg> Desarrollo full stack</h3>
+                        <ul class="fichas">
+                            <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTMX</li><li>Bootstrap</li><li>Git</li><li>GitHub</li><li>C</li><li>Java</li><li>Godot</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-flujo"/></svg> Automatización y low-code</h3>
+                        <ul class="fichas">
+                            <li>AppSheet</li><li>n8n</li><li>Google Workspace</li><li>Google Sheets</li><li>Webhooks</li><li>WhatsApp Cloud API</li><li>Twilio</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-grafico"/></svg> Bases de datos y BI</h3>
+                        <ul class="fichas">
+                            <li>SQL Server</li><li>T-SQL</li><li>Vistas y triggers</li><li>Índices</li><li>Optimización de consultas</li><li>MySQL</li><li>Tableau Cloud</li><li>Tableau Bridge</li><li>Looker Studio</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="150">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-servidor"/></svg> Infraestructura, redes y seguridad</h3>
+                        <ul class="fichas">
+                            <li>Ubuntu Server</li><li>Windows Server</li><li>Active Directory</li><li>Hyper-V</li><li>Nginx</li><li>PHP-FPM</li><li>SSL/TLS</li><li>DNS</li><li>MikroTik</li><li>Fortinet</li><li>UniFi</li><li>NVR y cámaras</li><li>MeshCentral</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="grupo">
+                        <h3><svg class="icono"><use href="#i-chip"/></svg> Integraciones e IoT</h3>
+                        <ul class="fichas">
+                            <li>APIs REST</li><li>OAuth 2.0</li><li>JWT</li><li>ESP32</li><li>Arduino</li><li>Sensores</li><li>Telemetría</li><li>VPS</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div  class="container col-xxl-8 px-4 py-5  " style=" font-family: 'Roboto', sans-serif;">
-                <div class="row flex-lg-row-reverse align-items-center g-5 " >
-                    
-                    <div  class="col-md-12 col-sm-12 col-lg-3 align-content-center" > 
-                        
-                         <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/chedle png_Mesa de trabajo 1-02.png" class="img-fluid " alt="..."></a>
-                                    
-                    </div>
-                    <div class=" col-md-12 col-sm-12 col-lg-9">
-                        <p  data-aos="fade-down" data-aos-delay="150" data-aos-once="true" style="font-weight:200; font-size: 5vh; color: rgb(81, 128, 200); text-align: center;" >CHEDLE</p>
-                        <h1 data-aos="fade-down" data-aos-delay="250" data-aos-once="true" style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255);"
-              
-                        
-                        >Chedle, es un videojuego desarrollado en GODOT, para la plataforma de android. Basado en el famoso wordle, pero con lunfardo argentino y coleccionables autoctonos. Actualmente se encuentra en la ultima etapa de su desasrrollo. En un mes aproximadamente se habilitará la descarga en la playstore de android y posteriormente en un futuro quisiera poder exportarla tambien a IOS.</h1>
-                    </div>
-                  </div>
-                </div>
-
-                <div  class="container col-xxl-8 px-4 py-5  " style=" font-family: 'Roboto', sans-serif;">
-                    <div class="row align-items-center g-5 " >
-                        
-                        <div  class="col-md-12 col-sm-12 col-lg-3 align-content-center" > 
-                            
-                             <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/RusoKetchup.png" class="img-fluid" alt="..."></a>
-                                        
-                        </div>
-                        <div class="col-md-12 col-sm-12 col-lg-9">
-                            <p  data-aos="fade-down" data-aos-delay="150" data-aos-once="true" style="font-weight:200; font-size: 5vh; color: rgb(81, 128, 200); text-align: center;" >RusoGG</p>
-                            <h1 data-aos="fade-down" data-aos-delay="250" data-aos-once="true" style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255);"
-                  
-                            
-                            >RusoGG, es mi canal de Twitch, una manera de divertirme y distraerme cuando no estoy trabajando en algo. Como todo lo que hago doy el 100% de mi en stream ademas de ponerle mucho amor a mi canal, innovando con animaciones, emotes, bots, etc. </h1>
-                        </div>
-                      </div>
-                    </div>
-
-        
-
-                <div class="container text-center mt-5 mb-5">
-                    <div class="gradiante"
-                    data-aos="fade-down"
-                    data-aos-once="true"
-                    >Portfolio</div>
-                </div>
-
-                <div class="container mt-5" style="font-family: 'Roboto', sans-serif;">
-                    <p data-aos="fade-up" data-aos-delay="150" data-aos-once="true"   style="font-weight:900; font-size: 5vh; color: cornflowerblue; font-family: 'Roboto', sans-serif; " >Proyectos recientes</p>
-                    <div id="portfolio" data-aos="fade-up" data-aos-delay="450" data-aos-once="true"  class="linea"></div>
-                </div>
-
-                <div class="container" style="font-family: 'Roboto', sans-serif;">
-                    <div class="row row-cols-sm-1 row-cols-lg-3 row-cols-md-2 g-4">
-                      <div class="col">
-                        <div class="imagebox">
-                          <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="#hola" >
-                            <span class="imagebox-desc2">
-                                <div data-aos="zoom-in" data-aos-delay="450" data-aos-once="true" class="row row-cols-1 row-cols-md-12 ">
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/c.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded"  width="20" height="20" src="imgs/file_type_godot_icon_130566.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded"  width="20" height="20" src="imgs/adobe-photoshop.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded"  width="20" height="20" src="imgs/adobe-animate.png" alt="" >
-                                    </div>  
-                                </div>
-                                
-                            </span>
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/chedlee.PNG" width="300" height="290" alt="..."></a>
-                            <span data-bs-toggle="modal" data-bs-target="#exampleModal" href="#hola" class="imagebox-desc">Chedle - Personal</span>
-                          </a>
-                        </div>
-                      </div>
-                      <div class="col">
-                        <div class="imagebox">
-                          <a data-bs-toggle="modal" data-bs-target="#exampleModal2" href="#hola">
-                            <span class="imagebox-desc2">
-                                <div data-aos="zoom-in" data-aos-delay="450" data-aos-once="true" class="row row-cols-1 row-cols-md-12 ">
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/html-5.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/css-3.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/bootstrap.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/php.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/codeigniter.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/js.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/mysql.png" alt="" >
-                                    </div> 
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/adobe-photoshop.png" alt="" >
-                                    </div>
-                                </div>
-                                
-                            </span>
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/tallerSport.PNG" width="300" height="290" alt="..."></a>
-                            <span data-bs-toggle="modal" data-bs-target="#exampleModal2" href="#hola" class="imagebox-desc">Ecommerce deporte - Taller1</span>
-                          </a>
-                        </div>
-                      </div>
-                      <div class="col">
-                        <div class="imagebox">
-                          <a data-bs-toggle="modal" data-bs-target="#exampleModal3" href="#hola">
-                            <span class="imagebox-desc2">
-                                <div data-aos="zoom-in" data-aos-delay="450" data-aos-once="true" class="row row-cols-1 row-cols-md-12 ">
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/html-5.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/css-3.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/bootstrap.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/php.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/js.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/mysql.png" alt="" >
-                                    </div> 
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/adobe-photoshop.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/after-effects.png" alt="" >
-                                    </div>
-                                </div>
-                                
-                            </span>
-                            
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/tickets.PNG" width="300" height="290" alt="..."></a>
-                            <span data-bs-toggle="modal" data-bs-target="#exampleModal3" href="#hola" class="imagebox-desc">Sistema Tickets - SyK</span>
-                          </a>
-                        </div>
-                      </div>
-                      <div class="col">
-                        <div class="imagebox">
-                          <a data-bs-toggle="modal" data-bs-target="#exampleModal4" href="#hola">
-                            <span class="imagebox-desc2">
-                                <div data-aos="zoom-in" data-aos-delay="450" data-aos-once="true" class="row row-cols-1 row-cols-md-12 ">
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/html-5.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/css-3.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/bootstrap.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/php.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/js.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/mysql.png" alt="" >
-                                    </div> 
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/adobe-photoshop.png" alt="" >
-                                    </div>
-                                </div>
-                                
-                            </span>
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/trabajos.PNG" width="300" height="290" alt="..."></a>
-                            <span data-bs-toggle="modal" data-bs-target="#exampleModal4" href="#hola" class="imagebox-desc">Sistema control de trabajo - SyK</span>
-                            
-                          </a>
-                        </div>
-                      </div>
-                      <div class="col">
-                        <div class="imagebox">
-                          <a href="https://www.twitch.tv/rusogg">
-                            <span class="imagebox-desc2">
-                                <div data-aos="zoom-in" data-aos-delay="450" data-aos-once="true" class="row row-cols-1 row-cols-md-12 ">
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/icons8-obs-studio-500.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/adobe-photoshop.png" alt="" >
-                                    </div>
-                                    <div class="col">
-                                        <img class="border border-3 rounded" width="20" height="20" src="imgs/after-effects.png" alt="" >
-                                    </div>
-                                </div>
-                                
-                            </span>
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/streamm.PNG" width="300" height="290" alt="..."></a>
-                            <span href="https://www.twitch.tv/rusogg" class="imagebox-desc">RusoGG - Personal - Canal Twitch</span>
-                          </a>
-                        </div>
-                      </div>
-                      <div class="col">
-                        <div class="imagebox">
-                          <a data-bs-toggle="modal" data-bs-target="#exampleModal5" href="#hola">
-                            <img data-aos="zoom-in" data-aos-delay="150" data-aos-once="true" src="imgs/a.jpg" width="300" height="290" alt="..."></a>
-                            <span data-bs-toggle="modal" data-bs-target="#exampleModal5" href="#hola" class="imagebox-desc">Soporte tecnico - Syk</span>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-
-                <div class="container text-center mt-5 mb-5">
-                    <div class="gradiante"
-                    data-aos="fade-down"
-                    data-aos-once="true"
-                    >Contactame</div>
-                </div>
-
-                <div class="container justify-content-center" style="display: flex; align-items: center;
-                justify-content: center;" >
-                    <img id="contacto"  src="imgs/rusogg.png" class="img  rounded rounded-5" width="130" height="160" alt="..."></a>
-
-                    
-                </div>
-
-                <div class="container justify-content-center text-center " style="display: flex; align-items: center; 
-                justify-content: center;">
-                
-                    <h1 style="font-weight:200; font-size: 3vh; color: rgb(255, 255, 255);"
-                        
-                        
-                        >"Si tiene una oferta de trabajo, una propuesta de proyecto, estás interesado en que trabajemos juntos o simplemente quiere saludarme, contáctame aquí."</h1>
-                </div>
-
-                <div class="container justify-content-center" style="display: flex; align-items: center;
-                justify-content: center;" >
-
-
-                <div class="row row-cols-5 row-cols-md-5 g-4 ">
-                    
-                    <div class="col"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=victorg9610@gmail.com"><img  src="imgs/4202011emailgmaillogomailsocialsocialmedia-115677_115624.png" class="img social border border-3 rounded rounded-3  border-primary p-2" width="52" height="52" alt="..."></a></div>
-                    <div class="col"><a href="https://www.instagram.com/rusogg9/"><img  src="imgs/instagram.png" class="img  social border border-3 rounded rounded-3  border-primary p-2" width="52" height="52" alt="..."></a></div>
-                    <div class="col"><a href="https://www.linkedin.com/in/victor-agustin-gomez-721723210/"><img  src="imgs/linkedin.png" class="img  social border border-3 rounded rounded-3  border-primary p-2" width="52" height="52" alt="..."></a></div>
-                    <div class="col"><a href="https://github.com/rusogg"><img  src="imgs/github-logo_icon-icons.com_73546.png" class="img   social border border-3 rounded rounded-3  border-primary p-2" width="52" height="52" alt="..."></a></div>
-                    <div class="col "><a href="https://drive.google.com/file/d/1ZIUaetYll-7q1MSbV7BfuMlu1UG8fHE1/view?usp=sharing"> <img  src="imgs/download_icon_128877.png" class="img  social border border-3 rounded rounded-3  border-primary p-2" width="52" height="52" alt="..."></a></div>
-                </div>
-                </div>
-                
-                
-
-
-                <!-- Modal -->
-<div  class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-    <div  class="modal-dialog modal-xl">
-      <div style="background-color: black;" class="modal-content">
-        <div class="modal-header">
-         
-          <button style="background-color: rgb(9, 38, 183);" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <!-- Portfolio -->
+        <div class="container text-center mt-5 mb-4 mb-lg-5">
+            <div id="portfolio" class="gradiante" data-aos="fade-down" aria-hidden="true">Portfolio</div>
         </div>
-        <div class="modal-body">
-          <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="imgs/chedle1.PNG" class="d-block w-100" width="10" height="550" alt="...">
-              </div>
-              <div class="carousel-item">
-                <img src="imgs/chedle2.PNG" class="d-block w-100" width="10" height="550"  alt="...">
-              </div>
-              <div class="carousel-item">
-                <img src="imgs/chedle3.PNG" class="d-block w-100" width="10" height="550"  alt="...">
-              </div>
-              <div class="carousel-item">
-                <img src="imgs/chedle4.PNG" class="d-block w-100" width="10" height="550"  alt="...">
-              </div>
+
+        <section class="container" aria-label="Portfolio">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Proyectos recientes</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">Lo que vengo construyendo en LX Argentina / Evolvere</p>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-grilla"/></svg></span>
+                        <h3>Plataforma de gestión multiempresa</h3>
+                        <p>Un solo portal para operaciones, RR. HH., compras, logística, soporte, posventa y gestión documental. Cada persona ve y hace solo lo que le corresponde según su puesto y sector, con avisos y circuitos de autorización propios.</p>
+                        <ul class="etiquetas"><li>Laravel</li><li>HTMX</li><li>Alpine.js</li><li>Tailwind</li><li>SQL Server</li></ul>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
+                        <h3>Asistente corporativo de datos</h3>
+                        <p>Se le pregunta en lenguaje natural y responde con los datos reales de la empresa, respetando los permisos de quien pregunta. Explica circuitos, arma reportes en PDF y Excel y, si no encuentra algo, dice por qué en lugar de inventar.</p>
+                        <ul class="etiquetas"><li>OpenAI API</li><li>Agentes</li><li>Herramientas</li><li>Solo lectura</li></ul>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chat"/></svg></span>
+                        <h3>Atención y pedidos por WhatsApp</h3>
+                        <p>Bots con IA para chat web y WhatsApp: entienden el pedido en una conversación, arman el borrador y la persona lo confirma con un toque. Con gestión de contexto y derivación a operadores humanos.</p>
+                        <ul class="etiquetas"><li>WhatsApp Cloud API</li><li>Twilio</li><li>n8n</li><li>APIs REST</li></ul>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-celular"/></svg></span>
+                        <h3>Operación en la calle, desde el celular</h3>
+                        <p>Módulos para quienes trabajan fuera de la oficina: visitas con checklist, solicitudes, reclamos con firma y ubicación. Siguen funcionando sin señal y se sincronizan solos al volver la conexión.</p>
+                        <ul class="etiquetas"><li>App Android</li><li>Sin conexión</li><li>GPS</li><li>Google Maps</li></ul>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-ruta"/></svg></span>
+                        <h3>Recorridos guiados y manual de uso</h3>
+                        <p>Cada pantalla explica cómo se usa con un recorrido paso a paso y una práctica con datos de mentira. El manual se arma por circuitos de punta a punta y le muestra a cada uno solo lo que puede usar.</p>
+                        <ul class="etiquetas"><li>UX</li><li>Onboarding</li><li>JavaScript</li><li>Permisos</li></ul>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                    <article class="carta proyecto">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
+                        <h3>BI, integraciones y automatización</h3>
+                        <p>Tableros corporativos y Tableau integrado a la web, aplicaciones AppSheet para digitalizar procesos e integraciones con el sistema de gestión contable, facturación electrónica y firma de documentos.</p>
+                        <ul class="etiquetas"><li>Tableau</li><li>AppSheet</li><li>T-SQL</li><li>Webhooks</li></ul>
+                    </article>
+                </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
-          </div>
-            
+
+            <h2 class="titulo mt-5" data-aos="fade-up" data-aos-delay="150">Proyectos anteriores</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">Tocá cada uno para verlo</p>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="imagebox">
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#modalChedle" aria-label="Ver Chedle">
+                            <span class="imagebox-desc2">
+                                <img src="imgs/c.png" alt="C">
+                                <img src="imgs/file_type_godot_icon_130566.png" alt="Godot">
+                                <img src="imgs/adobe-photoshop.png" alt="Photoshop">
+                                <img src="imgs/adobe-animate.png" alt="Animate">
+                            </span>
+                            <img class="foto" src="imgs/chedlee.PNG" alt="" loading="lazy">
+                            <span class="imagebox-desc">Chedle - Personal</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="imagebox">
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="XyGiCg1U5FE" data-titulo="Ecommerce deporte - Taller 1" aria-label="Ver Ecommerce deporte">
+                            <span class="imagebox-desc2">
+                                <img src="imgs/html-5.png" alt="HTML5">
+                                <img src="imgs/css-3.png" alt="CSS3">
+                                <img src="imgs/bootstrap.png" alt="Bootstrap">
+                                <img src="imgs/php.png" alt="PHP">
+                                <img src="imgs/codeigniter.png" alt="CodeIgniter">
+                                <img src="imgs/js.png" alt="JavaScript">
+                                <img src="imgs/mysql.png" alt="MySQL">
+                            </span>
+                            <img class="foto" src="imgs/tallerSport.PNG" alt="" loading="lazy">
+                            <span class="imagebox-desc">Ecommerce deporte - Taller 1</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="imagebox">
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="8LQTyhekK-U" data-titulo="Sistema de tickets - SyK" aria-label="Ver Sistema de tickets">
+                            <span class="imagebox-desc2">
+                                <img src="imgs/html-5.png" alt="HTML5">
+                                <img src="imgs/css-3.png" alt="CSS3">
+                                <img src="imgs/bootstrap.png" alt="Bootstrap">
+                                <img src="imgs/php.png" alt="PHP">
+                                <img src="imgs/js.png" alt="JavaScript">
+                                <img src="imgs/mysql.png" alt="MySQL">
+                                <img src="imgs/after-effects.png" alt="After Effects">
+                            </span>
+                            <img class="foto" src="imgs/tickets.PNG" alt="" loading="lazy">
+                            <span class="imagebox-desc">Sistema Tickets - SyK</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="imagebox">
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="7Iw5K2qw1pM" data-titulo="Sistema de control de trabajo - SyK" aria-label="Ver Sistema de control de trabajo">
+                            <span class="imagebox-desc2">
+                                <img src="imgs/html-5.png" alt="HTML5">
+                                <img src="imgs/css-3.png" alt="CSS3">
+                                <img src="imgs/bootstrap.png" alt="Bootstrap">
+                                <img src="imgs/php.png" alt="PHP">
+                                <img src="imgs/js.png" alt="JavaScript">
+                                <img src="imgs/mysql.png" alt="MySQL">
+                            </span>
+                            <img class="foto" src="imgs/trabajos.PNG" alt="" loading="lazy">
+                            <span class="imagebox-desc">Sistema control de trabajo - SyK</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="imagebox">
+                        <a href="https://www.twitch.tv/rusogg" target="_blank" rel="noopener" aria-label="Abrir el canal de Twitch RusoGG">
+                            <span class="imagebox-desc2">
+                                <img src="imgs/icons8-obs-studio-500.png" alt="OBS Studio">
+                                <img src="imgs/adobe-photoshop.png" alt="Photoshop">
+                                <img src="imgs/after-effects.png" alt="After Effects">
+                            </span>
+                            <img class="foto" src="imgs/streamm.PNG" alt="" loading="lazy">
+                            <span class="imagebox-desc">RusoGG - Personal - Canal Twitch</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="imagebox">
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#modalSoporte" aria-label="Ver fotos de soporte técnico">
+                            <img class="foto" src="imgs/a.jpg" alt="" loading="lazy">
+                            <span class="imagebox-desc">Soporte técnico - SyK</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emprendimientos -->
+        <section id="emprendimientos" class="container mt-5" aria-label="Emprendimientos">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Emprendimientos</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+
+            <div class="row flex-lg-row-reverse align-items-center g-4 g-lg-5 py-4 emprendimiento">
+                <div class="col-lg-3">
+                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/chedle png_Mesa de trabajo 1-02.png" class="emprendimiento-img" alt="Logo de Chedle" loading="lazy">
+                </div>
+                <div class="col-lg-9">
+                    <h3 data-aos="fade-down" data-aos-delay="150">CHEDLE</h3>
+                    <p data-aos="fade-down" data-aos-delay="250">Chedle es un videojuego que desarrollé en Godot para Android. Está basado en el famoso Wordle, pero con lunfardo argentino y coleccionables autóctonos. Todo lo hice yo: la programación, el arte y las animaciones.</p>
+                </div>
+            </div>
+
+            <div class="row align-items-center g-4 g-lg-5 py-4 emprendimiento">
+                <div class="col-lg-3">
+                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/RusoKetchup.png" class="emprendimiento-img" alt="Logo de RusoGG" loading="lazy">
+                </div>
+                <div class="col-lg-9">
+                    <h3 data-aos="fade-down" data-aos-delay="150">RusoGG</h3>
+                    <p data-aos="fade-down" data-aos-delay="250">RusoGG es mi canal de Twitch, una manera de divertirme y distraerme cuando no estoy trabajando en algo. Como en todo lo que hago, doy el 100% en cada stream y le pongo mucho amor al canal, innovando con animaciones, emotes y bots propios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <div class="container text-center mt-5 mb-4 mb-lg-5">
+            <div class="gradiante" data-aos="fade-down" aria-hidden="true">Contactame</div>
+        </div>
+
+        <section id="contacto" class="container text-center" aria-label="Contacto">
+            <img src="imgs/rusogg.png" class="logo-contacto" alt="RusoGG" loading="lazy">
+            <p class="cita">"Si tenés una oferta de trabajo, una propuesta de proyecto, te interesa que trabajemos juntos o simplemente querés saludarme, contactame acá."</p>
+            <div class="redes">
+                <a class="social" href="mailto:victorg9610@gmail.com" aria-label="Escribirme por correo" data-bs-toggle="tooltip" data-bs-title="Correo"><img src="imgs/4202011emailgmaillogomailsocialsocialmedia-115677_115624.png" alt=""></a>
+                <a class="social" href="https://www.instagram.com/rusogg9/" target="_blank" rel="noopener" aria-label="Instagram" data-bs-toggle="tooltip" data-bs-title="Instagram"><img src="imgs/instagram.png" alt=""></a>
+                <a class="social" href="https://www.linkedin.com/in/victor-agustin-gomez-721723210/" target="_blank" rel="noopener" aria-label="LinkedIn" data-bs-toggle="tooltip" data-bs-title="LinkedIn"><img src="imgs/linkedin.png" alt=""></a>
+                <a class="social" href="https://github.com/rusogg" target="_blank" rel="noopener" aria-label="GitHub" data-bs-toggle="tooltip" data-bs-title="GitHub"><img class="clara" src="imgs/github-logo_icon-icons.com_73546.png" alt=""></a>
+                <a class="social" href="cv/CV_Victor_Agustin_Gomez.pdf" target="_blank" rel="noopener" aria-label="Descargar mi CV" data-bs-toggle="tooltip" data-bs-title="Descargar CV"><img class="clara" src="imgs/download_icon_128877.png" alt=""></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <img src="imgs/pngwing.com.png" alt="" width="1590" height="393" loading="lazy">
+        <div class="firma">Víctor Agustín Gomez · Corrientes, Argentina · <span id="anio">2026</span></div>
+    </footer>
+
+    <button type="button" class="subir" id="subir" aria-label="Volver arriba"><svg class="icono"><use href="#i-flecha"/></svg></button>
+
+    <!-- Ventanas -->
+    <div class="modal fade" id="modalChedle" tabindex="-1" aria-labelledby="tituloChedle" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content oscuro">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="tituloChedle">Chedle</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="carruselChedle" class="carousel slide">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active"><img src="imgs/chedle1.PNG" alt="Chedle, captura 1" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle2.PNG" alt="Chedle, captura 2" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle3.PNG" alt="Chedle, captura 3" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle4.PNG" alt="Chedle, captura 4" loading="lazy"></div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselChedle" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carruselChedle" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
-      </div>
     </div>
 
-
-
-        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-xl">
-              <div style="background-color: black;" class="modal-content">
+    <!-- Un solo reproductor para los tres videos: se carga recién al abrir y se corta al cerrar -->
+    <div class="modal fade" id="modalVideo" tabindex="-1" aria-labelledby="tituloVideo" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content oscuro">
                 <div class="modal-header">
-                 
-                  <button style="background-color: rgb(9, 38, 183);" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h2 class="modal-title" id="tituloVideo">Video</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
                     <div class="ratio ratio-16x9">
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/XyGiCg1U5FE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    
+                        <iframe id="reproductor" src="about:blank" title="Video del proyecto" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                     </div>
                 </div>
-              </div>
             </div>
+        </div>
+    </div>
 
-
-            <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                <div class="modal-dialog modal-xl">
-                  <div style="background-color: black;" class="modal-content">
-                    <div class="modal-header">
-                     
-                      <button style="background-color: rgb(9, 38, 183);" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <div class="ratio ratio-16x9">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/8LQTyhekK-U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                        
-                        </div>
-                    </div>
-                  </div>
+    <div class="modal fade" id="modalSoporte" tabindex="-1" aria-labelledby="tituloSoporte" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content oscuro">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="tituloSoporte">Soporte técnico - SyK</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
-
-                <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                    <div class="modal-dialog modal-xl">
-                      <div style="background-color: black;" class="modal-content">
-                        <div class="modal-header">
-                         
-                          <button style="background-color: rgb(9, 38, 183);" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body">
+                    <div id="carruselSoporte" class="carousel slide">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active"><img src="imgs/a.jpg" alt="Soporte técnico, foto 1" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/b.jpg" alt="Soporte técnico, foto 2" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/c.jpg" alt="Soporte técnico, foto 3" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/d.jpg" alt="Soporte técnico, foto 4" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/e.jpg" alt="Soporte técnico, foto 5" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/f.jpg" alt="Soporte técnico, foto 6" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/g.jpg" alt="Soporte técnico, foto 7" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/h.jpg" alt="Soporte técnico, foto 8" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/i.jpg" alt="Soporte técnico, foto 9" loading="lazy"></div>
                         </div>
-                        <div class="modal-body">
-                            <div class="ratio ratio-16x9">
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/7Iw5K2qw1pM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                            </div>
-                            
-                            </div>
-                        </div>
-                      </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselSoporte" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carruselSoporte" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-                    <div class="modal fade" id="exampleModal5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                        <div class="modal-dialog modal-xl">
-                          <div style="background-color: black;" class="modal-content">
-                            <div class="modal-header">
-                             
-                              <button style="background-color: rgb(9, 38, 183);" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carouselExampleControls2" class="carousel slide" data-bs-ride="carousel">
-                                    <div class="carousel-inner">
-                                      <div class="carousel-item active">
-                                        <img src="imgs/a.jpg" class="d-block w-100" width="10" height="650" alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/b.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/c.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/d.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/e.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/f.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/g.jpg  " class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/h.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                      <div class="carousel-item">
-                                        <img src="imgs/i.jpg" class="d-block w-100" width="10" height="650"  alt="...">
-                                      </div>
-                                    </div>
-                                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls2" data-bs-slide="prev">
-                                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                      <span class="visually-hidden">Previous</span>
-                                    </button>
-                                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls2" data-bs-slide="next">
-                                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                      <span class="visually-hidden">Next</span>
-                                    </button>
-                                  </div>
-                                
-                                </div>
-                            </div>
-                          </div>
-                        </div>
- 
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        (function () {
+            var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  </body>
+            // Animaciones al hacer scroll. Si la librería no cargó, se muestra todo igual.
+            if (window.AOS && !quieto) {
+                AOS.init({ once: true, duration: 600, offset: 60 });
+            } else {
+                document.querySelectorAll('[data-aos]').forEach(function (el) { el.removeAttribute('data-aos'); });
+            }
 
-  
+            if (window.bootstrap) {
+                document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) { new bootstrap.Tooltip(el); });
+            }
 
-  <footer>
-    
-    <img  src="imgs/pngwing.com.png" class="d-block w-100 h-100" alt="..." alt="..." style="bottom: 0; "></a>
-    
-</footer>
+            document.getElementById('anio').textContent = new Date().getFullYear();
 
+            // Máquina de escribir
+            var maquina = document.getElementById('maquina');
+            if (maquina && !quieto) {
+                var frases = JSON.parse(maquina.dataset.frases);
+                // la primera frase se queda un rato antes de empezar a borrarse
+                var cual = 0, largo = frases[0].length + 50, borrando = true;
+                (function escribir() {
+                    var frase = frases[cual];
+                    largo += borrando ? -1 : 1;
+                    maquina.textContent = frase.slice(0, largo);
+                    var espera = borrando ? 35 : 70;
+                    if (!borrando && largo === frase.length) { borrando = true; espera = 1900; }
+                    else if (borrando && largo === 0) { borrando = false; cual = (cual + 1) % frases.length; espera = 350; }
+                    setTimeout(escribir, espera);
+                })();
+            }
 
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    
-    AOS.init();
-    AOS.init({
-  // Global settings:
-  disable: false, // accepts following values: 'phone', 'tablet', 'mobile', boolean, expression or function
-  startEvent: 'DOMContentLoaded', // name of the event dispatched on the document, that AOS should initialize on
-  initClassName: 'aos-init', // class applied after initialization
-  animatedClassName: 'aos-animate', // class applied on animation
-  useClassNames: false, // if true, will add content of `data-aos` as classes on scroll
-  disableMutationObserver: false, // disables automatic mutations' detections (advanced)
-  debounceDelay: 50, // the delay on debounce used while resizing window (advanced)
-  throttleDelay: 99, // the delay on throttle used while scrolling the page (advanced)
-  
+            // Menú: marcar la sección que se está viendo y cerrarlo al elegir en el celular
+            var enlaces = Array.prototype.slice.call(document.querySelectorAll('#menu .nav-link'));
+            var destinos = enlaces.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+            var menu = document.getElementById('menu');
+            var subir = document.getElementById('subir');
 
+            function marcar() {
+                var y = window.scrollY + window.innerHeight * 0.35;
+                var actual = -1;
+                destinos.forEach(function (d, i) {
+                    if (d && d.getBoundingClientRect().top + window.scrollY <= y) actual = i;
+                });
+                enlaces.forEach(function (a, i) { a.classList.toggle('activo', i === actual); });
+                subir.classList.toggle('visible', window.scrollY > 600);
+            }
+            var pendiente = false;
+            window.addEventListener('scroll', function () {
+                if (pendiente) return;
+                pendiente = true;
+                requestAnimationFrame(function () { pendiente = false; marcar(); });
+            }, { passive: true });
+            marcar();
 
+            enlaces.forEach(function (a) {
+                a.addEventListener('click', function () {
+                    if (menu.classList.contains('show') && window.bootstrap) {
+                        bootstrap.Collapse.getOrCreateInstance(menu).hide();
+                    }
+                });
+            });
 
-});
-  </script>
-  <script src="https://kit.fontawesome.com/2b7d7473aa.js" crossorigin="anonymous"></script>
+            subir.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
 
-  <script>
-    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
-    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
-  </script>
-
-
+            // Videos: se cargan al abrir la ventana y se cortan al cerrarla
+            var modalVideo = document.getElementById('modalVideo');
+            var reproductor = document.getElementById('reproductor');
+            modalVideo.addEventListener('show.bs.modal', function (e) {
+                var boton = e.relatedTarget;
+                if (!boton) return;
+                document.getElementById('tituloVideo').textContent = boton.dataset.titulo || 'Video';
+                reproductor.src = 'https://www.youtube.com/embed/' + boton.dataset.video;
+            });
+            modalVideo.addEventListener('hidden.bs.modal', function () { reproductor.src = 'about:blank'; });
+        })();
+    </script>
+</body>
 
 </html>

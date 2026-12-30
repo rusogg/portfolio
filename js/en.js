@@ -348,5 +348,20 @@ window.TRAD = {
   "Reportes para imprimir o exportar, y copia de seguridad de la base.": "Reports to print or export, and database backup.",
   "Proyecto de dos personas en la Licenciatura en Sistemas (UNNE): arquitectura en capas, pantallas y reportes.": "Two-person project for the Information Systems degree (UNNE): layered architecture, screens and reports.",
   "¡Copiado!": "Copied!",
-  "Correo copiado": "Email copied"
+  "Correo copiado": "Email copied",
+  "Infraestructura": "Infrastructure",
+  "Ejemplo del esquema de red de una empresa": "Sample company network diagram",
+  "Infraestructura, redes y cámaras": "Infrastructure, networks and cameras",
+  "Lo que sostiene todo lo demás: servidores Windows y Linux, virtualización, redes con firewall y VPN, wifi, cámaras IP y el despliegue de los sistemas en servidores propios y en la nube.": "What keeps everything else running: Windows and Linux servers, virtualization, networks with firewall and VPN, Wi-Fi, IP cameras, and deploying the systems on our own servers and in the cloud.",
+  "Antes que programador fui el que mantenía todo andando, y lo sigo haciendo.": "Before I was a developer I was the one keeping everything running, and I still am.",
+  "Servidores Windows Server y Ubuntu, con Active Directory y virtualización en Hyper-V.": "Windows Server and Ubuntu servers, with Active Directory and Hyper-V virtualization.",
+  "Redes: routers MikroTik, firewall Fortinet, switches Aruba y wifi Ubiquiti UniFi.": "Networks: MikroTik routers, Fortinet firewall, Aruba switches and Ubiquiti UniFi Wi-Fi.",
+  "Cámaras IP y grabadores, y un prototipo propio que reúne varios grabadores en una sola pantalla del navegador.": "IP cameras and recorders, plus my own prototype that brings several recorders into a single browser screen.",
+  "Despliegue de los sistemas en servidores propios y VPS: Nginx, PHP-FPM, certificados y DNS.": "Deploying the systems on our own servers and VPS: Nginx, PHP-FPM, certificates and DNS.",
+  "Soporte a usuarios, acceso remoto a los equipos, armado, diagnóstico y reparación.": "User support, remote access to machines, builds, diagnostics and repairs.",
+  "Administración de punta a punta desde 2016: lo instalo, lo configuro, lo mantengo y lo dejo documentado.": "End-to-end administration since 2016: I install it, configure it, maintain it and leave it documented.",
+  "Telefonía IP: central telefónica Issabel y teléfonos Yealink.": "IP telephony: Issabel phone system and Yealink phones.",
+  "Copias de seguridad, escritorio remoto y migración de servidores y bases de datos.": "Backups, remote desktop, and server and database migrations.",
+  "Telefonía IP": "IP telephony",
+  "Copias de seguridad": "Backups"
 };

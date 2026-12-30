@@ -1470,3 +1470,9 @@ body { font-weight: 400; }
 .presentacion video { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; background: #000; }
 .presentacion .btn-close { position: absolute; top: 10px; right: 10px; z-index: 2; filter: invert(1); background-color: rgba(0, 0, 0, 0.5); border-radius: 50%; padding: 10px; opacity: 0.9; }
 .acciones .boton .icono { flex: none; }
+
+/* ---------- Cambio de idioma suave ---------- */
+main, .pie { transition: opacity 0.38s ease, filter 0.38s ease, transform 0.38s ease; }
+.navbar-nav .nav-link { transition: opacity 0.38s ease, color 0.25s, background-color 0.25s; }
+body.cambia-idioma main, body.cambia-idioma .pie { opacity: 0; filter: blur(6px); transform: translateY(8px); transition-duration: 0.28s; }
+body.cambia-idioma .navbar-nav .nav-link { opacity: 0; transition-duration: 0.28s; }

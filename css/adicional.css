@@ -1643,3 +1643,25 @@ html[data-tema="claro"] .etapa .commit b { color: #1487ad; }
 .gorros img { position: absolute; top: -90px; height: auto; animation: cae linear both; }
 @keyframes cae { from { transform: translateY(0) rotate(-20deg); } to { transform: translateY(115vh) rotate(200deg); } }
 .logo-contacto { cursor: pointer; }
+
+/* ---------- Secciones plegables ---------- */
+.plegar { display: inline-flex; align-items: center; gap: 10px; margin: 4px 0 6px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(100, 149, 237, 0.55); background: transparent; color: var(--texto); font-weight: 700; font-size: 0.92rem; transition: border-color 0.25s, background-color 0.25s, transform 0.25s; }
+.plegar:hover { border-color: #21d4fd; background-color: rgba(33, 212, 253, 0.08); transform: translateY(-2px); }
+.plegar:focus-visible { outline: 2px solid #21d4fd; outline-offset: 3px; }
+.plegar .icono { width: 16px; height: 16px; transform: rotate(90deg); transition: transform 0.35s; }
+.plegar[aria-expanded="true"] .icono { transform: rotate(-90deg); }
+.plegable { display: grid; grid-template-rows: 0fr; visibility: hidden; opacity: 0; transition: grid-template-rows 0.5s ease, opacity 0.4s ease, visibility 0s linear 0.5s; }
+.plegable.abierto { grid-template-rows: 1fr; visibility: visible; opacity: 1; transition: grid-template-rows 0.5s ease, opacity 0.5s ease 0.1s, visibility 0s; }
+.plegable-dentro { overflow: hidden; min-height: 0; }
+.plegable.abierto .plegable-dentro { padding-top: 14px; }
+
+/* ---------- Atajos a la derecha, sobre el botón de subir ---------- */
+.atajos { left: auto; right: 18px; bottom: 76px; align-items: flex-end; }
+.atajos a { flex-direction: row-reverse; }
+.atajos a:hover span, .atajos a:focus-visible span { padding-right: 0; padding-left: 16px; }
+
+/* ---------- Contraste ---------- */
+.etapa .commit { color: var(--texto-suave); }
+html[data-tema="claro"] { --texto-tenue: #586377; }
+html[data-tema="claro"] .etapa .commit b { color: #0f6f90; }
+html[data-tema="claro"] .saltar, html[data-tema="claro"] .saltar:focus { color: #fff; }

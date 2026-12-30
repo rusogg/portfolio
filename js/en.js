@@ -397,5 +397,8 @@ window.TRAD = {
   "Cebando un mate… listo. Ahora sí, a programar.": "Brewing a mate… done. Now, back to coding.",
   "Modo Ruso activado.": "Ruso mode on.",
   "Permiso denegado. Buen intento.": "Permission denied. Nice try.",
-  "No conozco ese comando. Escribí ayuda.": "I don't know that command. Type help."
+  "No conozco ese comando. Escribí ayuda.": "I don't know that command. Type help.",
+  "Ver los 6 proyectos anteriores": "Show the 6 earlier projects",
+  "Ver Chedle y RusoGG": "Show Chedle and RusoGG",
+  "Ocultar": "Hide"
 };

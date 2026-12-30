@@ -20,13 +20,11 @@
     <link rel="icon" href="imgs/rusogg.png">
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <link href="vendor/bootstrap.min.css" rel="stylesheet">
     <!-- Roboto -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fuentes.css">
     <!-- Animar en scroll -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="vendor/aos.css">
     <!-- Css adicional -->
     <link rel="stylesheet" href="css/adicional.css">
     <script>try { if (localStorage.getItem("tema") === "claro") document.documentElement.setAttribute("data-tema", "claro"); } catch (e) {}</script>
@@ -80,8 +78,8 @@
                 <ul class="navbar-nav ms-auto gap-xl-1 py-2 py-xl-0">
                     <li class="nav-item"><a class="nav-link" href="#queHago"><svg class="icono"><use href="#i-persona"/></svg> Quién soy</a></li>
                     <li class="nav-item"><a class="nav-link" href="#trayectoria"><svg class="icono"><use href="#i-maletin"/></svg> Trayectoria</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#servicios"><svg class="icono"><use href="#i-capas"/></svg> Servicios</a></li>
                     <li class="nav-item"><a class="nav-link" href="#portfolio"><svg class="icono"><use href="#i-grilla"/></svg> Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios"><svg class="icono"><use href="#i-capas"/></svg> Servicios</a></li>
                     <li class="nav-item"><a class="nav-link" href="#emprendimientos"><svg class="icono"><use href="#i-idea"/></svg> Emprendimientos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contacto"><svg class="icono"><use href="#i-sobre"/></svg> Contacto</a></li>
                     <li class="nav-item d-flex align-items-center"><button type="button" class="idioma" id="idioma" aria-label="Switch to English" translate="no"><b>ES</b><i>EN</i></button><button type="button" class="tema" id="tema" aria-label="Cambiar a tema claro" aria-pressed="false" translate="no"><svg class="icono sol"><use href="#i-sol"/></svg><svg class="icono luna"><use href="#i-luna"/></svg></button></li>
@@ -265,157 +263,6 @@
                 <p class="description-shot" data-aos="fade-down" data-aos-delay="200">Actualmente estoy aceptando nuevos proyectos y me encantaría saber de los tuyos.</p>
                 <p class="description-shot" data-aos="fade-down" data-aos-delay="250">Tomate un minuto y contame qué tenés en mente.</p>
                 <a class="boton boton-borde mt-3" href="mailto:victorg9610@gmail.com" data-aos="fade-down" data-aos-delay="350"><svg class="icono"><use href="#i-sobre"/></svg> Comunicate</a>
-            </div>
-        </section>
-
-        <!-- Servicios -->
-        <div class="container text-center mt-5 mb-4 mb-lg-5">
-            <div class="gradiante" aria-hidden="true">Mi Pasión</div>
-        </div>
-
-        <section id="servicios" class="container" aria-label="Servicios">
-            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Servicios</h2>
-            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
-            <p class="subtitulo">En qué te puedo ayudar</p>
-
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="flip-down" data-aos-delay="100">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
-                        <h3>IA aplicada y agentes</h3>
-                        <p>Asistentes que responden con los datos de tu empresa y bots para web y WhatsApp, con gestión de contexto, herramientas propias y derivación a una persona cuando hace falta.</p>
-                    </div>
-                </div>
-                <div class="col" data-aos="flip-down" data-aos-delay="175">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-codigo"/></svg></span>
-                        <h3>Desarrollo web a medida</h3>
-                        <p>Portales y sistemas de gestión con roles y permisos, pensados para usarse igual de bien en el celular y en la computadora. Desde el relevamiento hasta la puesta en producción.</p>
-                    </div>
-                </div>
-                <div class="col" data-aos="flip-down" data-aos-delay="250">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-flujo"/></svg></span>
-                        <h3>Automatización y low-code</h3>
-                        <p>Circuitos que hoy viven en planillas y mensajes, llevados a aplicaciones con AppSheet, flujos con n8n e integraciones con Google Workspace.</p>
-                    </div>
-                </div>
-                <div class="col" data-aos="flip-down" data-aos-delay="325">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
-                        <h3>Datos y tableros</h3>
-                        <p>Modelos y consultas en SQL Server, reportes en PDF y Excel, y tableros de gestión con Tableau o hechos a medida dentro de tu propia plataforma.</p>
-                    </div>
-                </div>
-                <div class="col" data-aos="flip-down" data-aos-delay="400">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-servidor"/></svg></span>
-                        <h3>Infraestructura y redes</h3>
-                        <p>Servidores Linux y Windows, despliegues web, virtualización, redes, firewall y cámaras IP. También armado, diagnóstico y actualización de equipos.</p>
-                    </div>
-                </div>
-                <div class="col" data-aos="flip-down" data-aos-delay="475">
-                    <div class="carta luz">
-                        <span class="cartaIcono"><svg class="icono"><use href="#i-chip"/></svg></span>
-                        <h3>Integraciones e IoT</h3>
-                        <p>Conexión entre sistemas por APIs REST y webhooks, autenticación con OAuth 2.0 y JWT, y prototipos con ESP32 y Arduino para telemetría y monitoreo de activos.</p>
-                    </div>
-                </div>
-            </div>
-
-            <h2 class="titulo mt-5" data-aos="fade-up" data-aos-delay="150">Competencias técnicas</h2>
-            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
-
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-chispa"/></svg> Inteligencia artificial y agentes</h3>
-                        <ul class="fichas">
-                            <li>OpenAI</li><li>ChatGPT</li><li>Gemini</li><li>Claude Code</li><li>APIs de IA</li><li>Agentes</li><li>Prompt engineering</li><li>Integración de herramientas</li><li>Gestión de contexto</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="150">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-codigo"/></svg> Desarrollo full stack</h3>
-                        <ul class="fichas">
-                            <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTMX</li><li>Bootstrap</li><li>Git</li><li>GitHub</li><li>C</li><li>Java</li><li>Godot</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="200">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-flujo"/></svg> Automatización y low-code</h3>
-                        <ul class="fichas">
-                            <li>AppSheet</li><li>n8n</li><li>Google Workspace</li><li>Google Sheets</li><li>Webhooks</li><li>WhatsApp Cloud API</li><li>Twilio</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-grafico"/></svg> Bases de datos y BI</h3>
-                        <ul class="fichas">
-                            <li>SQL Server</li><li>T-SQL</li><li>Vistas y triggers</li><li>Índices</li><li>Optimización de consultas</li><li>MySQL</li><li>Tableau Cloud</li><li>Tableau Bridge</li><li>Looker Studio</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="150">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-servidor"/></svg> Infraestructura, redes y seguridad</h3>
-                        <ul class="fichas">
-                            <li>Ubuntu Server</li><li>Windows Server</li><li>Active Directory</li><li>Hyper-V</li><li>Nginx</li><li>PHP-FPM</li><li>SSL/TLS</li><li>DNS</li><li>MikroTik</li><li>Fortinet</li><li>Aruba</li><li>Ubiquiti UniFi</li><li>Hikvision</li><li>VPN</li><li>VLAN</li><li>VPS</li><li>NVR y cámaras</li><li>Telefonía IP</li><li>Copias de seguridad</li><li>MeshCentral</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="200">
-                    <div class="grupo luz">
-                        <h3><svg class="icono"><use href="#i-chip"/></svg> Integraciones e IoT</h3>
-                        <ul class="fichas">
-                            <li>APIs REST</li><li>OAuth 2.0</li><li>JWT</li><li>ESP32</li><li>Arduino</li><li>Sensores</li><li>Telemetría</li><li>VPS</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Cómo trabajo -->
-        <section class="container mt-5" aria-label="Cómo trabajo">
-            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Cómo trabajo</h2>
-            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
-            <p class="subtitulo">Del problema a algo que se usa</p>
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 pasos">
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
-                    <article class="paso luz">
-                        <span class="numero">1</span>
-                        <svg class="icono"><use href="#i-persona"/></svg>
-                        <h3>Escucho</h3>
-                        <p>Me siento con quien hace el trabajo y miro cómo lo resuelve hoy: planillas, mensajes, papeles. De ahí sale qué hace falta y qué no.</p>
-                    </article>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
-                    <article class="paso luz">
-                        <span class="numero">2</span>
-                        <svg class="icono"><use href="#i-capas"/></svg>
-                        <h3>Muestro antes de construir</h3>
-                        <p>Armo un prototipo que se puede tocar, con datos de ejemplo. Lo corregimos juntos antes de escribir el sistema de verdad.</p>
-                    </article>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
-                    <article class="paso luz">
-                        <span class="numero">3</span>
-                        <svg class="icono"><use href="#i-codigo"/></svg>
-                        <h3>Desarrollo por partes</h3>
-                        <p>Entrego de a un módulo que ya sirve, pensado primero para el celular y conectado con lo que la empresa ya usa.</p>
-                    </article>
-                </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="325">
-                    <article class="paso luz">
-                        <span class="numero">4</span>
-                        <svg class="icono"><use href="#i-ruta"/></svg>
-                        <h3>Pongo en marcha y acompaño</h3>
-                        <p>Lo dejo andando en el servidor, con recorridos guiados para que nadie necesite una capacitación, y sigo ajustando con el uso.</p>
-                    </article>
-                </div>
             </div>
         </section>
 
@@ -608,10 +455,12 @@
 
             <h2 class="titulo mt-5" data-aos="fade-up" data-aos-delay="150">Proyectos anteriores</h2>
             <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <button type="button" class="plegar" aria-expanded="false" aria-controls="anteriores"><span>Ver los 6 proyectos anteriores</span><svg class="icono"><use href="#i-flecha"/></svg></button>
+            <div class="plegable" id="anteriores"><div class="plegable-dentro">
             <p class="subtitulo">Tocá cada uno para verlo</p>
 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                <div class="col">
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalChedle" aria-label="Ver Chedle">
                             <span class="imagebox-desc2">
@@ -626,7 +475,7 @@
                         </button>
                     </div>
                 </div>
-                <div class="col" data-aos="zoom-in" data-aos-delay="150">
+                <div class="col">
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="XyGiCg1U5FE" data-titulo="Ecommerce deporte - Taller 1" aria-label="Ver Ecommerce deporte">
                             <span class="imagebox-desc2">
@@ -644,7 +493,7 @@
                         </button>
                     </div>
                 </div>
-                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                <div class="col">
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="8LQTyhekK-U" data-titulo="Sistema de tickets - SyK" aria-label="Ver Sistema de tickets">
                             <span class="imagebox-desc2">
@@ -662,7 +511,7 @@
                         </button>
                     </div>
                 </div>
-                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                <div class="col">
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalVideo" data-video="7Iw5K2qw1pM" data-titulo="Sistema de control de trabajo - SyK" aria-label="Ver Sistema de control de trabajo">
                             <span class="imagebox-desc2">
@@ -679,7 +528,7 @@
                         </button>
                     </div>
                 </div>
-                <div class="col" data-aos="zoom-in" data-aos-delay="150">
+                <div class="col">
                     <div class="imagebox">
                         <a href="https://www.twitch.tv/rusogg" target="_blank" rel="noopener" aria-label="Abrir el canal de Twitch RusoGG">
                             <span class="imagebox-desc2">
@@ -693,7 +542,7 @@
                         </a>
                     </div>
                 </div>
-                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                <div class="col">
                     <div class="imagebox">
                         <button type="button" data-bs-toggle="modal" data-bs-target="#modalSoporte" aria-label="Ver fotos de soporte técnico">
                             <img class="foto" src="imgs/a.jpg" alt="" loading="lazy">
@@ -703,6 +552,104 @@
                     </div>
                 </div>
             </div>
+            </div></div>
+        </section>
+
+        <!-- Servicios -->
+        <div class="container text-center mt-5 mb-4 mb-lg-5">
+            <div class="gradiante" aria-hidden="true">Mi Pasión</div>
+        </div>
+
+        <section id="servicios" class="container" aria-label="Servicios">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Servicios</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">En qué te puedo ayudar</p>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col" data-aos="flip-down" data-aos-delay="100">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chispa"/></svg></span>
+                        <h3>IA aplicada y agentes</h3>
+                        <p>Asistentes que responden con los datos de tu empresa y bots para web y WhatsApp, con gestión de contexto, herramientas propias y derivación a una persona cuando hace falta.</p>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="175">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-codigo"/></svg></span>
+                        <h3>Desarrollo web a medida</h3>
+                        <p>Portales y sistemas de gestión con roles y permisos, pensados para usarse igual de bien en el celular y en la computadora. Desde el relevamiento hasta la puesta en producción.</p>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="250">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-flujo"/></svg></span>
+                        <h3>Automatización y low-code</h3>
+                        <p>Circuitos que hoy viven en planillas y mensajes, llevados a aplicaciones con AppSheet, flujos con n8n e integraciones con Google Workspace.</p>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="325">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-grafico"/></svg></span>
+                        <h3>Datos y tableros</h3>
+                        <p>Modelos y consultas en SQL Server, reportes en PDF y Excel, y tableros de gestión con Tableau o hechos a medida dentro de tu propia plataforma.</p>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="400">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-servidor"/></svg></span>
+                        <h3>Infraestructura y redes</h3>
+                        <p>Servidores Linux y Windows, despliegues web, virtualización, redes, firewall y cámaras IP. También armado, diagnóstico y actualización de equipos.</p>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-down" data-aos-delay="475">
+                    <div class="carta luz">
+                        <span class="cartaIcono"><svg class="icono"><use href="#i-chip"/></svg></span>
+                        <h3>Integraciones e IoT</h3>
+                        <p>Conexión entre sistemas por APIs REST y webhooks, autenticación con OAuth 2.0 y JWT, y prototipos con ESP32 y Arduino para telemetría y monitoreo de activos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cómo trabajo -->
+        <section class="container mt-5" aria-label="Cómo trabajo">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Cómo trabajo</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">Del problema a algo que se usa</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 pasos">
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <article class="paso luz">
+                        <span class="numero">1</span>
+                        <svg class="icono"><use href="#i-persona"/></svg>
+                        <h3>Escucho</h3>
+                        <p>Me siento con quien hace el trabajo y miro cómo lo resuelve hoy: planillas, mensajes, papeles. De ahí sale qué hace falta y qué no.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                    <article class="paso luz">
+                        <span class="numero">2</span>
+                        <svg class="icono"><use href="#i-capas"/></svg>
+                        <h3>Muestro antes de construir</h3>
+                        <p>Armo un prototipo que se puede tocar, con datos de ejemplo. Lo corregimos juntos antes de escribir el sistema de verdad.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                    <article class="paso luz">
+                        <span class="numero">3</span>
+                        <svg class="icono"><use href="#i-codigo"/></svg>
+                        <h3>Desarrollo por partes</h3>
+                        <p>Entrego de a un módulo que ya sirve, pensado primero para el celular y conectado con lo que la empresa ya usa.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="325">
+                    <article class="paso luz">
+                        <span class="numero">4</span>
+                        <svg class="icono"><use href="#i-ruta"/></svg>
+                        <h3>Pongo en marcha y acompaño</h3>
+                        <p>Lo dejo andando en el servidor, con recorridos guiados para que nadie necesite una capacitación, y sigo ajustando con el uso.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
         <!-- Emprendimientos -->
@@ -710,25 +657,28 @@
             <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Emprendimientos</h2>
             <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
 
+            <button type="button" class="plegar" aria-expanded="false" aria-controls="emprende"><span>Ver Chedle y RusoGG</span><svg class="icono"><use href="#i-flecha"/></svg></button>
+            <div class="plegable" id="emprende"><div class="plegable-dentro">
             <div class="row flex-lg-row-reverse align-items-center g-4 g-lg-5 py-4 emprendimiento">
                 <div class="col-lg-3">
-                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/chedle png_Mesa de trabajo 1-02.webp" class="emprendimiento-img" alt="Logo de Chedle" loading="lazy">
+                    <img src="imgs/chedle png_Mesa de trabajo 1-02.webp" class="emprendimiento-img" alt="Logo de Chedle" loading="lazy">
                 </div>
                 <div class="col-lg-9">
-                    <h3 data-aos="fade-down" data-aos-delay="150">CHEDLE</h3>
-                    <p data-aos="fade-down" data-aos-delay="250">Chedle es un videojuego que desarrollé en Godot para Android. Está basado en el famoso Wordle, pero con lunfardo argentino y coleccionables autóctonos. Todo lo hice yo: la programación, el arte y las animaciones.</p>
+                    <h3>CHEDLE</h3>
+                    <p>Chedle es un videojuego que desarrollé en Godot para Android. Está basado en el famoso Wordle, pero con lunfardo argentino y coleccionables autóctonos. Todo lo hice yo: la programación, el arte y las animaciones.</p>
                 </div>
             </div>
 
             <div class="row align-items-center g-4 g-lg-5 py-4 emprendimiento">
                 <div class="col-lg-3">
-                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/RusoKetchup.webp" class="emprendimiento-img" alt="Logo de RusoGG" loading="lazy">
+                    <img src="imgs/RusoKetchup.webp" class="emprendimiento-img" alt="Logo de RusoGG" loading="lazy">
                 </div>
                 <div class="col-lg-9">
-                    <h3 data-aos="fade-down" data-aos-delay="150">RusoGG</h3>
-                    <p data-aos="fade-down" data-aos-delay="250">RusoGG es mi canal de Twitch, una manera de divertirme y distraerme cuando no estoy trabajando en algo. Como en todo lo que hago, doy el 100% en cada stream y le pongo mucho amor al canal, innovando con animaciones, emotes y bots propios.</p>
+                    <h3>RusoGG</h3>
+                    <p>RusoGG es mi canal de Twitch, una manera de divertirme y distraerme cuando no estoy trabajando en algo. Como en todo lo que hago, doy el 100% en cada stream y le pongo mucho amor al canal, innovando con animaciones, emotes y bots propios.</p>
                 </div>
             </div>
+            </div></div>
         </section>
 
         <!-- Contacto -->
@@ -856,7 +806,7 @@
         <div class="modal-dialog modal-xl modal-dialog-centered">
             <div class="modal-content oscuro presentacion">
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-                <video id="videoPresentacion" controls playsinline preload="none" poster="video/presentacion.jpg" src="video/presentacion.mp4"></video>
+                <video id="videoPresentacion" controls playsinline preload="none" poster="video/presentacion.jpg" src="video/presentacion.mp4"><track id="subPresentacion" kind="subtitles" srclang="es" label="Español" src="video/presentacion.vtt" default></video>
             </div>
         </div>
     </div>
@@ -889,9 +839,9 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="vendor/popper.min.js"></script>
+    <script src="vendor/bootstrap.min.js"></script>
+    <script src="vendor/aos.js"></script>
     <script src="js/en.js"></script>
     <script>
         // ---- Idioma: el castellano es el original; el inglés sale de js/en.js ----
@@ -1618,7 +1568,12 @@ var catActual = 'todos', tecActual = '';
             var videoPres = document.getElementById('videoPresentacion');
             modalPres.addEventListener('show.bs.modal', function () {
                 var base = 'video/presentacion' + (idiomaActual === 'en' ? '-en' : '');
-                if (videoPres.getAttribute('src') !== base + '.mp4') { videoPres.poster = base + '.jpg'; videoPres.src = base + '.mp4'; }
+                if (videoPres.getAttribute('src') !== base + '.mp4') {
+                    videoPres.poster = base + '.jpg'; videoPres.src = base + '.mp4';
+                    var sub = document.getElementById('subPresentacion'), en = idiomaActual === 'en';
+                    sub.src = base + '.vtt'; sub.srclang = en ? 'en' : 'es'; sub.label = en ? 'English' : 'Español';
+                    if (videoPres.textTracks[0]) videoPres.textTracks[0].mode = 'showing';
+                }
             });
             modalPres.addEventListener('shown.bs.modal', function () { var j = videoPres.play(); if (j && j.catch) j.catch(function () {}); });
             modalPres.addEventListener('hide.bs.modal', function () { videoPres.pause(); });
@@ -1715,6 +1670,31 @@ var catActual = 'todos', tecActual = '';
             document.getElementById('consolaForm').addEventListener('submit', function (e) { e.preventDefault(); correr(entrada.value); entrada.value = ''; });
             Array.prototype.forEach.call(document.querySelectorAll('#consolaAtajos button'), function (b) { b.addEventListener('click', function () { correr(b.textContent); }); });
             linea('$ quien', 'pedido'); linea(orden.quien());
+        })();
+    </script>
+    <script>
+        (function () {
+            var t = window.tr || function (s) { return s; };
+            function abrir(b, si) {
+                var caja = document.getElementById(b.getAttribute('aria-controls')), rot = b.querySelector('span');
+                if (!b.dataset.ver) b.dataset.ver = rot.textContent;
+                b.setAttribute('aria-expanded', si ? 'true' : 'false');
+                caja.classList.toggle('abierto', si);
+                b.dataset.es = si ? 'Ocultar' : b.dataset.esVer;
+                rot.textContent = t(b.dataset.es);
+            }
+            Array.prototype.forEach.call(document.querySelectorAll('.plegar'), function (b) {
+                b.dataset.esVer = b.querySelector('span').textContent;
+                b.dataset.es = b.dataset.esVer;
+                b.addEventListener('click', function () { abrir(b, b.getAttribute('aria-expanded') !== 'true'); });
+            });
+            var e = document.querySelector('a.nav-link[href="#emprendimientos"]');
+            if (e) e.addEventListener('click', function () { abrir(document.querySelector('.plegar[aria-controls="emprende"]'), true); });
+            document.getElementById('idioma').addEventListener('click', function () {
+                setTimeout(function () {
+                    Array.prototype.forEach.call(document.querySelectorAll('.plegar'), function (b) { b.querySelector('span').textContent = t(b.dataset.es); });
+                }, 420);
+            });
         })();
     </script>
 </body>

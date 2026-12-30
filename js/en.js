@@ -371,5 +371,9 @@ window.TRAD = {
   "Servidores, red, firewall, wifi, cámaras y telefonía IP funcionando, y los sistemas publicados en servidores propios.": "Servers, network, firewall, Wi-Fi, cameras and IP telephony up and running, with the systems deployed on our own servers.",
   "Cada pantalla sale con su recorrido guiado y su manual, y cada pedido se releva, se prueba y se acompaña hasta que queda en uso.": "Every screen ships with its guided tour and manual, and every request is scoped, tested and supported until it is in use.",
   "Mantenimiento / Soporte técnico. Seis años manteniendo en marcha los equipos y la red de la empresa. Ahí dejé funcionando mis dos primeros sistemas: uno de tickets y otro de control de trabajos.": "Maintenance / Technical support. Six years keeping the company's equipment and network running. That is where I left my first two systems working: a ticketing system and a job-tracking system.",
-  "Oficial electricista. La base de electricidad que después llevé a redes, cámaras y sensores.": "Electrician. The electrical grounding I later brought to networks, cameras and sensors."
+  "Oficial electricista. La base de electricidad que después llevé a redes, cámaras y sensores.": "Electrician. The electrical grounding I later brought to networks, cameras and sensors.",
+  "Todas": "All",
+  "Lenguajes": "Languages",
+  "Datos": "Data",
+  "Servidores MCP": "MCP servers"
 };

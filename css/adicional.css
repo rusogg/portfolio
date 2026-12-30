@@ -1351,3 +1351,82 @@ body { font-weight: 400; }
 .carta.proyecto .captura img[src*="signal-"],
 .carta.proyecto .captura img[src*="operations-"],
 .carta.proyecto .captura img[src*="econostock"] { width: 135%; height: 135%; max-width: none; }
+
+/* ---------- Capturas con marco de ventana ---------- */
+.carta.proyecto .captura { padding-top: 20px; background-color: #0f1420; aspect-ratio: 16 / 10.6; }
+.carta.proyecto .captura::before {
+    content: "";
+    position: absolute;
+    top: 7px; left: 10px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #ff6b7a;
+    box-shadow: 10px 0 0 #ffc857, 20px 0 0 #3ddc97;
+    opacity: 0.85;
+}
+.carta.proyecto .captura img { filter: brightness(0.86) saturate(0.92); transition: transform 0.6s ease, filter 0.4s; }
+.carta.proyecto .captura.maqueta img { filter: none; object-position: center; }
+.carta.proyecto:hover .captura img { filter: none; }
+
+/* ---------- Proyecto destacado ---------- */
+.cifras { display: none; }
+@media (min-width: 992px) {
+    .grupo-proyectos > .destacado { flex: 0 0 100%; max-width: 100%; }
+    .destacado .carta.proyecto {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+        grid-template-rows: auto auto auto auto 1fr;
+        column-gap: 34px;
+        align-items: start;
+        padding: 30px;
+    }
+    .destacado .carta.proyecto .captura { grid-row: 1 / -1; margin: 0; align-self: center; }
+    .destacado .carta.proyecto .captura img { width: 100%; height: 100%; }
+    .destacado .carta.proyecto h3 { font-size: 1.7rem; margin-top: 6px; }
+    .destacado .carta.proyecto p { flex: none; font-size: 1.02rem; }
+    .destacado .cifras {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        list-style: none;
+        padding: 0;
+        margin: 4px 0 16px;
+    }
+    .destacado .cifras li { background-color: rgba(25, 29, 40, 0.6); border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 12px; padding: 10px 12px; }
+    .destacado .cifras b { display: block; font-weight: 900; font-size: 1.05rem; color: #fff; }
+    .destacado .cifras span { display: block; font-size: 0.74rem; line-height: 1.35; color: #bcc5d6; margin-top: 2px; }
+}
+
+/* ---------- Filtro de proyectos ---------- */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px; }
+.filtro {
+    border: 1px solid rgba(100, 149, 237, 0.45);
+    background: transparent;
+    color: #cdd6e8;
+    font-weight: 500;
+    font-size: 0.86rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;
+}
+.filtro:hover { border-color: #21d4fd; color: #fff; transform: translateY(-2px); }
+.filtro.activo { background: linear-gradient(135deg, #7121ff, #21d4fd); border-color: transparent; color: #fff; font-weight: 700; }
+.filtro:focus-visible { outline: 2px solid #21d4fd; outline-offset: 2px; }
+.grupo-proyectos > .entra { animation: entra 0.45s ease both; }
+@keyframes entra { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .grupo-proyectos > .entra { animation: none; } }
+
+/* ---------- Detalle: captura ampliable ---------- */
+.ficha .fotos > img { cursor: zoom-in; transition: box-shadow 0.3s; }
+.ficha .fotos > img:hover { box-shadow: 0 0 0 2px rgba(33, 212, 253, 0.5); }
+.ficha .fotos.dibujo > img { background-color: #141926; }
+#modalProyecto .modal-dialog { transition: max-width 0.35s ease, transform 0.3s ease-out; }
+#modalProyecto .modal-dialog.amplia { max-width: min(1240px, calc(100vw - 24px)); }
+#modalProyecto .modal-dialog.amplia .fotos > img { cursor: zoom-out; }
+
+/* ---------- Proyectos anteriores, al mismo formato ---------- */
+.imagebox { aspect-ratio: 16 / 11; border-radius: 18px; }
+
+/* ---------- Foto del inicio en la paleta del sitio ---------- */
+.foto-portada { filter: grayscale(0.55) contrast(1.04) brightness(0.98); border-color: rgba(100, 149, 237, 0.55); transition: filter 0.5s, transform 0.4s, box-shadow 0.4s; }
+.foto-portada:hover { filter: none; }

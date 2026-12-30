@@ -418,39 +418,42 @@
         </div>
 
         <section class="container" aria-label="Portfolio">
+            <div class="filtros" role="group" aria-label="Filtrar proyectos"><button type="button" class="filtro activo" data-filtro="todos" aria-pressed="true">Todos</button><button type="button" class="filtro" data-filtro="plataformas" aria-pressed="false">Plataformas</button><button type="button" class="filtro" data-filtro="ia" aria-pressed="false">IA y bots</button><button type="button" class="filtro" data-filtro="datos" aria-pressed="false">Datos y tableros</button><button type="button" class="filtro" data-filtro="movil" aria-pressed="false">Celular e IoT</button><button type="button" class="filtro" data-filtro="facultad" aria-pressed="false">Facultad</button></div>
+
             <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Proyectos recientes</h2>
             <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
             <p class="subtitulo">Lo que vengo construyendo en LX Argentina / Evolvere</p>
 
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center grupo-proyectos">
+                <div class="col destacado" data-cat="plataformas" data-aos="fade-up" data-aos-delay="100">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/evolvere-gestion.webp" alt="Tablero de gestión operativa de la plataforma" loading="lazy"></figure>
                         <h3>Plataforma de gestión multiempresa</h3>
                         <p>Un solo portal para operaciones, RR. HH., compras, logística, soporte, posventa y gestión documental. Cada persona ve y hace solo lo que le corresponde según su puesto y sector, con avisos y circuitos de autorización propios.</p>
+                        <ul class="cifras"><li><b>60+</b><span>módulos bajo un mismo ingreso</span></li><li><b>Web + Android</b><span>pensada primero para el celular</span></li><li><b>IA</b><span>asistente que responde con datos reales</span></li></ul>
                         <ul class="etiquetas"><li>Laravel</li><li>HTMX</li><li>Alpine.js</li><li>Tailwind</li><li>SQL Server</li></ul>
                         <button type="button" class="mas" data-proyecto="0">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="ia" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-chispa"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-asistente.svg" alt="Conversación de ejemplo con el asistente" loading="lazy"></figure>
                         <h3>Asistente corporativo de datos</h3>
                         <p>Se le pregunta en lenguaje natural y responde con los datos reales de la empresa, respetando los permisos de quien pregunta. Explica circuitos, arma reportes en PDF y Excel y, si no encuentra algo, dice por qué en lugar de inventar.</p>
                         <ul class="etiquetas"><li>OpenAI API</li><li>Agentes</li><li>Herramientas</li><li>Solo lectura</li></ul>
                         <button type="button" class="mas" data-proyecto="1">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="ia" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-chat"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-whatsapp.svg" alt="Pedido de ejemplo por WhatsApp" loading="lazy"></figure>
                         <h3>Atención y pedidos por WhatsApp</h3>
                         <p>Bots con IA para chat web y WhatsApp: entienden el pedido en una conversación, arman el borrador y la persona lo confirma con un toque. Con gestión de contexto y derivación a operadores humanos.</p>
                         <ul class="etiquetas"><li>WhatsApp Cloud API</li><li>Twilio</li><li>n8n</li><li>APIs REST</li></ul>
                         <button type="button" class="mas" data-proyecto="2">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                <div class="col" data-cat="movil" data-aos="fade-up" data-aos-delay="100">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/evolvere-app.webp" alt="Pantalla de fichada en la aplicación del celular" loading="lazy"></figure>
                         <h3>Operación en la calle, desde el celular</h3>
@@ -459,16 +462,16 @@
                         <button type="button" class="mas" data-proyecto="3">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-ruta"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-recorrido.svg" alt="Ejemplo de un recorrido guiado" loading="lazy"></figure>
                         <h3>Recorridos guiados y manual de uso</h3>
                         <p>Cada pantalla explica cómo se usa con un recorrido paso a paso y una práctica con datos de mentira. El manual se arma por circuitos de punta a punta y le muestra a cada uno solo lo que puede usar.</p>
                         <ul class="etiquetas"><li>UX</li><li>Onboarding</li><li>JavaScript</li><li>Permisos</li></ul>
                         <button type="button" class="mas" data-proyecto="4">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="datos" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/evolvere-tableros.webp" alt="Armado de un tablero propio dentro de la plataforma" loading="lazy"></figure>
                         <h3>BI, integraciones y automatización</h3>
@@ -483,8 +486,8 @@
             <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
             <p class="subtitulo">Trabajos para clientes, productos propios y la facultad</p>
 
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center grupo-proyectos">
+                <div class="col" data-cat="movil" data-aos="fade-up" data-aos-delay="100">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/signal-monitoreo.webp" alt="Monitoreo de equipos con sensores" loading="lazy"></figure>
                         <h3>Sensores sobre equipos, en vivo</h3>
@@ -493,7 +496,7 @@
                         <button type="button" class="mas" data-proyecto="6">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/cic-portal.webp" alt="Portada del portal inmobiliario" loading="lazy"></figure>
                         <h3>Portal inmobiliario para una cámara</h3>
@@ -502,7 +505,7 @@
                         <button type="button" class="mas" data-proyecto="7">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/operations-inicio.webp" alt="Inicio de la aplicación de órdenes de trabajo" loading="lazy"></figure>
                         <h3>Órdenes de trabajo y técnicos en campo</h3>
@@ -511,70 +514,70 @@
                         <button type="button" class="mas" data-proyecto="8">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                <div class="col" data-cat="ia" data-aos="fade-up" data-aos-delay="100">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-chispa"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-conserje.svg" alt="Conversación de ejemplo con el conserje" loading="lazy"></figure>
                         <h3>Conserje con IA para un hotel</h3>
                         <p>Un asistente que atiende a los huéspedes por chat web y WhatsApp: habitaciones, gastronomía, spa y eventos. Cuando hace falta, pasa la conversación al equipo del hotel.</p>
                         <ul class="etiquetas"><li>OpenAI API</li><li>WhatsApp Cloud API</li><li>Laravel</li><li>Alpine.js</li></ul>
                         <button type="button" class="mas" data-proyecto="9">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="ia" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-chat"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-flujos.svg" alt="Ejemplo del editor de flujos" loading="lazy"></figure>
                         <h3>Plataforma de chatbots multiempresa</h3>
                         <p>Para armar y operar bots de WhatsApp sin programar: un editor visual de flujos y una bandeja donde los operadores toman, transfieren y cierran conversaciones.</p>
                         <ul class="etiquetas"><li>WhatsApp Cloud API</li><li>Laravel</li><li>React</li><li>SQL Server</li></ul>
                         <button type="button" class="mas" data-proyecto="10">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-flujo"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-centro-medico.svg" alt="Ejemplo de la lista de pacientes" loading="lazy"></figure>
                         <h3>Gestión de un centro médico</h3>
                         <p>Administración de un centro de diagnóstico y de su atención por WhatsApp: pacientes, profesionales, obras sociales, preparación de estudios y envío de resultados.</p>
                         <ul class="etiquetas"><li>Laravel</li><li>Bootstrap</li><li>Twilio</li><li>SQL Server</li></ul>
                         <button type="button" class="mas" data-proyecto="11">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-servidor"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-punto-de-venta.svg" alt="Ejemplo de la pantalla de caja" loading="lazy"></figure>
                         <h3>Punto de venta para comercios</h3>
                         <p>Caja y trastienda para un comercio con sucursales: ventas rápidas con lector o cámara, apertura y cierre de caja, stock, compras y gastos.</p>
                         <ul class="etiquetas"><li>Laravel</li><li>HTMX</li><li>Alpine.js</li><li>Tailwind</li></ul>
                         <button type="button" class="mas" data-proyecto="12">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="datos" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-grafico"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-tableros.svg" alt="Ejemplo del portal de tableros" loading="lazy"></figure>
                         <h3>Portal de tableros para clientes</h3>
                         <p>Un portal multiempresa para publicar tableros de Tableau y controlar quién ve cada uno: cada empresa cliente con sus usuarios, sus grupos y su marca.</p>
                         <ul class="etiquetas"><li>Tableau</li><li>Laravel</li><li>HTMX</li><li>JWT</li></ul>
                         <button type="button" class="mas" data-proyecto="13">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                <div class="col" data-cat="datos" data-aos="fade-up" data-aos-delay="100">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-maletin"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-analitica.svg" alt="Ejemplo del tablero comercial" loading="lazy"></figure>
                         <h3>Analítica comercial para una distribuidora</h3>
                         <p>Ventas, objetivos, cartera, cuentas a cobrar y stock en un tablero, con cada vendedor viendo solo lo suyo y sugerencias de a quién llamar.</p>
                         <ul class="etiquetas"><li>Laravel</li><li>Chart.js</li><li>SQL Server</li><li>n8n</li></ul>
                         <button type="button" class="mas" data-proyecto="14">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                <div class="col" data-cat="plataformas" data-aos="fade-up" data-aos-delay="175">
                     <article class="carta proyecto luz">
-                        <figure class="captura sin" aria-hidden="true"><svg class="icono"><use href="#i-persona"/></svg></figure>
+                        <figure class="captura maqueta"><img src="imgs/proyectos/maqueta-turnos.svg" alt="Ejemplo de la agenda de turnos" loading="lazy"></figure>
                         <h3>Turnos y pagos para un consultorio</h3>
                         <p>Sitio y sistema de turnos para un consultorio de medicina estética: los pacientes piden, pagan y siguen su turno; el consultorio maneja la agenda.</p>
                         <ul class="etiquetas"><li>Laravel</li><li>Mercado Pago</li><li>FullCalendar</li><li>Tailwind</li></ul>
                         <button type="button" class="mas" data-proyecto="15">Ver detalle <svg class="icono"><use href="#i-flecha"/></svg></button>
                     </article>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                <div class="col" data-cat="facultad" data-aos="fade-up" data-aos-delay="250">
                     <article class="carta proyecto luz">
                         <figure class="captura"><img src="imgs/proyectos/econostock.webp" alt="Pantalla de inicio de EconoStock" loading="lazy"></figure>
                         <h3>EconoStock, control de stock</h3>
@@ -957,6 +960,7 @@
                 },
                 {
                     icono: 'i-chispa',
+                    fotos: ["maqueta-asistente"],
                     entrada: 'Un asistente dentro de la plataforma al que se le pregunta como a un compañero y contesta con datos reales.',
                     puntos: [
                         'El modelo interpreta lo que se pide; el servidor decide qué puede ver esa persona y ejecuta la consulta.',
@@ -970,6 +974,7 @@
                 },
                 {
                     icono: 'i-chat',
+                    fotos: ["maqueta-whatsapp"],
                     entrada: 'Pedir algo por WhatsApp escribiendo como se le escribe a una persona, sin formularios.',
                     puntos: [
                         'La IA entiende el pedido y arma un borrador: agrega, corrige, quita o pregunta lo que falta.',
@@ -996,6 +1001,7 @@
                 },
                 {
                     icono: 'i-ruta',
+                    fotos: ["maqueta-recorrido"],
                     entrada: 'Que nadie necesite una capacitación para usar una pantalla nueva.',
                     puntos: [
                         'Un motor propio de recorridos: señala cada parte de la pantalla, abre las ventanas y explica lo de adentro.',
@@ -1064,7 +1070,7 @@
                 },
                 {
                     icono: "i-chispa",
-                    fotos: [],
+                    fotos: ["maqueta-conserje"],
                     entrada: "Hecho para el hotel Marriott de Corrientes: responde consultas a cualquier hora y deja al personal lo que necesita una persona.",
                     puntos: [
                         "Agente con herramientas para consultar disponibilidad, paquetes, gastronomía, spa, eventos y preguntas frecuentes.",
@@ -1078,7 +1084,7 @@
                 },
                 {
                     icono: "i-chat",
-                    fotos: [],
+                    fotos: ["maqueta-flujos"],
                     entrada: "Una sola plataforma para varias empresas, cada una con sus flujos, sus operadores y sus números.",
                     puntos: [
                         "Editor visual de flujos con botones, listas y esperas; se pueden duplicar, activar y pausar.",
@@ -1092,7 +1098,7 @@
                 },
                 {
                     icono: "i-flujo",
-                    fotos: [],
+                    fotos: ["maqueta-centro-medico"],
                     entrada: "Hecho para Computación Médica del Nordeste: el trabajo de secretaría y la atención a pacientes en un mismo lugar.",
                     puntos: [
                         "Pacientes, profesionales, servicios, obras sociales y secretarias.",
@@ -1106,7 +1112,7 @@
                 },
                 {
                     icono: "i-servidor",
-                    fotos: [],
+                    fotos: ["maqueta-punto-de-venta"],
                     entrada: "Pensado para el mostrador: vender rápido y que al cierre los números coincidan.",
                     puntos: [
                         "Venta rápida con lector de códigos de barras o con la cámara, y ticket imprimible.",
@@ -1120,7 +1126,7 @@
                 },
                 {
                     icono: "i-grafico",
-                    fotos: [],
+                    fotos: ["maqueta-tableros"],
                     entrada: "Para compartir tableros con clientes sin darles acceso a la herramienta de análisis.",
                     puntos: [
                         "Cuatro niveles de acceso, del administrador general al usuario final.",
@@ -1134,7 +1140,7 @@
                 },
                 {
                     icono: "i-maletin",
-                    fotos: [],
+                    fotos: ["maqueta-analitica"],
                     entrada: "Los números del negocio convertidos en acciones concretas para el equipo de ventas.",
                     puntos: [
                         "Tablero con indicadores, tendencias y avance de cada vendedor.",
@@ -1148,7 +1154,7 @@
                 },
                 {
                     icono: "i-persona",
-                    fotos: [],
+                    fotos: ["maqueta-turnos"],
                     entrada: "Que pedir un turno no dependa de que alguien conteste el teléfono.",
                     puntos: [
                         "Sitio con tratamientos, preguntas frecuentes y sedes.",
@@ -1179,6 +1185,8 @@
             var modalProyecto = document.getElementById('modalProyecto');
             var botonesMas = Array.prototype.slice.call(document.querySelectorAll('.mas'));
             var actual = 0;
+
+            function rutaFoto(f) { return 'imgs/proyectos/' + f + (f.indexOf('maqueta-') === 0 ? '.svg' : '.webp'); }
 
             function llenar(i) {
                 actual = (i + proyectos.length) % proyectos.length;
@@ -1215,8 +1223,9 @@
                 if (fotos.length) {
                     var titulo = tarjeta.querySelector('h3').textContent;
                     var poner = function (n) {
-                        grande.src = 'imgs/proyectos/' + fotos[n] + '.webp';
+                        grande.src = rutaFoto(fotos[n]);
                         grande.alt = titulo + ', captura ' + (n + 1);
+                        caja.classList.toggle('dibujo', fotos[n].indexOf('maqueta-') === 0);
                         caja.classList.toggle('alta', /(app|tecnico)$/.test(fotos[n]));
                         Array.prototype.forEach.call(minis.children, function (b, k) { b.classList.toggle('activa', k === n); });
                     };
@@ -1225,7 +1234,7 @@
                         b.type = 'button';
                         b.setAttribute('aria-label', 'Ver captura ' + (n + 1));
                         var im = document.createElement('img');
-                        im.src = 'imgs/proyectos/' + f + '.webp';
+                        im.src = rutaFoto(f);
                         im.alt = '';
                         b.appendChild(im);
                         b.addEventListener('click', function () { poner(n); });
@@ -1245,7 +1254,41 @@
             document.getElementById('proyectoAnterior').addEventListener('click', function () { llenar(actual - 1); });
             document.getElementById('proyectoSiguiente').addEventListener('click', function () { llenar(actual + 1); });
 
-            // ---- Flechas del teclado en las ventanas ----
+// ---- Filtro de proyectos ----
+            var filtros = Array.prototype.slice.call(document.querySelectorAll('.filtro'));
+            var grupos = Array.prototype.slice.call(document.querySelectorAll('.grupo-proyectos'));
+            function cabecera(fila) {
+                var e = fila.previousElementSibling, lista = [];
+                while (e && lista.length < 3 && !e.classList.contains('row') && !e.classList.contains('filtros')) { lista.push(e); e = e.previousElementSibling; }
+                return lista;
+            }
+            filtros.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    var f = b.dataset.filtro;
+                    filtros.forEach(function (o) { o.classList.toggle('activo', o === b); o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+                    grupos.forEach(function (fila) {
+                        var hay = 0;
+                        Array.prototype.forEach.call(fila.children, function (col) {
+                            var ve = f === 'todos' || col.dataset.cat === f;
+                            col.hidden = !ve;
+                            col.classList.toggle('destacado', ve && f === 'todos' && col.querySelector('[data-proyecto="0"]') !== null);
+                            if (ve) { hay++; col.classList.remove('entra'); void col.offsetWidth; col.classList.add('entra', 'aos-animate'); }
+                        });
+                        fila.hidden = !hay;
+                        cabecera(fila).forEach(function (e) { e.hidden = !hay; if (hay) e.classList.add('aos-animate'); });
+                    });
+                });
+            });
+
+            // ---- Tocar la captura del detalle la amplía ----
+            document.getElementById('fotoProyecto').addEventListener('click', function () {
+                modalProyecto.querySelector('.modal-dialog').classList.toggle('amplia');
+            });
+            modalProyecto.addEventListener('hidden.bs.modal', function () {
+                modalProyecto.querySelector('.modal-dialog').classList.remove('amplia');
+            });
+
+                        // ---- Flechas del teclado en las ventanas ----
             document.addEventListener('keydown', function (e) {
                 if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
                 var abierta = document.querySelector('.modal.show');

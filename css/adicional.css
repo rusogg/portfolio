@@ -1665,3 +1665,4 @@ html[data-tema="claro"] .etapa .commit b { color: #1487ad; }
 html[data-tema="claro"] { --texto-tenue: #586377; }
 html[data-tema="claro"] .etapa .commit b { color: #0f6f90; }
 html[data-tema="claro"] .saltar, html[data-tema="claro"] .saltar:focus { color: #fff; }
+.atajos span { overflow: hidden; }

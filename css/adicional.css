@@ -1430,3 +1430,43 @@ body { font-weight: 400; }
 /* ---------- Foto del inicio en la paleta del sitio ---------- */
 .foto-portada { filter: grayscale(0.55) contrast(1.04) brightness(0.98); border-color: rgba(100, 149, 237, 0.55); transition: filter 0.5s, transform 0.4s, box-shadow 0.4s; }
 .foto-portada:hover { filter: none; }
+
+/* ---------- Inicio: para quién trabajé ---------- */
+.confian { margin-top: 22px; }
+.confian > span { display: block; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #8b97ad; font-weight: 700; margin-bottom: 8px; }
+.confian ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.confian li { font-size: 0.82rem; font-weight: 500; color: #cdd6e8; padding: 0.28rem 0.7rem; border-radius: 999px; background-color: rgba(100, 149, 237, 0.1); border: 1px solid rgba(100, 149, 237, 0.22); }
+
+/* ---------- Cómo trabajo ---------- */
+.paso { position: relative; height: 100%; background-color: var(--tarjeta); border: 1px solid var(--tarjeta-borde); border-radius: 18px; padding: 24px 22px 20px; overflow: hidden; transition: transform 0.35s, border-color 0.35s; }
+.paso:hover { transform: translateY(-5px); border-color: rgba(33, 212, 253, 0.5); }
+.paso .numero { position: absolute; top: -18px; right: 6px; font-size: 6rem; line-height: 1; font-weight: 900; color: transparent; -webkit-text-stroke: 1px rgba(100, 149, 237, 0.25); }
+.paso .icono { width: 30px; height: 30px; color: #21d4fd; margin-bottom: 14px; }
+.paso h3 { font-size: 1.1rem; font-weight: 700; color: #fff; margin: 0 0 8px; }
+.paso p { margin: 0; color: #bcc5d6; font-weight: 400; line-height: 1.6; font-size: 0.93rem; }
+
+/* ---------- Idioma ---------- */
+.idioma { border: 1px solid rgba(100, 149, 237, 0.5); background: transparent; border-radius: 999px; padding: 3px; display: inline-flex; font-size: 0.72rem; font-weight: 700; line-height: 1; margin: 6px 0 6px 10px; }
+.idioma b, .idioma i { font-style: normal; font-weight: 700; padding: 5px 9px; border-radius: 999px; color: #9fb0cf; transition: background-color 0.25s, color 0.25s; }
+.idioma b { background: linear-gradient(135deg, #7121ff, #21d4fd); color: #fff; }
+.idioma.en b { background: none; color: #9fb0cf; }
+.idioma.en i { background: linear-gradient(135deg, #7121ff, #21d4fd); color: #fff; }
+.idioma:focus-visible { outline: 2px solid #21d4fd; outline-offset: 2px; }
+
+/* ---------- Atajos de contacto ---------- */
+.atajos { position: fixed; left: 18px; bottom: 18px; z-index: 1020; display: flex; flex-direction: column; gap: 10px; opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity 0.35s, transform 0.35s; }
+.atajos.visible { opacity: 1; pointer-events: auto; transform: none; }
+.atajos a { display: flex; align-items: center; height: 46px; min-width: 46px; border-radius: 23px; text-decoration: none; color: #fff; font-weight: 700; font-size: 0.85rem; overflow: hidden; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35); transition: transform 0.25s; }
+.atajos a:hover { transform: translateY(-3px); }
+.atajos .wa { background-color: #1fa855; }
+.atajos .li { background-color: #0a66c2; }
+.atajos img, .atajos b { width: 46px; height: 46px; flex: none; display: grid; place-items: center; font-size: 1.15rem; font-weight: 900; }
+.atajos img { padding: 11px; filter: brightness(0) invert(1); }
+.atajos span { max-width: 0; white-space: nowrap; transition: max-width 0.35s, padding 0.35s; }
+.atajos a:hover span, .atajos a:focus-visible span { max-width: 110px; padding-right: 16px; }
+
+/* ---------- Video de presentación ---------- */
+.presentacion { background: #000; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.12); }
+.presentacion video { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; background: #000; }
+.presentacion .btn-close { position: absolute; top: 10px; right: 10px; z-index: 2; filter: invert(1); background-color: rgba(0, 0, 0, 0.5); border-radius: 50%; padding: 10px; opacity: 0.9; }
+.acciones .boton .icono { flex: none; }

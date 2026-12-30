@@ -10,7 +10,12 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Agustín Gomez · Sistemas, desarrollo de software e IA">
     <meta property="og:description" content="Desarrollo full stack, automatización de procesos, datos e inteligencia artificial aplicada.">
-    <meta property="og:image" content="imgs/rusogg.png">
+    <meta property="og:url" content="https://rusogg.github.io/portfolio/">
+    <meta property="og:image" content="https://rusogg.github.io/portfolio/imgs/compartir.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://rusogg.github.io/portfolio/imgs/compartir.png">
 
     <link rel="icon" href="imgs/rusogg.png">
 
@@ -76,6 +81,7 @@
                     <li class="nav-item"><a class="nav-link" href="#portfolio"><svg class="icono"><use href="#i-grilla"/></svg> Portfolio</a></li>
                     <li class="nav-item"><a class="nav-link" href="#emprendimientos"><svg class="icono"><use href="#i-idea"/></svg> Emprendimientos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contacto"><svg class="icono"><use href="#i-sobre"/></svg> Contacto</a></li>
+                    <li class="nav-item d-flex align-items-center"><button type="button" class="idioma" id="idioma" aria-label="Switch to English" translate="no"><b>ES</b><i>EN</i></button></li>
                 </ul>
             </div>
         </div>
@@ -94,14 +100,19 @@
                     <h1 class="nombre" data-aos="fade-down" data-aos-delay="150">Agustín Gomez</h1>
                     <div class="mt-3 mb-3" data-aos="fade-down" data-aos-delay="250">
                         <p class="maquina">Sistemas.</p>
-                        <p class="maquina"><span id="maquina" data-frases='["Full-Stack developer.","IA aplicada y agentes.","Automatización de procesos.","Datos y BI.","Infraestructura IT."]'>Full-Stack developer.</span><span class="cursor" aria-hidden="true"></span></p>
+                        <p class="maquina"><span id="maquina" data-frases='["IA aplicada a la operación.","Full-Stack developer.","Automatización de procesos.","Datos y BI.","Infraestructura IT."]'>IA aplicada a la operación.</span><span class="cursor" aria-hidden="true"></span></p>
                     </div>
                     <p class="bajada" data-aos="fade-down" data-aos-delay="300">
-                        Convierto necesidades de la operación de todos los días en plataformas web, automatizaciones y asistentes con inteligencia artificial que la gente usa de verdad.
+                        Llevo la inteligencia artificial al trabajo real de una empresa: plataformas, asistentes y bots que la gente usa todos los días, desde la oficina o desde la calle.
                     </p>
                     <div class="d-flex flex-wrap gap-2 mt-4 acciones" data-aos="fade-down" data-aos-delay="350">
                         <a class="boton boton-lleno" href="#portfolio">Ver proyectos <svg class="icono mueve-x"><use href="#i-flecha"/></svg></a>
+                        <button type="button" class="boton boton-borde" data-bs-toggle="modal" data-bs-target="#modalPresentacion"><svg class="icono"><use href="#i-play"/></svg> Ver video</button>
                         <a class="boton boton-borde" href="cv/CV_Victor_Agustin_Gomez.pdf" target="_blank" rel="noopener"><svg class="icono mueve-y"><use href="#i-bajar"/></svg> Descargar CV</a>
+                    </div>
+                    <div class="confian" data-aos="fade-up" data-aos-delay="380">
+                        <span>Trabajé para</span>
+                        <ul><li>LX Argentina</li><li>Grupo Evolvere</li><li>Assetfy</li><li>Cámara Inmobiliaria de Corrientes</li><li>Marriott Corrientes</li><li>Computación Médica del Nordeste</li><li>SyK</li></ul>
                     </div>
                     <div class="datos" data-aos="fade-up" data-aos-delay="400">
                         <div class="dato luz"><b>2016</b><span>Trabajo en tecnología desde ese año</span></div>
@@ -290,7 +301,7 @@
 
         <!-- Franja con video -->
         <section class="vid" aria-label="Disponible para proyectos">
-            <video playsinline autoplay muted loop preload="metadata">
+            <video playsinline muted loop preload="none">
                 <source src="https://res.cloudinary.com/dka70cdx4/video/upload/v1605766156/dev/shot_kauie3.mp4" type="video/mp4">
             </video>
             <div class="overlay"></div>
@@ -408,6 +419,47 @@
                             <li>APIs REST</li><li>OAuth 2.0</li><li>JWT</li><li>ESP32</li><li>Arduino</li><li>Sensores</li><li>Telemetría</li><li>VPS</li>
                         </ul>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cómo trabajo -->
+        <section class="container mt-5" aria-label="Cómo trabajo">
+            <h2 class="titulo" data-aos="fade-up" data-aos-delay="150">Cómo trabajo</h2>
+            <div class="linea" data-aos="fade-up" data-aos-delay="300"></div>
+            <p class="subtitulo">Del problema a algo que se usa</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 pasos">
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <article class="paso luz">
+                        <span class="numero">1</span>
+                        <svg class="icono"><use href="#i-persona"/></svg>
+                        <h3>Escucho</h3>
+                        <p>Me siento con quien hace el trabajo y miro cómo lo resuelve hoy: planillas, mensajes, papeles. De ahí sale qué hace falta y qué no.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="175">
+                    <article class="paso luz">
+                        <span class="numero">2</span>
+                        <svg class="icono"><use href="#i-capas"/></svg>
+                        <h3>Muestro antes de construir</h3>
+                        <p>Armo un prototipo que se puede tocar, con datos de ejemplo. Lo corregimos juntos antes de escribir el sistema de verdad.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="250">
+                    <article class="paso luz">
+                        <span class="numero">3</span>
+                        <svg class="icono"><use href="#i-codigo"/></svg>
+                        <h3>Desarrollo por partes</h3>
+                        <p>Entrego de a un módulo que ya sirve, pensado primero para el celular y conectado con lo que la empresa ya usa.</p>
+                    </article>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="325">
+                    <article class="paso luz">
+                        <span class="numero">4</span>
+                        <svg class="icono"><use href="#i-ruta"/></svg>
+                        <h3>Pongo en marcha y acompaño</h3>
+                        <p>Lo dejo andando en el servidor, con recorridos guiados para que nadie necesite una capacitación, y sigo ajustando con el uso.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -620,7 +672,7 @@
                                 <img src="imgs/js.png" alt="JavaScript">
                                 <img src="imgs/mysql.png" alt="MySQL">
                             </span>
-                            <img class="foto" src="imgs/tallerSport.PNG" alt="" loading="lazy">
+                            <img class="foto" src="imgs/tallerSport.webp" alt="" loading="lazy">
                             <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Ecommerce deporte - Taller 1</span>
                         </button>
@@ -638,7 +690,7 @@
                                 <img src="imgs/mysql.png" alt="MySQL">
                                 <img src="imgs/after-effects.png" alt="After Effects">
                             </span>
-                            <img class="foto" src="imgs/tickets.PNG" alt="" loading="lazy">
+                            <img class="foto" src="imgs/tickets.webp" alt="" loading="lazy">
                             <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Sistema Tickets - SyK</span>
                         </button>
@@ -655,7 +707,7 @@
                                 <img src="imgs/js.png" alt="JavaScript">
                                 <img src="imgs/mysql.png" alt="MySQL">
                             </span>
-                            <img class="foto" src="imgs/trabajos.PNG" alt="" loading="lazy">
+                            <img class="foto" src="imgs/trabajos.webp" alt="" loading="lazy">
                             <span class="ver"><svg class="icono"><use href="#i-play"/></svg> Ver video</span>
                             <span class="imagebox-desc">Sistema control de trabajo - SyK</span>
                         </button>
@@ -669,7 +721,7 @@
                                 <img src="imgs/adobe-photoshop.png" alt="Photoshop">
                                 <img src="imgs/after-effects.png" alt="After Effects">
                             </span>
-                            <img class="foto" src="imgs/streamm.PNG" alt="" loading="lazy">
+                            <img class="foto" src="imgs/streamm.webp" alt="" loading="lazy">
                             <span class="ver"><svg class="icono"><use href="#i-afuera"/></svg> Abrir Twitch</span>
                             <span class="imagebox-desc">RusoGG - Personal - Canal Twitch</span>
                         </a>
@@ -694,7 +746,7 @@
 
             <div class="row flex-lg-row-reverse align-items-center g-4 g-lg-5 py-4 emprendimiento">
                 <div class="col-lg-3">
-                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/chedle png_Mesa de trabajo 1-02.png" class="emprendimiento-img" alt="Logo de Chedle" loading="lazy">
+                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/chedle png_Mesa de trabajo 1-02.webp" class="emprendimiento-img" alt="Logo de Chedle" loading="lazy">
                 </div>
                 <div class="col-lg-9">
                     <h3 data-aos="fade-down" data-aos-delay="150">CHEDLE</h3>
@@ -704,7 +756,7 @@
 
             <div class="row align-items-center g-4 g-lg-5 py-4 emprendimiento">
                 <div class="col-lg-3">
-                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/RusoKetchup.png" class="emprendimiento-img" alt="Logo de RusoGG" loading="lazy">
+                    <img data-aos="zoom-in" data-aos-delay="150" src="imgs/RusoKetchup.webp" class="emprendimiento-img" alt="Logo de RusoGG" loading="lazy">
                 </div>
                 <div class="col-lg-9">
                     <h3 data-aos="fade-down" data-aos-delay="150">RusoGG</h3>
@@ -742,6 +794,11 @@
         <div class="firma">Víctor Agustín Gomez · Corrientes, Argentina · <span id="anio">2026</span></div>
     </footer>
 
+    <div class="atajos" id="atajos">
+        <a href="https://wa.me/5493794525556" target="_blank" rel="noopener" aria-label="Escribirme por WhatsApp" class="wa"><img src="imgs/logos/whatsapp.svg" alt=""><span>WhatsApp</span></a>
+        <a href="https://www.linkedin.com/in/victor-agustin-gomez-721723210/" target="_blank" rel="noopener" aria-label="Ver mi LinkedIn" class="li"><b aria-hidden="true">in</b><span>LinkedIn</span></a>
+    </div>
+
     <button type="button" class="subir" id="subir" aria-label="Volver arriba"><svg class="icono"><use href="#i-flecha"/></svg></button>
 
     <!-- Ventanas -->
@@ -756,10 +813,10 @@
                 <div class="modal-body">
                     <div id="carruselChedle" class="carousel slide">
                         <div class="carousel-inner">
-                            <div class="carousel-item active"><img src="imgs/chedle1.PNG" alt="Chedle, captura 1" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/chedle2.PNG" alt="Chedle, captura 2" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/chedle3.PNG" alt="Chedle, captura 3" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/chedle4.PNG" alt="Chedle, captura 4" loading="lazy"></div>
+                            <div class="carousel-item active"><img src="imgs/chedle1.webp" alt="Chedle, captura 1" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle2.webp" alt="Chedle, captura 2" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle3.webp" alt="Chedle, captura 3" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/chedle4.webp" alt="Chedle, captura 4" loading="lazy"></div>
                         </div>
                         <button class="carousel-control-prev" type="button" data-bs-target="#carruselChedle" data-bs-slide="prev">
                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -806,12 +863,12 @@
                             <div class="carousel-item active"><img src="imgs/a.jpg" alt="Soporte técnico, foto 1" loading="lazy"></div>
                             <div class="carousel-item"><img src="imgs/b.jpg" alt="Soporte técnico, foto 2" loading="lazy"></div>
                             <div class="carousel-item"><img src="imgs/c.jpg" alt="Soporte técnico, foto 3" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/d.jpg" alt="Soporte técnico, foto 4" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/e.jpg" alt="Soporte técnico, foto 5" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/f.jpg" alt="Soporte técnico, foto 6" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/g.jpg" alt="Soporte técnico, foto 7" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/h.jpg" alt="Soporte técnico, foto 8" loading="lazy"></div>
-                            <div class="carousel-item"><img src="imgs/i.jpg" alt="Soporte técnico, foto 9" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/d.webp" alt="Soporte técnico, foto 4" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/e.webp" alt="Soporte técnico, foto 5" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/f.webp" alt="Soporte técnico, foto 6" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/g.webp" alt="Soporte técnico, foto 7" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/h.webp" alt="Soporte técnico, foto 8" loading="lazy"></div>
+                            <div class="carousel-item"><img src="imgs/i.webp" alt="Soporte técnico, foto 9" loading="lazy"></div>
                         </div>
                         <button class="carousel-control-prev" type="button" data-bs-target="#carruselSoporte" data-bs-slide="prev">
                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -823,6 +880,17 @@
                         </button>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalPresentacion" tabindex="-1" aria-label="Video de presentación" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content oscuro presentacion">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                <video id="videoPresentacion" controls playsinline preload="none" poster="video/presentacion.jpg">
+                    <source src="video/presentacion.mp4" type="video/mp4">
+                </video>
             </div>
         </div>
     </div>
@@ -858,6 +926,49 @@
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/en.js"></script>
+    <script>
+        // ---- Idioma: el castellano es el original; el inglés sale de js/en.js ----
+        var idiomaActual = 'es';
+        function normal(s) { return s.replace(/\s+/g, ' ').trim(); }
+        function tr(s) { var T = window.TRAD || {}; return (idiomaActual === 'en' && T[normal(s)]) || s; }
+        (function () {
+            var atributos = ['alt', 'aria-label', 'title'];
+            var nodos = [], attrs = [], tituloEs = document.title;
+            var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (n) {
+                    if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+                    var p = n.parentElement;
+                    if (!p || p.closest('script, style, #maquina, [translate="no"], #entradaProyecto, #puntosProyecto, #parteProyecto, #etiquetasProyecto, #tituloProyecto, .contador')) return NodeFilter.FILTER_REJECT;
+                    return NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            while (w.nextNode()) nodos.push({ n: w.currentNode, es: w.currentNode.nodeValue });
+            Array.prototype.forEach.call(document.body.querySelectorAll('[alt], [aria-label], [title]'), function (e) {
+                if (e.closest('[translate="no"]')) return;
+                atributos.forEach(function (a) { var v = e.getAttribute(a); if (v && v.trim()) attrs.push({ e: e, a: a, es: v }); });
+            });
+            function poner(l) {
+                idiomaActual = l;
+                var T = window.TRAD || {};
+                nodos.forEach(function (o) {
+                    var k = normal(o.es);
+                    o.n.nodeValue = (l === 'en' && T[k]) ? o.es.replace(o.es.trim(), T[k]) : o.es;
+                });
+                attrs.forEach(function (o) { o.e.setAttribute(o.a, (l === 'en' && T[normal(o.es)]) || o.es); });
+                document.documentElement.lang = l;
+                document.title = (l === 'en' && T[normal(tituloEs)]) || tituloEs;
+                var b = document.getElementById('idioma');
+                b.classList.toggle('en', l === 'en');
+                b.setAttribute('aria-label', l === 'en' ? 'Cambiar a español' : 'Switch to English');
+                try { localStorage.setItem('idioma', l); } catch (e) {}
+            }
+            document.getElementById('idioma').addEventListener('click', function () { poner(idiomaActual === 'en' ? 'es' : 'en'); });
+            var pedido = (location.search.match(/[?&]lang=(en|es)/) || [])[1], guardado = null;
+            try { guardado = localStorage.getItem('idioma'); } catch (e) {}
+            if ((pedido || guardado) === 'en') poner('en');
+        })();
+    </script>
     <script>
         (function () {
             var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -882,7 +993,7 @@
                 // la primera frase se queda un rato antes de empezar a borrarse
                 var cual = 0, largo = frases[0].length + 50, borrando = true;
                 (function escribir() {
-                    var frase = frases[cual];
+                    var frase = tr(frases[cual]);
                     largo += borrando ? -1 : 1;
                     maquina.textContent = frase.slice(0, largo);
                     var espera = borrando ? 35 : 70;
@@ -1194,15 +1305,15 @@
                 var tarjeta = botonesMas[actual].closest('.carta');
                 document.getElementById('tituloProyecto').textContent = tarjeta.querySelector('h3').textContent;
                 document.getElementById('iconoProyecto').setAttribute('href', '#' + p.icono);
-                document.getElementById('entradaProyecto').textContent = p.entrada;
-                document.getElementById('parteProyecto').textContent = p.parte;
+                document.getElementById('entradaProyecto').textContent = tr(p.entrada);
+                document.getElementById('parteProyecto').textContent = tr(p.parte);
                 var puntos = document.getElementById('puntosProyecto');
                 puntos.textContent = '';
                 p.puntos.forEach(function (t) {
                     var li = document.createElement('li');
                     li.innerHTML = '<svg class="icono"><use href="#i-tilde"/></svg>';
                     var span = document.createElement('span');
-                    span.textContent = t;
+                    span.textContent = tr(t);
                     li.appendChild(span);
                     puntos.appendChild(li);
                 });
@@ -1210,7 +1321,7 @@
                 et.textContent = '';
                 p.etiquetas.forEach(function (t) {
                     var li = document.createElement('li');
-                    li.textContent = t;
+                    li.textContent = tr(t);
                     et.appendChild(li);
                 });
                 var fotos = p.fotos || [];
@@ -1224,7 +1335,7 @@
                     var titulo = tarjeta.querySelector('h3').textContent;
                     var poner = function (n) {
                         grande.src = rutaFoto(fotos[n]);
-                        grande.alt = titulo + ', captura ' + (n + 1);
+                        grande.alt = titulo + ' · ' + (n + 1);
                         caja.classList.toggle('dibujo', fotos[n].indexOf('maqueta-') === 0);
                         caja.classList.toggle('alta', /(app|tecnico)$/.test(fotos[n]));
                         Array.prototype.forEach.call(minis.children, function (b, k) { b.classList.toggle('activa', k === n); });
@@ -1318,13 +1429,13 @@
                 var hecho = function () {
                     copiar.classList.add('listo');
                     copiar.querySelector('use').setAttribute('href', '#i-tilde');
-                    copiar.querySelector('span').textContent = '¡Copiado!';
-                    document.getElementById('avisoCopiado').textContent = 'Correo copiado';
+                    copiar.querySelector('span').textContent = tr('¡Copiado!');
+                    document.getElementById('avisoCopiado').textContent = tr('Correo copiado');
                     clearTimeout(vuelve);
                     vuelve = setTimeout(function () {
                         copiar.classList.remove('listo');
                         copiar.querySelector('use').setAttribute('href', '#i-copiar');
-                        copiar.querySelector('span').textContent = 'Copiar';
+                        copiar.querySelector('span').textContent = tr('Copiar');
                         document.getElementById('avisoCopiado').textContent = '';
                     }, 2000);
                 };
@@ -1422,7 +1533,23 @@
             window.addEventListener('resize', pedir);
             alMover();
 
-            // ---- El video de fondo solo corre cuando se ve ----
+// ---- Video de presentación ----
+            var modalPres = document.getElementById('modalPresentacion');
+            var videoPres = document.getElementById('videoPresentacion');
+            modalPres.addEventListener('shown.bs.modal', function () { var j = videoPres.play(); if (j && j.catch) j.catch(function () {}); });
+            modalPres.addEventListener('hide.bs.modal', function () { videoPres.pause(); });
+
+            // ---- Atajos de contacto: aparecen al bajar y se corren al llegar al contacto ----
+            var atajos = document.getElementById('atajos');
+            var zonaContacto = document.getElementById('contacto');
+            function verAtajos() {
+                var r = zonaContacto.getBoundingClientRect();
+                atajos.classList.toggle('visible', window.scrollY > 500 && r.top > window.innerHeight * 0.6);
+            }
+            window.addEventListener('scroll', verAtajos, { passive: true });
+            verAtajos();
+
+                        // ---- El video de fondo solo corre cuando se ve ----
             var video = document.querySelector('.vid video');
             if (video && 'IntersectionObserver' in window) {
                 new IntersectionObserver(function (en) {

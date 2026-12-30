@@ -363,5 +363,13 @@ window.TRAD = {
   "Telefonía IP: central telefónica Issabel y teléfonos Yealink.": "IP telephony: Issabel phone system and Yealink phones.",
   "Copias de seguridad, escritorio remoto y migración de servidores y bases de datos.": "Backups, remote desktop, and server and database migrations.",
   "Telefonía IP": "IP telephony",
-  "Copias de seguridad": "Backups"
+  "Copias de seguridad": "Backups",
+  "Quedó en uso un asistente que responde con datos reales según lo que cada persona puede ver, y un bot de WhatsApp por el que se arman y confirman pedidos.": "Now in use: an assistant that answers with real data based on what each person is allowed to see, and a WhatsApp bot to build and confirm orders.",
+  "Una sola plataforma con más de sesenta módulos y un único ingreso para operaciones, RR. HH., compras, logística y soporte, también desde el celular y sin señal.": "A single platform with over sixty modules and one sign-in for operations, HR, purchasing, logistics and support, also from a phone and without signal.",
+  "Circuitos que se llevaban a mano pasaron a aplicaciones AppSheet y flujos n8n, con sus permisos y sus datos ordenados.": "Processes that were handled by hand moved to AppSheet apps and n8n workflows, with their permissions and data in order.",
+  "Los tableros de gestión quedaron dentro de la plataforma: cada área abre los suyos sin pedirlos y ve solo lo que le corresponde.": "Management dashboards now live inside the platform: each area opens its own without asking for them and sees only what it should.",
+  "Servidores, red, firewall, wifi, cámaras y telefonía IP funcionando, y los sistemas publicados en servidores propios.": "Servers, network, firewall, Wi-Fi, cameras and IP telephony up and running, with the systems deployed on our own servers.",
+  "Cada pantalla sale con su recorrido guiado y su manual, y cada pedido se releva, se prueba y se acompaña hasta que queda en uso.": "Every screen ships with its guided tour and manual, and every request is scoped, tested and supported until it is in use.",
+  "Mantenimiento / Soporte técnico. Seis años manteniendo en marcha los equipos y la red de la empresa. Ahí dejé funcionando mis dos primeros sistemas: uno de tickets y otro de control de trabajos.": "Maintenance / Technical support. Six years keeping the company's equipment and network running. That is where I left my first two systems working: a ticketing system and a job-tracking system.",
+  "Oficial electricista. La base de electricidad que después llevé a redes, cámaras y sensores.": "Electrician. The electrical grounding I later brought to networks, cameras and sensors."
 };

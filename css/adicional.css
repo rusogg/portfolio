@@ -1476,3 +1476,95 @@ main, .pie { transition: opacity 0.38s ease, filter 0.38s ease, transform 0.38s 
 .navbar-nav .nav-link { transition: opacity 0.38s ease, color 0.25s, background-color 0.25s; }
 body.cambia-idioma main, body.cambia-idioma .pie { opacity: 0; filter: blur(6px); transform: translateY(8px); transition-duration: 0.28s; }
 body.cambia-idioma .navbar-nav .nav-link { opacity: 0; transition-duration: 0.28s; }
+
+/* ---------- Botón de tema ---------- */
+.tema { width: 32px; height: 32px; margin-left: 8px; border-radius: 50%; border: 1px solid rgba(100, 149, 237, 0.5); background: transparent; color: #cdd6e8; display: inline-flex; align-items: center; justify-content: center; padding: 0; transition: color 0.25s, border-color 0.25s, transform 0.4s; }
+.tema:hover { color: #fff; border-color: #21d4fd; transform: rotate(25deg); }
+.tema:focus-visible { outline: 2px solid #21d4fd; outline-offset: 2px; }
+.tema .icono { width: 16px; height: 16px; }
+.tema .luna { display: none; }
+html[data-tema="claro"] .tema .sol { display: none; }
+html[data-tema="claro"] .tema .luna { display: block; }
+html.tema-cambia, html.tema-cambia body, html.tema-cambia body * { transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease !important; }
+
+/* ---------- Tema claro ---------- */
+html[data-tema="claro"] {
+    --fondo: #f3f5fa;
+    --fondo-2: #e7ebf3;
+    --tarjeta: #ffffff;
+    --tarjeta-borde: rgba(47, 95, 208, 0.2);
+    --azul: #2f5fd0;
+    --texto: #18202f;
+    --texto-suave: #4a566b;
+    --texto-tenue: #6c778a;
+}
+html[data-tema="claro"] a:hover { color: #1c3f9a; }
+html[data-tema="claro"] .barra a:hover { color: #fff; }
+html[data-tema="claro"] .principal .marco { border-top-color: rgba(47, 95, 208, 0.3); }
+html[data-tema="claro"] .gradiante { background: linear-gradient(rgba(47, 70, 130, 0.2), rgba(47, 70, 130, 0)); -webkit-background-clip: text; background-clip: text; }
+html[data-tema="claro"] .bajada,
+html[data-tema="claro"] .parrafo,
+html[data-tema="claro"] .maquina,
+html[data-tema="claro"] .frente p,
+html[data-tema="claro"] .curso p,
+html[data-tema="claro"] .etapa .puesto,
+html[data-tema="claro"] .dato span,
+html[data-tema="claro"] .paso p { color: var(--texto-suave); }
+html[data-tema="claro"] .rotulo,
+html[data-tema="claro"] .etapa h3,
+html[data-tema="claro"] .curso h4,
+html[data-tema="claro"] .grupo h3,
+html[data-tema="claro"] .paso h3,
+html[data-tema="claro"] .cita,
+html[data-tema="claro"] .emprendimiento p,
+html[data-tema="claro"] .correo a { color: var(--texto); }
+html[data-tema="claro"] .correo a:hover { color: var(--azul); }
+html[data-tema="claro"] .boton-lleno { color: #fff; }
+html[data-tema="claro"] .boton-borde:hover { color: var(--azul); border-color: var(--azul); }
+html[data-tema="claro"] .frente { background-color: rgba(47, 95, 208, 0.06); }
+html[data-tema="claro"] .frente:hover { background-color: rgba(47, 95, 208, 0.11); }
+html[data-tema="claro"] .dato, html[data-tema="claro"] .etapa, html[data-tema="claro"] .curso, html[data-tema="claro"] .carta,
+html[data-tema="claro"] .grupo, html[data-tema="claro"] .paso, html[data-tema="claro"] .correo { box-shadow: 0 6px 22px rgba(30, 50, 100, 0.07); }
+html[data-tema="claro"] .carta:hover, html[data-tema="claro"] .grupo:hover { box-shadow: 0 18px 40px rgba(30, 50, 100, 0.18); }
+html[data-tema="claro"] .carta p { color: var(--texto-suave); }
+html[data-tema="claro"] .carta:hover p, html[data-tema="claro"] .carta:focus-within p { color: #fff; }
+html[data-tema="claro"] .etiquetas li { background-color: rgba(47, 95, 208, 0.1); color: #2b3f6c; }
+html[data-tema="claro"] .carta:hover .etiquetas li, html[data-tema="claro"] .carta:focus-within .etiquetas li { background-color: rgba(16, 26, 51, 0.45); color: #fff; }
+html[data-tema="claro"] .destacado .cifras li { background-color: rgba(47, 95, 208, 0.07); border-color: rgba(47, 95, 208, 0.14); }
+html[data-tema="claro"] .destacado .cifras b { color: var(--texto); }
+html[data-tema="claro"] .destacado .cifras span { color: var(--texto-suave); }
+html[data-tema="claro"] .carta:hover .cifras li { background-color: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.2); }
+html[data-tema="claro"] .carta:hover .cifras b, html[data-tema="claro"] .carta:hover .cifras span { color: #fff; }
+html[data-tema="claro"] .fichas li { color: #2b3f6c; border-color: rgba(47, 95, 208, 0.3); }
+html[data-tema="claro"] .fichas li:hover { color: #0b5d86; border-color: #1aa7cf; background-color: rgba(33, 212, 253, 0.12); }
+html[data-tema="claro"] .filtro { color: #34456b; border-color: rgba(47, 95, 208, 0.4); }
+html[data-tema="claro"] .filtro:hover { color: var(--azul); border-color: var(--azul); }
+html[data-tema="claro"] .filtro.activo { color: #fff; border-color: transparent; }
+html[data-tema="claro"] .agrandar { border-color: #cfd7e6; }
+html[data-tema="claro"] .agrandar:hover { border-color: #21d4fd; }
+html[data-tema="claro"] .paso .icono, html[data-tema="claro"] .ficha ul.puntos .icono { color: #1487ad; }
+html[data-tema="claro"] .paso .numero { -webkit-text-stroke-color: rgba(47, 95, 208, 0.22); }
+html[data-tema="claro"] .copiar { color: var(--azul); background-color: rgba(47, 95, 208, 0.12); }
+html[data-tema="claro"] .copiar:hover { background-color: rgba(47, 95, 208, 0.22); }
+html[data-tema="claro"] .copiar.listo { color: #fff; background-color: #1f9d6b; }
+html[data-tema="claro"] .social { color: var(--texto); }
+html[data-tema="claro"] .social img.clara { filter: none; }
+html[data-tema="claro"] .social:hover { color: #fff; }
+html[data-tema="claro"] .social:hover img.clara { filter: invert(1); }
+html[data-tema="claro"] .etapa.vista::before { background: #1aa7cf; border-color: #1aa7cf; }
+html[data-tema="claro"] .trayecto::after { box-shadow: 0 0 10px rgba(26, 167, 207, 0.5); }
+html[data-tema="claro"] .imagebox:hover { box-shadow: 0 18px 40px rgba(30, 50, 100, 0.22); }
+html[data-tema="claro"] .luz::after { background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(47, 95, 208, 0.1), transparent 70%); }
+html[data-tema="claro"] .carta.luz::after { background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.22), transparent 70%); }
+/* la ficha de proyecto */
+html[data-tema="claro"] .modal-content.oscuro.ficha { border-color: rgba(47, 95, 208, 0.25); }
+html[data-tema="claro"] .modal-content.oscuro.ficha .modal-title { color: var(--texto); }
+html[data-tema="claro"] .modal-content.oscuro.ficha .btn-close { filter: none; background-color: transparent; opacity: 0.7; }
+html[data-tema="claro"] .ficha ul.puntos li { color: var(--texto); }
+html[data-tema="claro"] .ficha .parte { background-color: rgba(47, 95, 208, 0.07); color: var(--texto); }
+html[data-tema="claro"] .ficha .etiquetas li { background-color: rgba(47, 95, 208, 0.1); }
+html[data-tema="claro"] .ficha .fotos > img { border-color: rgba(47, 95, 208, 0.18); }
+/* lo que sigue oscuro en tema claro: la barra y la banda de video */
+html[data-tema="claro"] .barra .navbar-brand { color: #f0ffff; }
+html[data-tema="claro"] .vid .boton-borde { color: #f0ffff; }
+html[data-tema="claro"] .vid .boton-borde:hover { color: #fff; border-color: #21d4fd; }

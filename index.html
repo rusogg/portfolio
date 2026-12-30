@@ -29,6 +29,7 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <!-- Css adicional -->
     <link rel="stylesheet" href="css/adicional.css">
+    <script>try { if (localStorage.getItem("tema") === "claro") document.documentElement.setAttribute("data-tema", "claro"); } catch (e) {}</script>
 </head>
 
 <body>
@@ -57,6 +58,8 @@
         <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
         <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
         <symbol id="i-tilde" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+        <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></symbol>
+        <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></symbol>
         <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z"/></symbol>
         <symbol id="i-fotos" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3"/></symbol>
         <symbol id="i-afuera" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
@@ -81,7 +84,7 @@
                     <li class="nav-item"><a class="nav-link" href="#portfolio"><svg class="icono"><use href="#i-grilla"/></svg> Portfolio</a></li>
                     <li class="nav-item"><a class="nav-link" href="#emprendimientos"><svg class="icono"><use href="#i-idea"/></svg> Emprendimientos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contacto"><svg class="icono"><use href="#i-sobre"/></svg> Contacto</a></li>
-                    <li class="nav-item d-flex align-items-center"><button type="button" class="idioma" id="idioma" aria-label="Switch to English" translate="no"><b>ES</b><i>EN</i></button></li>
+                    <li class="nav-item d-flex align-items-center"><button type="button" class="idioma" id="idioma" aria-label="Switch to English" translate="no"><b>ES</b><i>EN</i></button><button type="button" class="tema" id="tema" aria-label="Cambiar a tema claro" aria-pressed="false" translate="no"><svg class="icono sol"><use href="#i-sol"/></svg><svg class="icono luna"><use href="#i-luna"/></svg></button></li>
                 </ul>
             </div>
         </div>
@@ -191,11 +194,11 @@
                                 <img class="agrandar logo" src="imgs/logos/mikrotik.svg" alt="MikroTik" data-bs-toggle="tooltip" data-bs-title="MIKROTIK" loading="lazy">
                                 <img class="agrandar logo" src="imgs/logos/fortinet.svg" alt="Fortinet" data-bs-toggle="tooltip" data-bs-title="FORTINET" loading="lazy">
                                 <img class="agrandar logo" src="imgs/logos/ubiquiti.svg" alt="Ubiquiti UniFi" data-bs-toggle="tooltip" data-bs-title="UBIQUITI UNIFI" loading="lazy">
-                                <img class="agrandar logo" src="imgs/logos/aruba.svg" alt="Aruba" data-bs-toggle="tooltip" data-bs-title="ARUBA" loading="lazy">
-                                <img class="agrandar logo" src="imgs/logos/hikvision.svg" alt="Hikvision" data-bs-toggle="tooltip" data-bs-title="HIKVISION" loading="lazy">
-                                <img class="agrandar logo" src="imgs/logos/winserver.svg" alt="Windows Server" data-bs-toggle="tooltip" data-bs-title="WINDOWS SERVER" loading="lazy">
-                                <img class="agrandar logo" src="imgs/logos/hyperv.svg" alt="Hyper-V" data-bs-toggle="tooltip" data-bs-title="HYPER-V" loading="lazy">
-                                <img class="agrandar logo" src="imgs/logos/ad.svg" alt="Active Directory" data-bs-toggle="tooltip" data-bs-title="ACTIVE DIRECTORY" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/aruba.png" alt="Aruba" data-bs-toggle="tooltip" data-bs-title="ARUBA" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/hikvision.png" alt="Hikvision" data-bs-toggle="tooltip" data-bs-title="HIKVISION" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/winserver.png" alt="Windows Server" data-bs-toggle="tooltip" data-bs-title="WINDOWS SERVER" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/hyperv.png" alt="Hyper-V" data-bs-toggle="tooltip" data-bs-title="HYPER-V" loading="lazy">
+                                <img class="agrandar logo" src="imgs/logos/ad.png" alt="Active Directory" data-bs-toggle="tooltip" data-bs-title="ACTIVE DIRECTORY" loading="lazy">
                                 <img class="agrandar logo" src="imgs/logos/arduino.svg" alt="Arduino" data-bs-toggle="tooltip" data-bs-title="ARDUINO" loading="lazy">
                             </div>
                         </div>
@@ -233,27 +236,27 @@
                     <div class="frentes">
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-chispa"/></svg> IA aplicada y agentes</h4>
-                            <p>Asistentes corporativos y bots conversacionales: flujos de decisión, gestión de contexto, consultas en lenguaje natural, reportes e integración con WhatsApp y APIs.</p>
+                            <p>Quedó en uso un asistente que responde con datos reales según lo que cada persona puede ver, y un bot de WhatsApp por el que se arman y confirman pedidos.</p>
                         </div>
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-codigo"/></svg> Transformación digital</h4>
-                            <p>Plataformas web para operaciones, RR. HH., compras, logística, soporte y gestión documental, con circuitos, permisos, notificaciones y tareas recurrentes automatizadas.</p>
+                            <p>Una sola plataforma con más de sesenta módulos y un único ingreso para operaciones, RR. HH., compras, logística y soporte, también desde el celular y sin señal.</p>
                         </div>
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-flujo"/></svg> Low-code y automatización</h4>
-                            <p>Aplicaciones con Google AppSheet, flujos con n8n e integración de Google Workspace; gobierno de aplicaciones y fuentes de datos.</p>
+                            <p>Circuitos que se llevaban a mano pasaron a aplicaciones AppSheet y flujos n8n, con sus permisos y sus datos ordenados.</p>
                         </div>
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-grafico"/></svg> Analítica y datos</h4>
-                            <p>Consultas y modelos de datos en SQL Server, tableros de gestión, reportes y BI con Tableau, con visualizaciones integradas y control de accesos.</p>
+                            <p>Los tableros de gestión quedaron dentro de la plataforma: cada área abre los suyos sin pedirlos y ve solo lo que le corresponde.</p>
                         </div>
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-servidor"/></svg> Infraestructura y seguridad</h4>
-                            <p>Entornos Windows y Linux, redes, servidores, despliegues web, virtualización, accesos, firewall, cámaras IP y mantenimiento de servicios.</p>
+                            <p>Servidores, red, firewall, wifi, cámaras y telefonía IP funcionando, y los sistemas publicados en servidores propios.</p>
                         </div>
                         <div class="frente">
                             <h4><svg class="icono"><use href="#i-ruta"/></svg> Gestión y mejora continua</h4>
-                            <p>Relevamiento de necesidades, definición de soluciones, seguimiento de incidencias y mejoras, pruebas funcionales y coordinación de implementaciones.</p>
+                            <p>Cada pantalla sale con su recorrido guiado y su manual, y cada pedido se releva, se prueba y se acompaña hasta que queda en uso.</p>
                         </div>
                     </div>
                 </article>
@@ -263,7 +266,7 @@
                         <h3>SyK S.A.</h3>
                         <span class="anios">2016 — 2022</span>
                     </div>
-                    <p class="puesto">Mantenimiento / Soporte técnico. Soporte IT, diagnóstico, reparación y actualización de equipos e infraestructura de redes. Ahí hice también mis primeros sistemas: uno de tickets y otro de control de trabajos.</p>
+                    <p class="puesto">Mantenimiento / Soporte técnico. Seis años manteniendo en marcha los equipos y la red de la empresa. Ahí dejé funcionando mis dos primeros sistemas: uno de tickets y otro de control de trabajos.</p>
                 </article>
 
                 <article class="etapa" data-aos="fade-up" data-aos-delay="200">
@@ -271,7 +274,7 @@
                         <h3>Contal S.A.</h3>
                         <span class="anios">2015 — 2016</span>
                     </div>
-                    <p class="puesto">Oficial electricista.</p>
+                    <p class="puesto">Oficial electricista. La base de electricidad que después llevé a redes, cámaras y sensores.</p>
                 </article>
             </div>
 
@@ -972,7 +975,26 @@
                 b.classList.toggle('en', l === 'en');
                 b.setAttribute('aria-label', l === 'en' ? 'Cambiar a español' : 'Switch to English');
                 try { localStorage.setItem('idioma', l); } catch (e) {}
+                document.querySelectorAll('a[href^="cv/"]').forEach(function (a) {
+                    a.setAttribute('href', l === 'en' ? 'cv/CV_Victor_Agustin_Gomez_EN.pdf' : 'cv/CV_Victor_Agustin_Gomez.pdf');
+                });
+                rotuloTema();
             }
+            function rotuloTema() {
+                var claro = document.documentElement.getAttribute('data-tema') === 'claro';
+                var t = document.getElementById('tema');
+                t.setAttribute('aria-pressed', claro ? 'true' : 'false');
+                t.setAttribute('aria-label', idiomaActual === 'en' ? (claro ? 'Switch to dark theme' : 'Switch to light theme') : (claro ? 'Cambiar a tema oscuro' : 'Cambiar a tema claro'));
+            }
+            document.getElementById('tema').addEventListener('click', function () {
+                var r = document.documentElement, claro = r.getAttribute('data-tema') !== 'claro';
+                r.classList.add('tema-cambia');
+                if (claro) r.setAttribute('data-tema', 'claro'); else r.removeAttribute('data-tema');
+                try { localStorage.setItem('tema', claro ? 'claro' : 'oscuro'); } catch (e) {}
+                rotuloTema();
+                setTimeout(function () { r.classList.remove('tema-cambia'); }, 450);
+            });
+            rotuloTema();
             var cambiando = false;
             document.getElementById('idioma').addEventListener('click', function () {
                 var otro = idiomaActual === 'en' ? 'es' : 'en';

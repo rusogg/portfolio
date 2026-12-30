@@ -1595,3 +1595,51 @@ html[data-tema="claro"] .pila-tabs { background-color: rgba(47, 95, 208, 0.06); 
     .pila-lista li { width: 25%; }
     .pila-tab { padding: 9px 12px; font-size: 0.82rem; flex: 1 0 auto; }
 }
+
+/* ---------- Barra de progreso ---------- */
+.progreso { position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: var(--degradado); transform: scaleX(0); transform-origin: left; z-index: 1080; pointer-events: none; }
+
+/* ---------- Cuatro cifras ---------- */
+.datos { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 56rem; }
+@media (max-width: 767.98px) { .datos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------- Filtro por tecnología ---------- */
+.tecs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -6px 0 18px; }
+.tecs > span { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: var(--texto-tenue); margin-right: 6px; }
+.tec { border: 1px solid var(--tarjeta-borde); background: transparent; color: var(--texto-suave); border-radius: 8px; padding: 4px 10px; font-family: 'Roboto Mono', "Courier New", Courier, monospace; font-size: 0.76rem; font-weight: 500; transition: color 0.25s, border-color 0.25s, background-color 0.25s; }
+.tec:hover { color: var(--texto); border-color: #21d4fd; }
+.tec.activo { color: #0d1220; background-color: #21d4fd; border-color: #21d4fd; font-weight: 600; }
+.tec:focus-visible { outline: 2px solid #21d4fd; outline-offset: 2px; }
+.filtros-estado { font-size: 0.86rem; color: var(--texto-suave); margin: -8px 0 18px; }
+.pila-lista li.enlaza { cursor: pointer; border-radius: 12px; }
+.pila-lista li.enlaza span { text-decoration: underline; text-decoration-color: rgba(33, 212, 253, 0.55); text-underline-offset: 3px; }
+.pila-lista li.enlaza:focus-visible { outline: 2px solid #21d4fd; outline-offset: 4px; }
+
+/* ---------- Consola ---------- */
+.consola { margin-top: 22px; border-radius: 14px; overflow: hidden; background-color: #0d1220; border: 1px solid rgba(100, 149, 237, 0.28); font-family: 'Roboto Mono', "Courier New", Courier, monospace; font-size: 0.84rem; }
+.consola-barra { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background-color: #141b2c; color: #8b97ad; font-size: 0.76rem; }
+.consola-barra i { width: 10px; height: 10px; border-radius: 50%; background: #ff6b7a; }
+.consola-barra i:nth-child(2) { background: #ffc857; }
+.consola-barra i:nth-child(3) { background: #3ddc97; margin-right: 8px; }
+.consola-cuerpo { padding: 12px 14px 4px; height: 118px; overflow-y: auto; scrollbar-width: thin; }
+.consola-cuerpo p { margin: 0 0 6px; color: #d6def0; line-height: 1.5; overflow-wrap: anywhere; }
+.consola-cuerpo p.pedido { color: #21d4fd; }
+.consola-linea { display: flex; align-items: center; gap: 8px; padding: 4px 14px 10px; }
+.consola-linea span { color: #3ddc97; font-weight: 600; }
+.consola-linea input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #fff; font: inherit; caret-color: #21d4fd; }
+.consola-linea input::placeholder { color: #5d6a82; }
+.consola-atajos { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px 12px; }
+.consola-atajos button { border: 1px solid rgba(100, 149, 237, 0.35); background: transparent; color: #9fb0cf; border-radius: 999px; padding: 3px 11px; font: inherit; font-size: 0.76rem; transition: color 0.2s, border-color 0.2s, background-color 0.2s; }
+.consola-atajos button:hover { color: #fff; border-color: #21d4fd; background-color: rgba(33, 212, 253, 0.1); }
+.consola-atajos button:focus-visible, .consola-linea input:focus-visible { outline: 2px solid #21d4fd; outline-offset: 2px; }
+
+/* ---------- Línea de commit en la trayectoria ---------- */
+.etapa .commit { flex-basis: 100%; order: -1; font-family: 'Roboto Mono', "Courier New", Courier, monospace; font-size: 0.78rem; color: var(--texto-tenue); }
+.etapa .commit b { font-weight: 600; color: #21d4fd; margin-right: 4px; }
+html[data-tema="claro"] .etapa .commit b { color: #1487ad; }
+
+/* ---------- Detalle escondido ---------- */
+.gorros { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 1090; }
+.gorros img { position: absolute; top: -90px; height: auto; animation: cae linear both; }
+@keyframes cae { from { transform: translateY(0) rotate(-20deg); } to { transform: translateY(115vh) rotate(200deg); } }
+.logo-contacto { cursor: pointer; }
